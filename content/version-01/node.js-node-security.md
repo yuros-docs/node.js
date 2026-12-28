@@ -1,11 +1,11 @@
 ---
 date: 2026-12-24 09:00:00+07:00
-title: "Node JS-Node Security"
-group: "Node JS"
+title: "Node.JS-Node Security"
+group: "Node.JS"
 sorts: 26 
-terms: "programing"
+terms: "programming"
 owner: Susilawati
-description: "Fungsi dan cara penggunaan primary key pada SQL sebagai identitas unik pada tabel."
+description: "Penjelasan mengenai Node security pada Node.JS."
 ---
 # General
 ## 1. Pentingnya Keamanan dalam Node.js
