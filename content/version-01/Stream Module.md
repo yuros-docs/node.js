@@ -1,15 +1,14 @@
 ---
 date: 2026-12-26T20:00:00+07:00
-title: Node.js Streams
+title: Node.js Streams Module
 group: Node.js
 sorts: 28
 terms: programming
 owner: Aliffia Fitri Syaqilah
-description: Mengenal Streams di Node.js, cara memproses data secara bertahap untuk membaca, menulis, dan mengubah data tanpa memuat semuanya ke dalam memori
+description: Mengenal Streams di Node.js, konsep pengelolaan aliran data secara bertahap menggunakan Readable, Writable, Duplex, dan Transform Streams, serta penerapan pipe, pipeline, backpressure, dan pemrosesan data untuk mengelola file maupun komunikasi HTTP.
 ---
 
 ## General
-
 ### What are Streams?
 Dalam Node.js, Streams merupakan kumpulan data yang dapat diproses secara bertahap tanpa harus menunggu seluruh data tersedia. Streams memungkinkan data dipindahkan dari satu tempat ke tempat lain seperti aliran, sehingga setiap bagian data dapat diproses ketika tersedia.
 
