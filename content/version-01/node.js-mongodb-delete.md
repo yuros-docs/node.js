@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "Node.js MongoDB Delete"
 group: 3C
 sorts: 1
-terms: "programing"
+terms: "runtime"
 owner: ALIFIA BUNGA HUMAIRA
 description: "content description"
 ---
@@ -79,12 +79,13 @@ Memakai MongoDB Node.js Driver resmi (paket `mongodb`, dipasang dengan `npm inst
 
 ## Compability
 
-- drive versi 4 kebawah, mendukung callback (seperti w3school)
-- drive versi 6, memerlukan node,js 16.20.1 (lebih baru)
+| Teknologi | Keterangan |
+|-----------|------------|
+| drive versi 4 kebawah | mendukung callback (seperti w3school) |
+| drive versi 6 | memerlukan node,js 16.20.1 (lebih baru) |
 
 ## Reference
 
-list of reference for documentation compilation, Use APA Style of citation
 - ref 1: W3Schools. (n.d.). Node.js MongoDB delete. https://www.w3schools.com/nodejs/nodejs_mongodb_delete.asp
 - ref 2: MongoDB. (n.d.). Upgrade driver versions. MongoDB Node.js Driver. https://www.mongodb.com/docs/drivers/node/current/upgrade/
 
