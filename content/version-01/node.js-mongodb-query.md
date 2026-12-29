@@ -1,7 +1,7 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: "Node.js MongoDB Query"
-group: 3C
+group: Node js
 sorts: 64
 terms: "framework"
 owner: ALIFIA BUNGA HUMAIRA
