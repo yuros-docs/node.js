@@ -3,7 +3,7 @@ date: 2026-12-27 18:09:00 +0700
 title: node.js-url-module
 group: node.js
 sorts: 26
-terms: programming
+terms: framework 
 owner: Anggita Nur Azzahra
 description: Dokumentasi node js modul url untuk membaca dan menyusun alamat web
 ---
