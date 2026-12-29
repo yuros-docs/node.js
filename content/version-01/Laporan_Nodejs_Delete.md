@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T9:00:00+07:00
 title: Nodejs Delete
 group: Nodejs
 sorts: 55
-terms: Programing
+terms: Framework 
 owner: Muhammad Taqy Asyam 
 description: Dokumentasi Nodejs bagian Delete . Berisi fitur-fitur/properti yang dimiliki serta penjelasan dan juga contoh.
 ---
@@ -17,12 +17,11 @@ Saat menjalankan kueri, objek hasil akan dikembalikan.
 Objek hasil berisi informasi tentang bagaimana kueri tersebut memengaruhi tabel.
 
 ## Attribute
-Contain attribute of documentation
+- Delete From : 
 ## Example
 
-Conain of example of code
-
-###  code snipet 1
+###  Code Snipet 1
+```
 let mysql = require('mysql');
 
 let con = mysql.createConnection({
@@ -40,12 +39,14 @@ con.connect(function(err) {
     console.log("Number of records deleted: " + result.affectedRows);
   });
 });
-
-###  code snipet 2
+```
+###  Code Snipet 2
+```
 DELETE FROM table_name
 WHERE condition;
-
-###  code snipet 3
+```
+###  Code Snipet 3
+```
 let mysql = require('mysql');
 let con = mysql.createConnection({
    host: "localhost",
@@ -65,8 +66,9 @@ con.connect(function (err) {
    });
    con.end();
 });
-
-###  code snipet 4
+```
+###  Code Snipet 4
+```
 let mysql = require('mysql');
 let con = mysql.createConnection({
    host: "localhost",
@@ -86,21 +88,24 @@ con.connect(function (err) {
    });
    con.end();
 });
-
-###  code snipet 5
+```
+###  Code Snipet 5
+```
 DELETE FROM Employee 
 WHERE age>50;
-
+```
 ## Technical Summary
-Contain of information about tecnical things
+-
 
 ## Spesifications
-Contain of information about technology spesification
+-Nodesqlite 
 
 ## Compability
-Contain of compability of subject to another technology, using table for this kind of informtion.
+| Versi | Dukungan | Keterangan|
+| ----------- | ----------- | ----------- |
+|SQLite 3.35+ | Didukung  | Klausa Delete From didukung sejak versi tersebut |
+
 
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
-- W3Schools Node.js MySQL Delete : https://www.w3schools.com/nodejs/nodejs_mysql_delete.asp
-- TutorialsPoint Node.js MySQL Delete : https://www.tutorialspoint.com/nodejs/nodejs-mysql-delete.htm
+- W3Schools. (2026) Node.js MySQL Delete. https://www.w3schools.com/nodejs/nodejs_mysql_delete.asp
+- TutorialsPoint. (2026) Node.js MySQL Delete. https://www.tutorialspoint.com/nodejs/nodejs-mysql-delete.htm
