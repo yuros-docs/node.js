@@ -1,11 +1,11 @@
 ---
-date: 28-12-2026
-title: ES6+ Features
-group: Node.js
+date: 2026-12-28T20:38:00+07:00
+title: "ES6+ Features"
+group: "Node.js"
 sorts: 36
-terms: programing
+terms: "programing"
 owner: Alisa Andini Berliana Fitri
-description: Modern JavaScript features (ES6 and later) supported by Node.js
+description: "Modern JavaScript features (ES6 and later) supported by Node.js"
 ---
 
 ## General
