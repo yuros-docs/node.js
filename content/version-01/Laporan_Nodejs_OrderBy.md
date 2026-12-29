@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T9:00:00+07:00
 title: NodeJS OrderBy 
 group: NodeJS
 sorts: 54
-terms: Programing
+terms: Framework 
 owner: Muhammad Taqy Asyam 
 description: Dokumentasi NodeJS bagian OrderBy . Berisi fitur-fitur/properti yang dimiliki   serta penjelasan dan juga contoh.
 ---
@@ -11,19 +11,17 @@ description: Dokumentasi NodeJS bagian OrderBy . Berisi fitur-fitur/properti yan
 - Urutkan Hasil
 Gunakan pernyataan ORDER BY untuk mengurutkan hasilnya dalam urutan naik atau turun.
 Kata kunci ORDER BY secara default mengurutkan hasil secara menaik. Untuk mengurutkan hasil secara menurun, gunakan kata kunci DESC.
-
 - Urutkan berdasarkan Desimal:
 Gunakan kata kunci DESC untuk mengurutkan hasil dalam urutan menurun.
 
 ## Attribute
-Contain attribute of documentation
-
+Desc : untuk mengurutkan hasil dalam urutan menurun.
+ORDER BY : Mengurutkan hasil secara menaik
 ## Example
-Conain of example of code
 
 ###  code snipet 1
+```
 let mysql = require('mysql');
-
 let con = mysql.createConnection({
   host: "localhost",
   user: "yourusername",
@@ -38,8 +36,9 @@ con.connect(function(err) {
     console.log(result);
   });
 });
-
+```
 ###  code snipet 2
+```
 let mysql = require('mysql');
 
 let con = mysql.createConnection({
@@ -56,11 +55,11 @@ con.connect(function(err) {
     console.log(result);
   });
 });
-
+```
 ###  code snipet 3
 SELECT select_list FROM table_name 
 ORDER BY column1 [ASC|DESC], column2 [ASC|DESC], ...;
-
+```
 ###  code snipet 4
 var mysql = require('mysql');
 var con = mysql.createConnection({
@@ -82,7 +81,9 @@ con.connect(function (err) {
 
    con.end();
 });
+```
 ###  code snipet 5
+```
 var mysql = require('mysql');
 var con = mysql.createConnection({
    host: "localhost",
@@ -102,21 +103,20 @@ con.connect(function (err) {
 
    con.end();
 });
-
+``` 
 ## Technical Summary
 • Arah urutan: ASC (kecil ke besar / A–Z, default) atau DESC (besar ke kecil / Z–A).
 • Multi-kolom (tie-breaker): Pisahkan dengan koma, misal ORDER BY kategori ASC, nama_produk ASC.
 • Posisi klausa: Ditulis setelah WHERE, GROUP BY, dan HAVING, serta sebelum LIMIT.
 
 ## Spesifications
-• Arah urutan: ASC (kecil ke besar / A–Z, default) atau DESC (besar ke kecil / Z–A).
-• Multi-kolom (tie-breaker): Pisahkan dengan koma, misal ORDER BY kategori ASC, nama_produk ASC.
-• Posisi klausa: Ditulis setelah WHERE, GROUP BY, dan HAVING, serta sebelum LIMIT.
-
+- Nodesqlite
+  
 ## Compability
-Contain of compability of subject to another technology, using table for this kind of informtion.
-Tidak ditemukan kompatibilitas 
-## Reference to
-list of reference for documentation compilation, Use APA Style of citation
+| Versi | Dukungan | Keterangan|
+| ----------- | ----------- | ----------- |
+| Sqlite V3.3| Didukung  | Terdapat bahasa kueri di mesin database sejak versi tersebut |
+
+## Reference 
 - W3Schools Node.js MySQL Order By : https://www.w3schools.com/nodejs/nodejs_mysql_orderby.asp
 - Tutorialspoint Node.js MySQL Order By : https://www.tutorialspoint.com/nodejs/nodejs-mysql-order-by.htm
