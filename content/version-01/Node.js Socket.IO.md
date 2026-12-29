@@ -1,8 +1,8 @@
 ---
-date: 2026-12-24 09:00:00 +0700
+date: 2026-12-27T09:00:00 +0700
 title: Node.js Socket.IO
 group: Node.js
-sort: 1
+sorts: 72
 terms: Progamming
 owner: Arleska Nur Aprily
 description: Pengertian Socket.IO, aplikasi obrolan real time, dan contoh sederhana.
@@ -803,13 +803,13 @@ klien.on('info', (pesan) => console.log(pesan));
 Klien dan server membuka satu koneksi, lalu saling bertukas event dengan `emit`
 dan `on`.`io.emi` mengirim ke semua klien, `socket.emit` ke satu klien, `socket.broadcast.emit` ke semua kecuali pengirim, dan `io.to(room).emit` ke anggota ruang.
 
-## Specification
+## Spesification
 | Aspek | Keterangan |
 | Bahasa | JavaScript |
 | Transport | WebSocket, HTTP long-polling |
 | Versi yang diuji | Socket.IO 4.8 |
 
-## Compatibility
+## Compability
 | Versi Socket.IO | Node.js Versi | Dukungan Browser |
 |---|---|---|
 | v4x | v12.22.0+ | Chrome 49+, Firefox 53+, Safari 10+ |
@@ -830,6 +830,4 @@ dan `on`.`io.emi` mengirim ke semua klien, `socket.emit` ke satu klien, `socket.
 Socket.IO lebih disukai ketika anda membutuhkan keandalan, kompabilitas, dan fitur tingkat yang lebih tinggi, sementara WebSockets asli lebih ringan dan memiliki lebih sedikit overhead.
 
 ## Reference 
-Socket.IO.(n.d.).*Troubleshooting connection issues*. Retrived December 27,2026,from https://socket.io/docs/v4/troubleshooting-connection-issues
-
 W3Schools.(n.d.).*Node.js Socket.IO*.Retrived December 27,2026,from https:??www.w3schools.com/nodejs/_socketio.asp
