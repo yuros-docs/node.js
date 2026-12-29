@@ -2,7 +2,7 @@
 date: 2026-12-24 09:00:00 +0700
 title: Node.js GraphQL
 group: Node.js
-sort: 1
+sort: 71
 terms: Programming
 owner: Arleska Nur Aprily
 description: Pengertian, GraphQL, cara membuat server dengan Node.js, dan contoh sederhana
@@ -471,7 +471,7 @@ graphql(schema, query, root).then((hasil) ==> {
 ## Technical Summary
 Klie mengirim query ke satu endpint. Server memeriksanya terhadap skema, menjalankan resolver untuk setiap field yang diminta, lalu mengembalikan hasil dalam JSON.
 
-## Specification
+## Spesification
 | Aspek | Keterangan |
 |---|---|
 | Spesifikasi | GraphQL Specification |
@@ -479,7 +479,7 @@ Klie mengirim query ke satu endpint. Server memeriksanya terhadap skema, menjala
 | Paket | `express`, `express-graphql`, `graphql` 15 |
 | Format respons | JSON |
 
-## Compatibility
+## Compability
 | Teknologi | Dukungan | Keteranagan |
 |---|---|---|
 | MongoDB, PostgretSQL | Ya | Diakses melalui resolver |
