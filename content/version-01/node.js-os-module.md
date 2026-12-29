@@ -3,7 +3,7 @@ date: 2026-12-27 16:11:00 +0700
 title: node.js-os-module
 group: node.js
 sorts: 25
-terms: programming
+terms: framework
 owner: Anggita Nur Azzahra
 description: Dokumentasi modul os untuk membaca informasi sistem operasi
 ---
