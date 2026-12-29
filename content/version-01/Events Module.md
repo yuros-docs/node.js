@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26 11:00:00 +0700
+date: 2026-12-26T11:00:00+0700
 title: Node.js Events Module
 group: Node.js
 sorts: 27
