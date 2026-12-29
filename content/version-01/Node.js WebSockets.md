@@ -2,7 +2,7 @@
 date: 2026-12-28T09:00:00 +0700
 title: Node.js WebSockets
 group: Node.js
-sort: 73
+sorts: 73
 terms: Programming
 owner: Arleska Nur Aprily
 description: Pengertian WebSocket, cara memakainya di Node.js, dan contoh.
