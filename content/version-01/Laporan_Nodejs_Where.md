@@ -19,14 +19,12 @@ Saat nilai kueri berupa variabel yang diberikan oleh pengguna, Anda harus melaku
 Hal ini bertujuan untuk mencegah injeksi SQL, yang merupakan teknik peretasan web umum untuk menghancurkan atau menyalahgunakan basis data Anda.
 
 ## Attribute
-Contain attribute of documentation
+- 
 ## Example
 
-Conain of example of code
-
-###  code snipet 1
+###  Code Snipet 1
+``` 
 let mysql = require('mysql');
-
 let con = mysql.createConnection({
   host: "localhost",
   user: "yourusername",
@@ -41,10 +39,10 @@ con.connect(function(err) {
     console.log(result);
   });
 });
-
-###  code snipet 2
+```
+###  Code Snipet 2
+``` 
 let mysql = require('mysql');
-
 let con = mysql.createConnection({
   host: "localhost",
   user: "yourusername",
@@ -59,24 +57,28 @@ con.connect(function(err) {
     console.log(result);
   });
 });
+```
 
-###  code snipet 3
+###  Code Snipet 3
+```
 let adr = 'Mountain 21';
 let sql = 'SELECT * FROM customers WHERE address = ' + mysql.escape(adr);
 con.query(sql, function (err, result) {
   if (err) throw err;
   console.log(result);
-});
-
-###  code snipet 4
+}); 
+```
+###  Code Snipet 4
+```
 let adr = 'Mountain 21';
 let sql = 'SELECT * FROM customers WHERE address = ?';
 con.query(sql, [adr], function (err, result) {
   if (err) throw err;
   console.log(result);
 });
-
-###  code snipet 5
+```
+###  Code Snipet 5
+```
 let name = 'Amy';
 let adr = 'Mountain 21';
 let sql = 'SELECT * FROM customers WHERE name = ? OR address = ?';
@@ -84,18 +86,20 @@ con.query(sql, [name, adr], function (err, result) {
   if (err) throw err;
   console.log(result);
 });
+```
 
 ## Technical Summary
-Contain of information about tecnical things
+-
 
 ## Spesifications
-Contain of information about technology spesification
+- Modul nodesqlite
 
 ## Compability
-Contain of compability of subject to another technology, using table for this kind of informtion.
-Tidak ditemukan kompatibilitas 
+| Versi | Dukungan | Keterangan|
+| ----------- | ----------- | ----------- |
+| MySQLServer| Didukung  | WHERE id = ? didukung MySQLServer
+
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
-- W3Schools Node.js MySQL Where : https://www.w3schools.com/nodejs/nodejs_mysql_where.asp
-- TutorialsPoint Node.js MySQL WHERE : https://www.tutorialspoint.com/nodejs/nodejs-mysql-where.htm
+- W3Schools. (2026) Node.js MySQL Where. https://www.w3schools.com/nodejs/nodejs_mysql_where.asp
+- TutorialsPoint. (2026) Node.js MySQL WHERE. https://www.tutorialspoint.com/nodejs/nodejs-mysql-where.htm
   
