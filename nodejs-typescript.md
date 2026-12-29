@@ -1,11 +1,11 @@
 ---
-date: 28-12-2026
-title: TypeScript
-group: Node.js
+date: 2026-12-28T20:38:00+07:00
+title: "TypeScript"
+group: "Node.js"
 sorts: 38
-terms: programing
+terms: "programing"
 owner: Alisa Andini Berliana Fitri
-description: Using TypeScript with Node.js
+description: "Using TypeScript with Node.js"
 ---
 
 ## General
