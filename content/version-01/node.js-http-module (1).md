@@ -3,7 +3,7 @@ date: 2026-12-27T09:00:00+07:00
 title: "Node.js HTTP Module"
 group: "Node.js"
 sorts: 21
-terms: "programing"
+terms: "runtime environment"
 owner: Wafa Azizah
 description: "Penjelasan modul http dan contoh penerapannya di Node.js"
 ---
