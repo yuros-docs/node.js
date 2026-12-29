@@ -1,9 +1,9 @@
 ---
-date: 2026-12-27
+date: 2026-12-25 10:020:00 +0700
 title: "Node.js with Frontend"
 group: "Node.js"
-sorts: 2
-terms: "programing"
+sorts: 46
+terms: "framework"
 owner: Shanaya Maudy Ayunda
 description: "Menghubungkan backend Node.js dengan framework frontend JavaScript."
 ---
