@@ -1,9 +1,9 @@
 ---
-date: 2026-12-26T11:00:00+0700
+date: 2026-12-24T09:00:00+07:00
 title: Node.js Events Module
 group: Node.js
 sorts: 27
-terms: programing
+terms: framework
 owner: Aliffia Fitri Syaqillah
 description: Pengelolaan event pada Node.js menggunakan EventEmitter
 ---
