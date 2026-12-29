@@ -506,6 +506,6 @@ Metode autentikasi API pada Node.js bisa dipakai bersama framework Express.js. B
 
 ## Reference
 
-W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/nodejs/nodejs_rest_api.asp
+W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/nodejs/nodejs_api_auth.asp
 
 
