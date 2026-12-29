@@ -30,9 +30,7 @@ Working with Encodings: Buffer mendukung berbagai encoding, seperti `utf8`, `asc
 | Performance | Buffer pool membantu mengurangi alokasi memori yang berulang. |
 
 ## Example
-
 ### code snipet 1: Basic Buffer Example
-
 ```javascript
 // Create a buffer from a string
 const buf = Buffer.from('Selamat Belajar');
@@ -49,11 +47,8 @@ console.log(buf.length); // 15
 
 Kode `Buffer.from('Selamat Belajar')` digunakan untuk membuat Buffer dari sebuah teks. Perintah `buf.toString()` digunakan untuk mengubah data Buffer kembali menjadi teks agar dapat dibaca. Selanjutnya, `buf[0]` digunakan untuk mengakses byte pertama dari Buffer yang menghasilkan angka 83 sebagai kode ASCII huruf 'S'. Perintah `buf.length` digunakan untuk mengetahui jumlah byte yang terdapat dalam Buffer.
 
-
 ### code snipet 2: Creating Buffers
-
 **Buffer.alloc()**
-
 ```javascript
 // Create a buffer of 8 bytes filled with zeros
 const buffer1 = Buffer.alloc(8);
@@ -98,11 +93,8 @@ console.log(buffer5);
 
 Kode `Buffer.from('Perpustakaan Digital')` digunakan untuk membuat Buffer berdasarkan teks yang diberikan. Perintah `console.log(buffer3)` digunakan untuk menampilkan isi Buffer dalam bentuk byte, sedangkan `buffer3.toString()` digunakan untuk mengubahnya kembali menjadi teks. Selanjutnya, `Buffer.from([70, 71, 72, 73])` digunakan untuk membuat Buffer dari array bilangan bulat yang mewakili kode karakter. Perintah `console.log(buffer4)` digunakan untuk menampilkan isi Buffer, sedangkan `buffer4.toString()` digunakan untuk menampilkan hasilnya dalam bentuk teks. Terakhir, `Buffer.from(buffer4)` digunakan untuk membuat Buffer baru dengan menyalin data dari Buffer sebelumnya.
 
-
 ### code snipet 3: Using Buffers
-
 **Writing to Buffers**
-
 ```javascript
 // Create an empty buffer
 const buffer = Buffer.alloc(12);
@@ -161,11 +153,8 @@ buffer.forEach((byte, index) => {
 
 Kode `Buffer.from('Data')` digunakan untuk membuat Buffer dari teks yang diberikan. Perulangan `for...of` digunakan untuk membaca setiap byte yang terdapat dalam Buffer dan menampilkannya melalui `console.log(byte)`. Selanjutnya, metode `buffer.forEach()` digunakan untuk mengulangi setiap byte dengan menggunakan parameter `byte` sebagai nilai byte dan `index` sebagai posisi byte dalam Buffer. Perintah `console.log()` digunakan untuk menampilkan nilai byte beserta posisi masing-masing.
 
-
 ### code snipet 4: Buffer Methods
-
 **Buffer.compare()**
-
 ```javascript
 const buffer1 = Buffer.from('DEF');
 const buffer2 = Buffer.from('EFG');
@@ -260,11 +249,8 @@ console.log(buffer1 === buffer2);
 
 Kode `Buffer.from()` digunakan untuk membuat tiga Buffer dengan isi yang berbeda. Perintah `buffer1.equals(buffer2)` digunakan untuk membandingkan isi Buffer pertama dan kedua, sedangkan `buffer1.equals(buffer3)` digunakan untuk membandingkan isi Buffer pertama dan ketiga. Jika isi kedua Buffer sama, hasilnya adalah `true`, sedangkan jika berbeda hasilnya `false`. Perintah `buffer1 === buffer2` digunakan untuk membandingkan apakah kedua variabel merujuk pada objek Buffer yang sama, bukan sekadar memiliki isi yang sama.
 
-
 ### code snipet 5: Encodings and Advanced Operations
-
 **Working with Encodings**
-
 ```javascript
 // Create a string
 const str = 'Informasi Buku';
@@ -499,7 +485,9 @@ Buffer digunakan untuk menangani data biner di Node.js, baik untuk operasi file,
 Konstruktor `Buffer()` sudah tidak disarankan (deprecated) sejak Node.js versi 6.0.0.
 
 ## Compability
-Buffer dapat digunakan pada aplikasi yang berjalan di Node.js dan tersedia sebagai objek global tanpa perlu diimpor.
+| Fitur | Tersedia di Node.js | Keterangan |
+|---|---|---|
+| `Buffer` | Ya | Objek global, tidak perlu diimpor |
 
 ## Reference
 W3Schools. (n.d.). *Node.js buffer module*. https://www.w3schools.com/nodejs/nodejs_buffer.asp
