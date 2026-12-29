@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-28T22:40:00+07:00
 title: "Node.js: VM Module"
 group: "Node.js"
 sorts: 94
-terms: "programing"
+terms: "programming"
 owner: Shalwa Hilma
 description: "Module vm pada Node.js."
 ---
