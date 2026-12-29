@@ -26,7 +26,7 @@ Socket.IO terdiri dari dua bagian:
   - Sebuah perpustakaan sisi klien berjalan di browser
   - Perpustakaan sisi server untuk Node.js
 
-## Atribut
+## Attribut
 ### Instal Server-Side
 
 Instal Sicket.IO dalam proyek Node.js Anda menggunakan npm atau benang:
