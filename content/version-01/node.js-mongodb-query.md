@@ -5,7 +5,7 @@ group: 3C
 sorts: 1
 terms: "programing"
 owner: ALIFIA BUNGA HUMAIRA
-description: "content description"
+description: "Menyaring data dengan filter"
 ---
 
 ## General
@@ -76,12 +76,13 @@ Memakai MongoDB Node.js Driver resmi (paket mongodb, dipasang dengan npm install
 
 ## Compability
 
-Driver versi 4 ke bawah, mendukung callback (seperti w3school)
-driver versi 6, butuh node.jsc 16.20.1 (leih baru)
+| Teknologi | Keterangan |
+|-----------|------------|
+| Driver versi 4 ke bawah | mendukung callback (seperti w3school) |
+| driver versi 6 | butuh node.jsc 16.20.1 (leih baru) |
+
 ## Reference
 
 list of reference for documentation compilation, Use APA Style of citation
 - ref 1: W3Schools. (n.d.). Node.js MongoDB query. https://www.w3schools.com/nodejs/nodejs_mongodb_query.asp
 - ref 2: MongoDB. (n.d.). Upgrade driver versions. MongoDB Node.js Driver. https://www.mongodb.com/docs/drivers/node/current/upgrade/
-
-
