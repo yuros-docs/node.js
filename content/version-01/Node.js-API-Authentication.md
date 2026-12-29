@@ -500,6 +500,16 @@ Autentikasi API berhubungan langsung dengan keamanan karena digunakan untuk memb
 
 Node.js dapat menggunakan beberapa metode autentikasi API, yaitu Session-Based Authentication, JWT, API Key Authentication, dan OAuth 2.0. Session-Based menyimpan informasi sesi di server, JWT menggunakan token untuk membawa informasi pengguna, API Key mengenali aplikasi yang meminta akses, sedangkan OAuth 2.0 melibatkan penyedia layanan lain untuk memberikan akses. Setiap metode memiliki cara kerja dan kebutuhan yang berbeda.
 
+## Spesifications
+
+- Paradigma: Pemrograman berorientasi objek (*Object-Oriented Programming* / OOP) berbasis *class* (mendukung *single inheritance* melalui `extends` serta *multiple inheritance* untuk tipe melalui `interface`).
+- Bahasa Pemrograman: Java (dikompilasi menjadi *bytecode* dan dijalankan di atas JVM / *Java Virtual Machine*).
+- Pengelolaan Memori: Alokasi objek dilakukan di *heap* menggunakan kata kunci `new` dengan pembersihan otomatis oleh *Garbage Collector*.
+- Pilar Utama yang Didukung: *Encapsulation*, *Inheritance*, *Polymorphism*, *Abstraction*, dan *Composition*.
+- Access Modifier: `private`, `default` (package-private), `protected`, dan `public` untuk mengatur visibilitas atribut maupun *method*.
+- Tipe Data Dasar OOP: *Class*, *Object*, *Abstract Class*, dan *Interface*.
+- Lingkungan Eksekusi: Memerlukan JDK (*Java Development Kit*) untuk kompilasi (`javac`) dan JRE/JVM untuk menjalankan program (`java`).
+
 ## Compability
 
 Metode autentikasi API pada Node.js bisa dipakai bersama framework Express.js. Beberapa library yang mendukung penerapannya antara lain `express-session` untuk session, `jsonwebtoken` untuk JWT, serta `passport` dan strategi tambahannya untuk OAuth 2.0. Sistem autentikasi ini juga bisa dihubungkan dengan frontend seperti React, Vue, atau Angular melalui permintaan ke endpoint API.
