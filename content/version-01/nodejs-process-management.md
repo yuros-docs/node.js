@@ -1,11 +1,11 @@
 ---
-date: 28-12-2026-12
-title: Process Management
-group: Node.js
+date: 2026-12-28T20:38:00+07:00
+title: "Process Management"
+group: "Node.js"
 sorts: 37
-terms: programing
+terms: "programing"
 owner: Alisa Andini Berliana Fitri
-description: Controlling the lifecycle of a Node.js application
+description: "about node.js process management"
 ---
 
 ## General
