@@ -3,7 +3,7 @@ date: 2026-12-24 09:00:00 +0700
 title: Node.js GraphQL
 group: Node.js
 sort: 1
-terms: Progamming
+terms: Programming
 owner: Arleska Nur Aprily
 description: Pengertian, GraphQL, cara membuat server dengan Node.js, dan contoh sederhana
 ---
@@ -488,6 +488,4 @@ Klie mengirim query ke satu endpint. Server memeriksanya terhadap skema, menjala
 | React, aplikasi seluler | Ya | Sebagai klien melalui HTTP |
 
 ## Reference
-GraphQL.(n.d.).*express-graphql*[Computer software].npm,Retrived December 27,2026,from https://npmjs.com/package/ecpress-graphql
-
 W3Schools. (n.d.).*Node.jsGraphQL.Retrived December 27,2026,from https:??www.w3schools.com/nodejd/nodejs_graphql.asp
