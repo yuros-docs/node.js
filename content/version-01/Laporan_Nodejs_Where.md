@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: Nodejs Where
 group: Nodejs
 sorts: 53
-terms: Programing
+terms: Framework 
 owner: Muhammad Taqy Asyam 
 description: Dokumentasi Nodejs bagian Where . Berisi fitur-fitur/properti yang dimiliki serta penjelasan dan juga contoh.
 ---
