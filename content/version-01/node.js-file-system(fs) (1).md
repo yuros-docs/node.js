@@ -3,7 +3,7 @@ date: 2026-12-27T09:00:00+07:00
 title: "Node.js File System (fs)"
 group: "Node.js"
 sorts: 23
-terms: "programing"
+terms: "runtime environment"
 owner: Wafa Azizah
 description: "Penjelasan modul fs dan contoh penerapannya di Node.js"
 ---
