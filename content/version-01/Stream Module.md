@@ -1,9 +1,9 @@
 ---
-date: 2026-12-26T20:00:00+07:00
+date: 2026-12-24T09:00:00+07:00
 title: Node.js Streams Module
 group: Node.js
 sorts: 28
-terms: programming
+terms: framework
 owner: Aliffia Fitri Syaqilah
 description: Mengenal Streams di Node.js, konsep pengelolaan aliran data secara bertahap menggunakan Readable, Writable, Duplex, dan Transform Streams, serta penerapan pipe, pipeline, backpressure, dan pemrosesan data untuk mengelola file maupun komunikasi HTTP.
 ---
