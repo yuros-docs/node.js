@@ -5,7 +5,7 @@ group: 3C
 sorts: 1
 terms: "runtime"
 owner: ALIFIA BUNGA HUMAIRA
-description: "content description"
+description: "Menghapus dokumen dari collection"
 ---
 
 ## General
