@@ -196,7 +196,10 @@ Node.js Events tidak memiliki ringkasan teknis khusus.
 Node.js Events tidak memiliki spesifikasi teknis khusus.
 
 ## Compability
-Node.js Events dapat digunakan pada aplikasi yang berjalan di Node.js. Modul Events sudah tersedia secara bawaan, sedangkan metode `off()` tersedia mulai Node.js versi 10.
+| Fitur | Tersedia di Node.js | Keterangan |
+|---|---|---|
+| Modul `events` | Ya | Modul bawaan, tidak perlu dipasang |
+| Metode `off()` | Ya, mulai versi 10 | Tidak tersedia sebelum Node.js 10 |
 
 ## Reference
 W3Schools. (n.d.). *Node.js events*. https://www.w3schools.com/nodejs/nodejs_events.asp
