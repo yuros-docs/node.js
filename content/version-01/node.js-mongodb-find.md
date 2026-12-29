@@ -80,8 +80,10 @@ Menggunakan MongoDB Node.js Driver resmi (paket `mongodb`, dipasang dengan `npm 
 
 ## Compability
 
-- Driver versi 4 ke bawah, mendukung callback (seperti w3school)
-- Driver versi 6, butuh Node.js 16.20.1 (lebih baru)
+| Teknologi | Keterangan |
+|-----------|------------|
+| Driver versi 4 ke bawah | mendukung callback (seperti w3school) |
+| Driver versi 6 | butuh Node.js 16.20.1 (lebih baru) |
 
 ## Reference
 
