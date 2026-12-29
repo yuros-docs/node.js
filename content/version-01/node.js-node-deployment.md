@@ -1,14 +1,14 @@
 ---
-date: 2026-12-24 09:00:00+07:00
-title: "Node.JS-Node-Deployment"
-group: "Node.JS"
-sorts: 26 
-terms: "programming"
+date: 2026-12-28T09:00:00+07:00
+title: "node.js-node-deployment"
+group: "node.js"
+sorts: 79 
+terms: "runtime"
 owner: Susilawati
 description: "Penjelasan mengenai Node Deployment."
 ---
 
-# General
+## General
 `Deployment` adalah proses menjalankan dan mengelola aplikasi Node.js dalam lingkungan produksi. W3Schools membahas containerization, orchestration, CI/CD, cloud-native, Infrastructure as Code, dan observability.
 
 ### Docker
@@ -26,15 +26,15 @@ Kubernetes mengatur replika, pemulihan container, pembagian trafik, pembaruan be
 ### CI/CD, Cloud, IaC, Observability
 CI/CD mengotomatiskan pengujian dan rilis; cloud-native dan serverless memanfaatkan layanan cloud; IaC menyimpan konfigurasi infrastruktur sebagai kode; observability memantau log, metrik, dan kesehatan aplikasi.
 
-# Attributes
+## Attributes
 - `Dockerfile`: instruksi pembuatan image.
 - `docker build`/`docker run`: membuat dan menjalankan image.
 - `compose.yaml`: konfigurasi beberapa layanan.
 - `Deployment` dan `Service`: objek Kubernetes.
 - `NODE_ENV`: konfigurasi lingkungan aplikasi.
 
-# Example
-### Code Snippet 1: Dockerfile perpustakaan
+## Example
+### Code Snipet 1: Dockerfile perpustakaan
 
 ```dockerfile
 FROM node:20-alpine
@@ -48,21 +48,21 @@ CMD ["node", "app.js"]
 
 **Penjelasan:** Contoh untuk aplikasi dengan `package-lock.json`, dependencies, dan server port 3000.
 
-### Code Snippet 2: Build image
+### Code Snipet 2: Build image
 ```bash
 docker build -t perpustakaan-app .
 ```
 
 **Penjelasan:** Membuat image dari Dockerfile.
 
-### Code Snippet 3: Jalankan container
+### Code Snipet 3: Jalankan container
 ```bash
 docker run -p 3000:3000 perpustakaan-app
 ```
 
 **Penjelasan:** Memetakan port 3000; aplikasi harus mendengarkan pada port itu.
 
-### Code Snippet 4: Docker Compose
+### Code Snipet 4: Docker Compose
 ```yaml
 services:
   perpustakaan:
@@ -73,23 +73,23 @@ services:
 
 **Penjelasan:** Contoh layanan tunggal dalam `compose.yaml`.
 
-### Code Snippet 5: Periksa container
+### Code Snipet 5: Periksa container
 ```bash
 docker ps
 ```
 
 **Penjelasan:** Menampilkan container yang sedang berjalan.
 
-# Security and Privacy
+## Security and Privacy
 Gunakan HTTPS, jangan menaruh password dalam image atau repository, jalankan container dengan hak akses minimum, dan batasi port publik. Contoh konfigurasi belum siap produksi.
 
-# Technical Summary
+## Technical Summary
 Docker mengemas aplikasi, Compose mengatur layanan, Kubernetes mengelola skala, dan CI/CD membantu rilis otomatis.
 
-# Specifications
+## Spesifications
 Tidak ada spesifikasi 
 
-# Compatibility
+## Compability
 | Teknologi | Keterangan |
 |---|---|
 | Docker | Menjalankan aplikasi Node.js dalam container. |
@@ -97,5 +97,5 @@ Tidak ada spesifikasi
 | Kubernetes | Mengelola replika dan layanan container. |
 | GitHub Actions | Dapat mengotomatiskan pengujian dan deployment. |
 
-# Reference
-W3Schools. (n.d.). *Node.js Modern Deployment*. https://www.w3schools.com/nodejs/nodejs_deployment_modern.asp
+## Reference
+W3Schools. (n.d.). *Node.js Modern Deployment*. Retrieved December 28,2026, from https://www.w3schools.com/nodejs/nodejs_deployment_modern.asp
