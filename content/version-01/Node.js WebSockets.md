@@ -1,8 +1,8 @@
 ---
-date: 2026-12-24 09:00:00 +0700
+date: 2026-12-28T09:00:00 +0700
 title: Node.js WebSockets
 group: Node.js
-sort: 1
+sort: 73
 terms: Programming
 owner: Arleska Nur Aprily
 description: Pengertian WebSocket, cara memakainya di Node.js, dan contoh.
@@ -12,7 +12,7 @@ WebSocket menyediakan koneksi yang tetap terbuka anatara klien dan server, sehin
 
 Kelebihannya: data bisa langsung didorong ke klien, tidak perlu permintaan berulang, komunikasi dua arah, dan jeda rendah. Cocok untuk obrolan, dasrbor langsung, alat kolaborasi, game daring, dan IoT.
 
-## Attribuet
+## Attribute
 **Instalasi
 ```Node.js
 npm init -y
@@ -87,7 +87,7 @@ klien.on(message', (p) => console.log(JSON.parse(p).nama));
 ## Technical Summary
 Koneksi deawali dengan handshake HTTP (status 101), lalu beralih ke protokol WebSocket. Untuk mengirim ke semua klien, ulangi `server.clients` dan panggil `send()` pada masing-masing
 
-## Specification
+## Spesification
 | Aspek | Keterangan |
 |---|---|
 | Protokol | WebSocket (RFC6455) |
@@ -102,6 +102,4 @@ Koneksi deawali dengan handshake HTTP (status 101), lalu beralih ke protokol Web
 | Socket.IO | Tidak langsung | Protokolnya berbeda, klien WebSocket biasa tidak bisa terhubungm |
 
 ## Reference
-Fette,I.,&Melnikov,A.(2001).*The WebSocket ptotocol*(RFC 6455.Internet Engineering Task Force. https://doi.org/10.1748/RFC6455
-
 W3Schools. (n.d.).*Node,js WebSocket.Retrived December 28,2026,from https://www.w3schools.com/nodejs/nodejs_websocket.asp
