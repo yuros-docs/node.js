@@ -61,7 +61,7 @@ console.log(await col.find({ nama: /^A/ }).toArray());
 ### Atau
 ```
 console.log(await col.find({ $or: [{ prodi: 'manajeman' }, {ipk: {$gt: 3.5 } }] }).toArray());
-
+```
 ## Security and Privacy
 
 Pastikan input pengguna bertipe yang diharapkan (misalnya string) sebelum dipakai di filter, agar operator seperti $ne tidak bisa disisipkan (NoSQL injection).
