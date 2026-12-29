@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "Node.js MongoDB Query"
 group: 3C
 sorts: 1
-terms: "programing"
+terms: "framework"
 owner: ALIFIA BUNGA HUMAIRA
 description: "Menyaring data dengan filter"
 ---
