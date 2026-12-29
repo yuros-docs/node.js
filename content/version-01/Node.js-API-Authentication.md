@@ -1,9 +1,9 @@
 ---
-date: 2026-12-27
+date: 2026-12-25 14:15:00 +0700
 title: "Node.js API Aunthentication"
 group: "Node.js"
-sorts: 1
-terms: "programing"
+sorts: 45
+terms: "framework"
 owner: Shanaya Maudy Ayunda
 description: "Memahami autentikasi dan keamanan API pada aplikasi Node.js."
 ---
@@ -506,6 +506,6 @@ Metode autentikasi API pada Node.js bisa dipakai bersama framework Express.js. B
 
 ## Reference
 
-W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/ 
+W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/nodejs/nodejs_rest_api.asp
 
 
