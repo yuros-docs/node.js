@@ -3,7 +3,7 @@ date: 2026-12-27T09:00:00+07:00
 title: "Node.js HTTPS Module"
 group: "Node.js"
 sorts: 22
-terms: "programing"
+terms: "runtime environment"
 owner: Wafa Azizah
 description: "Penjelasan modul https dan contoh penerapannya di Node.js"
 ---
