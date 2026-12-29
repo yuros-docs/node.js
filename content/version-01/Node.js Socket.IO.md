@@ -3,7 +3,7 @@ date: 2026-12-27T09:00:00 +0700
 title: Node.js Socket.IO
 group: Node.js
 sorts: 72
-terms: Progamming
+terms: Programming
 owner: Arleska Nur Aprily
 description: Pengertian Socket.IO, aplikasi obrolan real time, dan contoh sederhana.
 ---
@@ -30,7 +30,7 @@ Socket.IO terdiri dari dua bagian:
 ### Instal Server-Side
 
 Instal Sicket.IO dalam proyek Node.js Anda menggunakan npm atau benang:
-```Nnode.js
+```Node.js
 # Gunakan npm
 npm install socket.io
 
