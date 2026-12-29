@@ -294,7 +294,14 @@ Streams merupakan konsep dasar dalam Node.js yang digunakan untuk mengelola data
 Fungsi `pipeline()` tersedia sejak Node.js versi 10.0.0.
 
 ## Compatibility
-Node.js Streams digunakan pada aplikasi yang berjalan di Node.js. Modul `stream`, `fs`, `zlib`, `net`, dan `http` sudah tersedia di Node.js, sedangkan `csv-parser` perlu dipasang terlebih dahulu.
+| Modul | Tersedia di Node.js | Perlu Dipasang | Keterangan |
+|---|---|---|---|
+| `stream` | Ya | Tidak | Modul bawaan |
+| `fs` | Ya | Tidak | Modul bawaan |
+| `zlib` | Ya | Tidak | Modul bawaan |
+| `net` | Ya | Tidak | Modul bawaan |
+| `http` | Ya | Tidak | Modul bawaan |
+| `csv-parser` | Tidak | Ya | Pasang dengan `npm install csv-parser` |
 
 ## Reference
 W3Schools. (n.d.). *Node.js streams*. https://www.w3schools.com/nodejs/nodejs_streams.asp
