@@ -805,6 +805,7 @@ dan `on`.`io.emi` mengirim ke semua klien, `socket.emit` ke satu klien, `socket.
 
 ## Spesification
 | Aspek | Keterangan |
+|---|---|
 | Bahasa | JavaScript |
 | Transport | WebSocket, HTTP long-polling |
 | Versi yang diuji | Socket.IO 4.8 |
