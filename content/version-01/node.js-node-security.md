@@ -1,14 +1,14 @@
 ---
-date: 2026-12-24 09:00:00+07:00
-title: "Node.JS-Node Security"
-group: "Node.JS"
-sorts: 26 
-terms: "programming"
+date: 2026-12-24T09:00:00+07:00
+title: "node.js-node-security"
+group: "node.js"
+sorts: 78 
+terms: "runtime"
 owner: Susilawati
-description: "Penjelasan mengenai Node security pada Node.JS."
+description: "Penjelasan mengenai Node security pada node.js"
 ---
-# General
-## 1. Pentingnya Keamanan dalam Node.js
+## General
+### 1. Why security matters in Node.js
 Keamanan sangat penting dalam aplikasi Node.js karena aplikasi dapat mengakses file, jaringan, dan data pengguna.
 Beberapa alasan keamanan perlu diperhatikan adalah:
 1. **JavaScript Ecosystem:** Node.js menggunakan banyak package dari npm yang mungkin memiliki celah keamanan.
@@ -16,9 +16,9 @@ Beberapa alasan keamanan perlu diperhatikan adalah:
 3. **Default Permissiveness:** Node.js memiliki sedikit pembatasan keamanan secara bawaan.
 4. **Event-Driven Architecture:** Proses asynchronous dapat membuat alur program lebih rumit.
 Jika keamanan aplikasi tidak dijaga, pihak yang tidak bertanggung jawab dapat mencuri data, mengubah sistem, atau menyalahgunakan server.
-## 2. Kerentanan Keamanan pada Node.js
+## 2. Common security vulnerabilities in Node.js
 Beberapa masalah keamanan yang sering terjadi pada Node.js adalah:
-| Kerentanan | Penjelasan |
+| Vulnerability | Penjelasan |
 |---|---|
 | Injection Attacks | Memasukkan perintah berbahaya melalui input aplikasi. |
 | Cross-Site Scripting (XSS) | Menyisipkan script berbahaya pada halaman web. |
@@ -29,7 +29,7 @@ Beberapa masalah keamanan yang sering terjadi pada Node.js adalah:
 | Security Misconfiguration | Kesalahan dalam pengaturan keamanan aplikasi. |
 | Path Traversal | Mengakses file di luar lokasi yang diizinkan. |
 
-## 3. Praktik Keamanan pada Node.js
+## 3. Essensial security best practices
 ### a. Input Validation and Sanitization
 Input dari pengguna harus diperiksa agar data yang masuk sesuai dengan aturan aplikasi.
 **Contoh:**
@@ -91,7 +91,7 @@ app.use(helmet());
 HTTPS digunakan untuk mengenkripsi data yang dikirim antara pengguna dan server.
 Penggunaan HTTPS penting untuk melindungi informasi seperti password dan data pengguna.
 
-# Attributes
+## Attributes
 
 - `express-validator`: validasi data permintaan.
 - Query parameter: mengurangi risiko SQL injection.
@@ -99,11 +99,9 @@ Penggunaan HTTPS penting untuk melindungi informasi seperti password dan data pe
 - `npm audit`: pemeriksaan dependencies.
 - HTTPS/TLS: melindungi data dalam perjalanan.
 
-# Example
+## Example
 
-Lima contoh tambahan berikut dibuat sederhana dengan konteks Ilmu Perpustakaan. Setiap contoh merupakan skenario terpisah dan bukan salinan kode asli W3Schools.
-
-### Code Snippet 1: Validasi nama
+### Code Snipet 1: Validasi nama
 
 ```javascript
 const nama = "Susi";
@@ -112,7 +110,7 @@ console.log(nama.trim().length > 0 ? "Valid" : "Tidak valid");
 
 **Penjelasan:** Pemeriksaan dasar nama anggota.
 
-### Code Snippet 2: Validasi ID
+### Code Snipet 2: Validasi ID
 
 ```javascript
 const id = 101;
@@ -121,7 +119,7 @@ console.log(Number.isInteger(id) && id > 0);
 
 **Penjelasan:** Menerima ID positif.
 
-### Code Snippet 3: Query berparameter
+### Code Snipet 3: Query berparameter
 
 ```javascript
 const sql = "SELECT * FROM buku WHERE id = ?";
@@ -131,7 +129,7 @@ const params = [101];
 
 **Penjelasan:** Contoh parameter SQL, membutuhkan driver database.
 
-### Code Snippet 4: Security headers
+### Code Snipet 4: Security headers
 
 ```javascript
 const express = require("express");
@@ -142,7 +140,7 @@ app.use(helmet());
 
 **Penjelasan:** Membutuhkan package `express` dan `helmet`.
 
-### Code Snippet 5: Audit package
+### Code Snipet 5: Audit package
 
 ```bash
 npm audit
@@ -150,18 +148,18 @@ npm audit
 
 **Penjelasan:** Memeriksa kerentanan dependencies dalam proyek npm.
 
-# Security and Privacy
+## Security and Privacy
 Jangan menyimpan password teks biasa atau data anggota dalam log. Gunakan hashing password yang tepat, kontrol akses, HTTPS, dan minimalkan data pribadi.
 
-# Technical Summary
+## Technical Summary
 Keamanan mencakup validasi, autentikasi, headers, dependencies, dan konfigurasi.
 
-# Compatibility
+## Compability
 | Teknologi | Keterangan |
 |---|---|
 | Express | Dapat digunakan dengan `helmet` dan `express-validator`.  |
 | npm | Menyediakan `npm audit`. |
 | HTTPS | Mengenkripsi komunikasi aplikasi. |
 
-# Reference
-W3Schools. (n.d.). *Node.js Security*. https://www.w3schools.com/nodejs/nodejs_security.asp
+## Reference
+W3Schools. (n.d.). *Node.js Security*. Retrieved December 28,2026, from https://www.w3schools.com/nodejs/nodejs_security.asp
