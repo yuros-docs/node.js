@@ -112,7 +112,6 @@ Beberapa hal yang perlu diperhatikan ketika menggunakan streams dalam Node.js, y
 - `highWaterMark`
 
 ## Example
-
 ### code snippet 1: Basic Stream
 ```javascript
 const fs = require('fs');
