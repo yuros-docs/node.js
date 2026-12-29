@@ -1,9 +1,9 @@
 ---
-date: 2026-12-26T21:20:40+07:00
+date: 2026-12-24T09:00:00+07:00
 title: Node.js Buffer Module
 group: Node.js
 sorts: 29
-terms: programming
+terms: framework
 owner: Aliffia Fitri Syaqillah
 description: Mempelajari penggunaan Buffer di Node.js, mulai dari pembuatan dan manipulasi data biner, encoding, berbagai metode Buffer, hingga penerapannya pada Streams, File System, performa, dan keamanan data.
 ---
