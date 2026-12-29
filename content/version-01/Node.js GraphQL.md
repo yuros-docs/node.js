@@ -441,7 +441,7 @@ graphql(schema, query, root).then((hasil) ==> {
 ```
 
 ### Code Snippet 5: Menambah data dengan muation
-```Node.jd
+```Node.js
 const { graphql, buildSchema } = require('graphql');
 
 const schema = buildSchema(`
