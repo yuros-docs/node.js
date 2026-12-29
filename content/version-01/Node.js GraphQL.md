@@ -2,7 +2,7 @@
 date: 2026-12-27T09:00:00 +0700
 title: Node.js GraphQL
 group: Node.js
-sort: 71
+sorts: 71
 terms: Programming
 owner: Arleska Nur Aprily
 description: Pengertian, GraphQL, cara membuat server dengan Node.js, dan contoh sederhana
