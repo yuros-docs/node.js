@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T9:00:00+07:00
 title: Nodejs MySQL Select From
 group: Nodejs
 sorts: 52
-terms: Programing
+terms: Framework 
 owner: Muhammad Taqy Asyam 
 description: Dokumentasi Nodejs bagian MySQL Select From. Berisi fitur-fitur/properti yang dimilikinya beserta penjelasan dan juga contoh.
 ---
@@ -11,22 +11,17 @@ description: Dokumentasi Nodejs bagian MySQL Select From. Berisi fitur-fitur/pro
 ## General
 - Memilih dari Tabel
 Untuk memilih data dari sebuah tabel di MySQL, gunakan pernyataan "SELECT".
-
 - Memilih Kolom
 Untuk memilih hanya beberapa kolom dalam sebuah tabel, gunakan pernyataan "SELECT" diikuti dengan nama kolom.
-
-- Objek Hasil
-Seperti yang Anda lihat dari hasil contoh di atas, objek hasilnya adalah sebuah array yang berisi setiap baris sebagai sebuah objek. Untuk mengembalikan misalnya alamat dari record ketiga, cukup merujuk pada properti alamat dari objek array ketiga.
-
 - Objek Fields:
 Parameter ketiga dari fungsi callback adalah sebuah array yang berisi informasi tentang setiap field dalam hasilnya.
 
 ## Attribute
-Contain attribute of documentation
+- Select : berfungsi untuk menentukan kolom, ekspresi, atau perhitungan spesifik yang ingin diambil dari basis data dan dikembalikan.
 ## Example
 
-Conain of example of code
-###  code snipet 1
+###  Code Snipet 1
+```
 let mysql = require('mysql');
 
 let con = mysql.createConnection({
@@ -59,9 +54,10 @@ con.connect(function(err) {
     console.log(result);
   });
 });
-###  code snipet 2
+```
+###  Code Snipet 2
+```
 let mysql = require('mysql');
-
 let con = mysql.createConnection({
   host: "localhost",
   user: "yourusername",
@@ -76,10 +72,11 @@ con.connect(function(err) {
     console.log(result);
   });
 });
+```
 
 ###  code snipet 3
+```
 let mysql = require('mysql');
-
 let con = mysql.createConnection({
   host: "localhost",
   user: "yourusername",
@@ -94,12 +91,15 @@ con.connect(function(err) {
     console.log(fields);
   });
 });
+```
 
-###  code snipet 4
+###  Code Snipet 4
+```
 SELECT field1, field2, ... 
 FROM table_name;
-
-###  code snipet 5
+```
+###  Code Snipet 5
+```
 var mysql = require('mysql');
 var con = mysql.createConnection({
    host: "localhost",
@@ -118,16 +118,26 @@ con.connect(function (err) {
    });
    con.end();
 });
-
+```
 ## Technical Summary
-Contain of information about tecnical things
+``name: 'John', address: 'Highway 71'},
+  { name: 'Peter', address: 'Lowstreet 4'},
+  { name: 'Amy', address: 'Apple st 652'},``
+  
+- Objek Hasil
+Seperti yang Anda lihat dari hasil contoh di atas, objek hasilnya adalah sebuah array yang berisi setiap baris sebagai sebuah objek. Untuk mengembalikan misalnya alamat dari record ketiga, cukup merujuk pada properti alamat dari objek array ketiga. ```Console.log(result[2].address);
+```
+Yang akan menghasilkan hasil ini:
+Apple st 652
+```
 ## Spesifications
-Contain of information about technology spesification
+- node:sqlite
 
 ## Compability
-Contain of compability of subject to another technology, using table for this kind of informtion.
-Tidak ditemukan kompatibilitas 
+| Versi | Dukungan | Keterangan|
+| ----------- | ----------- | ----------- |
+| Sqlite 3.53+| Didukung  | SELECT ... FROM didukung sejak versi tersebut |
+
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
-- W3Schools Node.js MySQL Select : https://www.w3schools.com/nodejs/nodejs_mysql_select.asp
-- TutorialsPoint Node.js MySQL SELECT FROM : https://www.tutorialspoint.com/nodejs/nodejs-mysql-select-from.htm
+- W3Schools. (2026) Node.js MySQL Select. https://www.w3schools.com/nodejs/nodejs_mysql_select.asp
+- TutorialsPoint. (2026). Node.js MySQL SELECT FROM. https://www.tutorialspoint.com/nodejs/nodejs-mysql-select-from.htm
