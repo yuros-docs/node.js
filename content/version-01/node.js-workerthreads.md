@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 T09:00:00+07:00
+date: 2026-12-28T09:00:00+07:00
 title: "Node.js Worker Threads"
 group: "Node.js"
 sorts: 89
@@ -10,6 +10,7 @@ description: "Penjelasan dan contoh Worker Threads pada Node.js"
 
 ## General
 
+## Example
 ### Worker Threads
 #### Code Snipet 1: Membuat worker thread
 ```
