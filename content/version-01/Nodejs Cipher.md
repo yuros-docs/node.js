@@ -3,7 +3,7 @@ date: 2026-12-28T18:01:00+07:00
 title: "Node.js Crypto: Cipher"
 group: "Node.js"
 sorts: 111
-terms: "programing"
+terms: "runtime"
 owner: Fakhrul Rozi Armadani
 description: "Rangkuman lengkap kelas Cipher pada modul crypto Node.js dalam bahasa Indonesia berdasarkan referensi W3Schools, mencakup tabel metode, 5 contoh kode, keamanan dan privasi, ringkasan teknis, spesifikasi, kompatibilitas, serta daftar referensi APA."
 ---
