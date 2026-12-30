@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| **date** | 2026-12-29 T09:00:00+07:00 |
-| **title** | Node.js MySQL Drop Table |
-| **group** | Node.js |
-| **sorts** | 55 |
-| **terms** | programing |
-| **owner** | Muhamad Zulfi Alfa Rhizzi |
-| **description** | Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Node.js MySQL Drop Table |
+---
+date: 2026-12-24T09:00:00+07:00
+title: "Node.js MySQL Drop Table"
+group: "Node.js"
+sorts: 55
+terms: "programing"
+owner: Muhamad Zulfi Alfa Rhizzi
+description: "Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Node.js MySQL Drop Table"
+---
 
 ## General
 Di Node.js pakai paket mysql, perintah DROP TABLE dipakai buat ngehapus tabel beserta seluruh isinya dari database. Biar tidak error kalau tabelnya udah tidak ada, kita bisa tambahin IF EXISTS di kuerinya.
@@ -159,7 +159,13 @@ Contoh 5 ini kita hapus tabel dari daftar nama yang berurutan. Cara hapus bebera
 ## Technical Summary
 DROP TABLE bekerja di level DDL (mengubah struktur database), bukan cuma menghapus baris data seperti DELETE atau mengosongkan isi seperti TRUNCATE TABLE. Pada driver mysql di Node.js, eksekusinya asinkronus lewat callback, jadi nutup koneksi (con.end()) harus diletakkan di dalam callback terakhir atau setelah antrean selesai.
 
-## Compatibility
+## Spesifications
+- Sintaks: DROP TABLE [IF EXISTS] nama_tabel.
+- Beberapa tabel bisa dihapus sekaligus dengan pemisah koma.
+- Akun database harus punya izin DROP.
+- Termasuk perintah DDL, jadi tidak bisa dibatalkan pakai ROLLBACK.
+
+## Compability
 | Sistem/Database | Status | Catatan singkat |
 |--- |--- |--- |
 | Node.js + MySQL | Tersedia | Mendukung DROP TABLE, IF EXISTS, dan warningCount |
@@ -167,4 +173,4 @@ DROP TABLE bekerja di level DDL (mengubah struktur database), bukan cuma menghap
 | Paket mysql yang lama | Terbatas | Masih jalan buat latihan lokal aja, tapi proyek baru seringnya pakai mysql2 |
 
 ## Reference
-W3Schools. (n.d.). Node.js MySQL drop table. W3Schools Online Web Tutorials. https://www.w3schools.com/nodejs/nodejs_mysql_drop_table.asp
+- ref 1: W3Schools. (n.d.). Node.js MySQL drop table. W3Schools Online Web Tutorials. https://www.w3schools.com/nodejs/nodejs_mysql_drop_table.asp
