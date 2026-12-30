@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T12:40:00+07:00
 title: "DNS MODULE"
 group: "NODE.JS"
 sorts: 32
