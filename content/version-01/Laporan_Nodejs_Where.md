@@ -19,7 +19,9 @@ Saat nilai kueri berupa variabel yang diberikan oleh pengguna, Anda harus melaku
 Hal ini bertujuan untuk mencegah injeksi SQL, yang merupakan teknik peretasan web umum untuk menghancurkan atau menyalahgunakan basis data Anda.
 
 ## Attribute
-- 
+- ? : Dapat berfungsi sebagai placeholder untuk nilai yang ingin dihindari/escape.
+- % : Dapat berfungsi untuk mewakili nol, satu, atau beberapa karakter:
+
 ## Example
 
 ###  Code Snipet 1
@@ -87,6 +89,9 @@ con.query(sql, [name, adr], function (err, result) {
   console.log(result);
 });
 ```
+## Security and Privacy 
+Paksa Tipe Data Primitif : Selalu pastikan parameter WHERE bertipe string atau number untuk meminimalisir disalahgunakan.
+Terapkan Least Privilege : Batasi hak yang dipunya hanya sebatas SELECT, INSERT, UPDATE, DELETE pada tabel terkait, tanpa hak FILE, DROP, atau GRANT. Tujuannya untuk meminimalisir penyalahgunaan.
 
 ## Technical Summary
 -
@@ -102,4 +107,5 @@ con.query(sql, [name, adr], function (err, result) {
 ## Reference
 - W3Schools. (2026) Node.js MySQL Where. https://www.w3schools.com/nodejs/nodejs_mysql_where.asp
 - TutorialsPoint. (2026) Node.js MySQL WHERE. https://www.tutorialspoint.com/nodejs/nodejs-mysql-where.htm
+- Invicti. (2026) Lembar Panduan Pencegahan Injeksi SQL. https://share.google/czPJxtKDx9pLW4Xeh
   
