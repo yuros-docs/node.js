@@ -10,11 +10,11 @@ description: Mempelajari penggunaan Buffer di Node.js, mulai dari pembuatan dan 
 
 ## General
 
-What is the Buffer Module: Modul Buffer dalam Node.js digunakan untuk menangani data biner (binary data). Buffer memiliki kemiripan dengan array bilangan bulat, tetapi ukurannya tetap dan berhubungan dengan alokasi memori secara langsung di luar JavaScript V8 Engine.
+Modul Buffer dalam Node.js digunakan untuk menangani data biner (binary data). Buffer memiliki kemiripan dengan array bilangan bulat, tetapi ukurannya tetap dan berhubungan dengan alokasi memori secara langsung di luar JavaScript V8 Engine.
 
-Getting Started with Buffers: Node.js menyediakan class `Buffer` sebagai objek global sehingga tidak perlu mengimpor modul secara khusus. Buffer dapat digunakan untuk menyimpan serta mengolah data dalam bentuk byte.
+Node.js menyediakan class `Buffer` sebagai objek global sehingga tidak perlu mengimpor modul secara khusus. Buffer dapat digunakan untuk menyimpan serta mengolah data dalam bentuk byte.
 
-Working with Encodings: Buffer mendukung berbagai encoding, seperti `utf8`, `ascii`, `latin1`, `base64`, `hex`, dan `ucs2/utf16le`, untuk mengubah teks menjadi data biner maupun sebaliknya.
+Buffer mendukung berbagai encoding, seperti `utf8`, `ascii`, `latin1`, `base64`, `hex`, dan `ucs2/utf16le`, untuk mengubah teks menjadi data biner maupun sebaliknya.
 
 ## Attribute
 
