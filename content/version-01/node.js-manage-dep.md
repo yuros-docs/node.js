@@ -3,7 +3,7 @@ date: 2026-12-28T11:26:00+07:00
 title: Node.JS  Managing Depencies
 group: Node.JS
 sorts: 19
-terms: "programing"
+terms: "runtime"
 owner: Raihan Ahmad Priyono
 description: Panduan sederhana mengelola paket atau library eksternal (dependencies) di proyek Node.js menggunakan npm
 ---
@@ -25,31 +25,31 @@ anda Versi (`^`, `~`, tanpa simbol) : Penanda batas pembaruan versi otomatis, mi
  
 ###  code snipet 1
 Memasang paket baru untuk kebutuhan produksi (otomatis masuk ke `dependencies`)
-
+```
 bash
 npm install express
-
+```
 ###  code snipet 2
 Memasang paket khusus untuk tahap pengembangan (otomatis masuk ke devDependencies)
-
+```
 npm install --save-dev nodemon
-
+```
 ###  code snipet 3
 Memasang versi tertentu dari sebuah paket
-
+```
 npm install lodash@4.17.21
-
+```
 ###  code snipet 4
 Memeriksa paket mana saja yang sudah usang dan memperbarui dependensi
-
+```
 npm outdated
 npm update
-
+```
 ###  code snipet 5
 Menghapus paket yang sudah tidak dibutuhkan dari proyek dan package.json
-
+```
 npm uninstall express
-
+```
 ## Security and Privacy
 1. Celah Keamanan Paket: Dependensi yang jarang diperbarui bisa memiliki celah keamanan (vulnerability). Gunakan perintah npm audit secara berkala untuk mendeteksi masalah keamanan pada paket yang terpasang
 
@@ -70,7 +70,13 @@ File Pengunci Versi: package-lock.json (untuk npm), yarn.lock (untuk Yarn), atau
 Direktori Penyimpanan Lokal: node_modules/
 
 ## Compability
-Pernyataan ini memiliki kompabilitas dengan npm,Yarn, pnpm, Git, CI/CD Pipelines
+| Teknologi | Status Kompabilitas | Keterangan |
+| --- | --- | --- |
+| npm | didukung penuh| Package manager standar Node.js; membaca package.json dan membuat package-lock.json |
+| Yarn | didukung penuh | Alternatif npm yang kompatibel dengan package.json; menggunakan yarn.lock |
+| pnpm | didukung penuh | Alternatif hemat ruang penyimpanan yang kompatibel dengan package.json; menggunakan pnpm-lock.yaml |
+| Git |didukung penuh| package.json dan lock file wajib di-commit, sedangkan folder node_modules biasanya dimasukkan ke .gitignore |
+| CI/CD Pipelines | didukung penuh| Mendukung instalasi ulang yang konsisten dengan npm ci menggunakan package-lock.json |
 
 ## Reference
-https://www.w3schools.com/nodejs/nodejs_dependencies.asp
+W3Schools. (n.d.). Node.js npm dependencies. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/nodejs/nodejs_dependencies.asp
