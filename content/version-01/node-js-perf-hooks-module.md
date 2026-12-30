@@ -1,10 +1,10 @@
 ---
 date: 2026-12-28T22:00:00+07:00
-title: "Node.js: Perf_hooks Module"
-group: "Node.js"
+title: "node.js: perf_hooks module"
+group: "node.js"
 sorts: 93
-terms: "programming"
-owner: Shalwa Hilma
+terms: "runtime"
+owner: shalwa Hilma
 description: "Penggunaan modul perf_hooks pada Node.js untuk mengukur dan memantau performa aplikasi."
 ---
 
