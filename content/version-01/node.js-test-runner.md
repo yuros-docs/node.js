@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-24T09:00:00+07:00.
 title: "Node.js Test Runner"
 group: "Node.js"
-sorts: 87
-terms: "programing"
+sorts: 76
+terms: "Runtime"
 owner: "Mutia Irzaini Rahma
 description: "Dokumentasi lengkap mengenai modul bawaan Node.js Test Runner (node:test) untuk menulis dan menjalankan pengujian otomatis tanpa pustaka pihak ketiga."
 ---
