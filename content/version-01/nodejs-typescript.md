@@ -3,7 +3,7 @@ date: 2026-12-28T20:38:00+07:00
 title: "TypeScript"
 group: "Node.js"
 sorts: 38
-terms: "programing"
+terms: "runtimes"
 owner: Alisa Andini Berliana Fitri
 description: "Using TypeScript with Node.js"
 ---
@@ -234,9 +234,12 @@ npx tsc --init
 ---
 
 ## Compability
-- JavaScript: TypeScript adalah *superset* JavaScript dan dapat diterapkan bertahap
-- Node.js: Kode `.ts` dikompilasi menjadi JavaScript
-- Express: Digunakan bersama paket tipe `@types/express`
+
+| Komponen | Kompatibilitas | Kegunaan |
+| --- | --- | --- |
+| JavaScript | TypeScript adalah *superset* JavaScript | Dapat diterapkan secara bertahap |
+| Node.js | Kode `.ts` dikompilasi menjadi JavaScript | Menjalankan hasil kompilasi |
+| Express | Didukung melalui paket tipe `@types/express` | Membuat aplikasi web dengan pengecekan tipe |
 
 ## Reference
 W3Schools. (n.d.). Node.Js TypeScript. W3Schools. Retrieved December 29, 2026, from https://www.w3schools.com/nodejs/nodejs_typescript.asp
