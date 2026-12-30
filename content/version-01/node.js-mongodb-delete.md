@@ -1,8 +1,8 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: "Node.js MongoDB Delete"
-group: 3C
-sorts: 1
+group: Node. js
+sorts: 66
 terms: "runtime"
 owner: ALIFIA BUNGA HUMAIRA
 description: "Menghapus dokumen dari collection"
