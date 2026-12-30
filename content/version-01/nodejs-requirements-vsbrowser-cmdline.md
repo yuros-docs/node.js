@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27T19:00:00+0700
+date: 2026-12-27T19:00:00+07:00
 title: "Nodejs Reuirement, Vs Browser, Node Command Line"
 group: "Nodejs"
 sorts: 4
