@@ -6,6 +6,7 @@
 ### terms : programming
 ### owner : Naura Poppy Kirana
 ### description : Dokumentasi mengenai node.js NPM, termasuk fungsi dan cara penggunaannya
+- - -
 
 # NODE.JS NPM
 ## General
@@ -164,8 +165,8 @@ Perintah ini digunakan untuk menghapus package sekaligus memperbarui file packag
 
 Pada NPM versi lama, kita mungkin perlu menggunakan --save-dev untuk menghapus package yang terdaftar sebagai development dependency.
 
-## Example Program Node.js NPM
-### 1. Menggunakan Package Upper-Case
+## Example
+### Code Snippet 1 - Menggunakan Package Upper-Case
 Contoh ini menggunakan package upper-case untuk mengubah tulisan menjadi huruf kapital.
 ### Kode program:
 JavaScript
@@ -183,7 +184,7 @@ BELAJAR NODE.JS
 - let nama digunakan untuk menyimpan teks yang akan diubah.
 - uc.upperCase(nama) digunakan untuk mengubah semua huruf menjadi kapital.
 - console.log() digunakan untuk menampilkan hasil ke terminal.
-### 2. Menggunakan Package Lower-Case
+### Code Snippet 2 - Menggunakan Package Lower-Case
 Contoh ini menggunakan package lower-case untuk mengubah semua huruf menjadi huruf kecil.
 ### Kode program:
 JavaScript
@@ -201,7 +202,7 @@ belajar javascript
 - let kalimat digunakan untuk menyimpan teks.
 - lowerCase.lowerCase(kalimat) digunakan untuk mengubah semua huruf menjadi huruf kecil.
 - console.log() digunakan untuk menampilkan hasilnya.
-### 3. Menggunakan Package Chalk
+### Code Snippet 3 - Menggunakan Package Chalk
 Contoh ini menggunakan package chalk untuk memberikan warna pada tulisan yang ditampilkan di terminal.
 ### Instal package:
 Bash
@@ -227,7 +228,7 @@ Tulisan akan ditampilkan dengan warna berbeda di terminal:
 - chalk.red() digunakan untuk memberikan warna merah.
 - chalk.blue() digunakan untuk memberikan warna biru.
 - console.log() digunakan untuk menampilkan tulisan di terminal.
-### 4. Menggunakan Package Nodemon
+### Code Snippet 4 - Menggunakan Package Nodemon
 Contoh ini menggunakan package nodemon untuk menjalankan ulang program Node.js secara otomatis ketika terdapat perubahan pada file.
 ### Instal package:
 Bash
@@ -252,7 +253,7 @@ Ini adalah contoh penggunaan Nodemon
 - npm install -g nodemon digunakan untuk menginstal Nodemon secara global.
 - nodemon app.js digunakan untuk menjalankan file app.js menggunakan Nodemon.
 - Jika file mengalami perubahan dan disimpan, Nodemon akan menjalankan ulang program secara otomatis.
-### 5. Menggunakan Package Validator
+### Code Snippet 5 - Menggunakan Package Validator
 Contoh ini menggunakan package validator untuk memeriksa apakah sebuah alamat email memiliki format yang valid.
 ### Instal package:
 Bash
@@ -282,7 +283,7 @@ Email valid
 - console.log() digunakan untuk menampilkan hasil pemeriksaan.
 Sebelum menjalankan contoh, Pastikan package yang digunakan sudah diinstal terlebih dahulu menggunakan npm install nama-package. Contoh Chalk di atas menggunakan ES Module (import), sedangkan contoh lainnya menggunakan CommonJS (require). Jangan mencampurkan keduanya tanpa konfigurasi yang sesuai.
 
-## ATTRIBUTES
+## Attribute 
 NPM memiliki beberapa atribut atau karakteristik yang mendukung pengelolaan package dalam proyek Node.js.
 
 1. Package Management
@@ -300,7 +301,7 @@ NPM memungkinkan developer mengatur dan memperbarui versi package agar sesuai de
 6. Reusable Packages
 Package yang tersedia di NPM dapat digunakan kembali dalam berbagai proyek sehingga developer tidak perlu membuat semua fungsi dari awal.
 
-## SECURITY AND PRIVACY
+## Security and Privacy
 NPM memiliki beberapa fitur yang membantu menjaga keamanan package dan proyek Node.js. Namun, developer tetap perlu berhati-hati saat menggunakan package dari pihak lain.
 1. Memeriksa Keamanan Package
 Sebelum menggunakan package, pastikan package berasal dari sumber yang terpercaya dan memiliki informasi yang jelas.
@@ -320,12 +321,12 @@ Developer sebaiknya menghindari package yang tidak jelas asal-usulnya karena pac
 5. Menjaga Informasi Pribadi
 Jangan menyimpan password, API key, token, atau informasi rahasia lainnya secara langsung di dalam file proyek yang dibagikan secara publik.
 
-## TECHNICAL SUMMARY
+## Technical summary
 NPM merupakan package manager bawaan Node.js yang digunakan untuk mengelola package atau modul JavaScript. NPM menyediakan berbagai perintah untuk menginstal, menggunakan, memperbarui, dan menghapus package.
 
 NPM juga membantu mengatur dependency proyek melalui file package.json serta menyimpan package yang diinstal dalam folder node_modules.
 
-## SPECIFICATIONS
+## Specifications
 Spesifikasi	Keterangan
 Nama	Node Package Manager (NPM)
 Jenis	Package Manager
@@ -339,7 +340,7 @@ Konfigurasi proyek	package.json
 Penyimpanan package	node_modules
 Keamanan	NPM Audit
 
-## COMPATIBILITY
+## Compatibility
 NPM memiliki kompatibilitas dengan berbagai sistem operasi dan teknologi yang mendukung Node.js.
 1. Sistem Operasi
 NPM dapat digunakan pada sistem operasi yang mendukung Node.js, seperti:
@@ -360,7 +361,7 @@ Selain NPM, proyek Node.js juga dapat menggunakan package manager lain, seperti:
 - Yarn: Package manager alternatif untuk mengelola dependency.
 - pnpm: Package manager yang mengelola package dengan penggunaan penyimpanan yang lebih efisien.
 
-## REFERENCE
+## Reference
 1. Node.js NPM – W3Schools
 
 Dokumentasi mengenai pengertian NPM, package, cara mengunduh dan menggunakan package, global packages, updating packages, serta uninstalling packages.
