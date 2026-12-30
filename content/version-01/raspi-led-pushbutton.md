@@ -3,7 +3,7 @@ date: 2026-12-28T20:43:00+07:00
 title: "Raspberry Pi LED & Pushbutton"
 group: "Raspberry Pi"
 sorts: 102
-terms: "programing"
+terms: "hardware"
 owner: Muhamad Rayhan Athallah
 description: "Dokumentasi dasar pengendalian komponen output LED dan input Pushbutton pada Raspberry Pi menggunakan antarmuka GPIO dan bahasa pemrograman Python."
 ---
