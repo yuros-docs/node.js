@@ -1,8 +1,8 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09.00+07.00
 title: Nodejs eror handling
 group: Nodejs
-sorts: 25
+sorts: 12
 terms: eror. exception, try, catch, finally, callback
 owner: Fiona Ardelia Syafa
 description: Penjelasan mengenai penanganan kesalahan dalam aplikasi Nodejs
