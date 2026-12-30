@@ -3,7 +3,7 @@ date: 2026-12-28T18:01:00+07:00
 title: "Node.js Crypto: DiffieHellman"
 group: "Node.js"
 sorts: 113
-terms: "programing"
+terms: "runtime"
 owner: Fakhrul Rozi Armadani
 description: "Rangkuman lengkap kelas DiffieHellman pada modul crypto Node.js dalam bahasa Indonesia berdasarkan referensi W3Schools, mencakup tabel metode, 5 contoh kode, keamanan dan privasi, ringkasan teknis, spesifikasi, kompatibilitas, serta daftar referensi APA."
 ---
