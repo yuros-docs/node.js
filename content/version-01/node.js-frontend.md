@@ -47,7 +47,9 @@ app.get('/api/buku', (req, res) => {
   ]);
 });
 
-app.listen(3000, () => console.log('API berjalan di port 3000'));
+app.listen(8080, () => {
+  console.log('Server running on port 8080');
+});
 ```
 
 **Output / Hasil:**
@@ -65,25 +67,31 @@ React mengambil data dari backend Node.js menggunakan `fetch()` dan `useEffect`.
 **Source Code**
 
 ```jsx
-import { useEffect, useState } from 'react';
+import { useState, useEffect } from 'react';
 
-function DaftarBuku() {
+function App() {
   const [buku, setBuku] = useState([]);
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch('http://localhost:3000/api/buku')
-      .then((res) => res.json())
-      .then((data) => setBuku(data));
+    fetch('http://localhost:8080/api/buku')
+      .then(res => res.json())
+      .then(data => {
+        setBuku(data);
+        setLoading(false);
+      });
   }, []);
 
   return (
-    <ul>
-      {buku.map((item) => <li key={item.id}>{item.judul}</li>)}
-    </ul>
+    <div>
+      {loading ? 'Loading...' : (
+        <ul>{buku.map(item => <li key={item.id}>{item.judul}</li>)}</ul>
+      )}
+    </div>
   );
 }
 
-export default DaftarBuku;
+export default App;
 ```
 
 **Output / Hasil:**
@@ -92,7 +100,7 @@ export default DaftarBuku;
 React menampilkan daftar judul buku yang dikirim backend.
 ```
 
-**Penjelasan:** `useEffect()` menjalankan permintaan ketika komponen pertama kali ditampilkan. `useState()` menyimpan hasil API, lalu `map()` menampilkan setiap buku.
+**Penjelasan:** `useEffect()` mengambil data saat komponen pertama kali tampil. State `loading` menampilkan status sebelum data diterima.
 
 ### 3. Mengambil Data API dengan Vue
 
@@ -101,24 +109,31 @@ Vue menggunakan `fetch()` untuk meminta data dari backend.
 **Source Code**
 
 ```html
-<script setup>
-import { ref, onMounted } from 'vue';
-
-const buku = ref([]);
-
-onMounted(async () => {
-  const response = await fetch('http://localhost:3000/api/buku');
-  buku.value = await response.json();
-});
-</script>
-
 <template>
-  <ul>
-    <li v-for="item in buku" :key="item.id">
-      {{ item.judul }}
-    </li>
-  </ul>
+  <div>
+    <h2>Daftar Buku</h2>
+    <div v-if="loading">Loading...</div>
+    <ul v-else>
+      <li v-for="item in buku" :key="item.id">{{ item.judul }}</li>
+    </ul>
+  </div>
 </template>
+
+<script>
+export default {
+  data() {
+    return { buku: [], loading: true };
+  },
+  created() {
+    fetch('http://localhost:8080/api/buku')
+      .then(response => response.json())
+      .then(data => {
+        this.buku = data;
+        this.loading = false;
+      });
+  }
+};
+</script>
 ```
 
 **Output / Hasil:**
@@ -127,7 +142,7 @@ onMounted(async () => {
 Daftar judul buku muncul pada halaman Vue setelah data diterima dari API.
 ```
 
-**Penjelasan:** `onMounted()` menjalankan kode setelah komponen dipasang. `ref()` menyimpan data reaktif, sedangkan `v-for` mengulang data untuk ditampilkan.
+**Penjelasan:** `data()` menyimpan state, `created()` mengambil data, dan `v-for` menampilkannya.
 
 ### 4. Mengambil Data API dengan Angular
 
@@ -139,20 +154,25 @@ Angular dapat menggunakan HttpClient untuk berkomunikasi dengan API Node.js.
 // buku.service.ts
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
+import { Observable } from 'rxjs';
 
-@Injectable({ providedIn: 'root' })
-export class BukuService {
-  constructor(private http: HttpClient) {}
-
-  ambilBuku() {
-    return this.http.get('http://localhost:3000/api/buku');
-  }
+interface Buku {
+  id: number;
+  judul: string;
 }
 
-// Di component:
-// this.bukuService.ambilBuku().subscribe(data => {
-//   this.buku = data;
-// });
+@Injectable({
+  providedIn: 'root'
+})
+export class BukuService {
+  private apiUrl = 'http://localhost:8080/api/buku';
+
+  constructor(private http: HttpClient) { }
+
+  getBuku(): Observable<Buku[]> {
+    return this.http.get<Buku[]>(this.apiUrl);
+  }
+}
 ```
 
 **Output / Hasil:**
@@ -161,7 +181,7 @@ export class BukuService {
 Service mengirim GET request ke `/api/buku` dan menerima data dari server.
 ```
 
-**Penjelasan:** `HttpClient` adalah layanan Angular untuk melakukan permintaan HTTP. Pastikan HttpClient sudah disediakan pada konfigurasi aplikasi sesuai versi Angular.
+**Penjelasan:** Service mengembalikan `Observable<Buku[]>` yang dapat di-*subscribe* oleh komponen. `HttpClient` perlu disediakan pada konfigurasi aplikasi.
 
 ### 5. Mengambil Data API dengan Svelte
 
@@ -171,22 +191,27 @@ Svelte dapat mengambil data dari backend ketika komponen dibuat.
 
 ```html
 <script>
+  import { onMount } from 'svelte';
   let buku = [];
+  let loading = true;
 
-  async function ambilBuku() {
-    const response = await fetch('http://localhost:3000/api/buku');
+  onMount(async () => {
+    const response = await fetch('http://localhost:8080/api/buku');
     buku = await response.json();
-  }
-
-  ambilBuku();
+    loading = false;
+  });
 </script>
 
 <h2>Daftar Buku</h2>
-<ul>
-  {#each buku as item (item.id)}
-    <li>{item.judul}</li>
-  {/each}
-</ul>
+{#if loading}
+  <p>Loading...</p>
+{:else}
+  <ul>
+    {#each buku as item (item.id)}
+      <li>{item.judul}</li>
+    {/each}
+  </ul>
+{/if}
 ```
 
 **Output / Hasil:**
@@ -195,19 +220,40 @@ Svelte dapat mengambil data dari backend ketika komponen dibuat.
 Svelte menampilkan judul buku dari data JSON yang dikirim backend.
 ```
 
-**Penjelasan:** Fungsi `ambilBuku()` meminta data ke API. Variabel `buku` diperbarui setelah respons diterima, lalu blok `{#each}` menampilkan setiap data.
+**Penjelasan:** `onMount()` mengambil data setelah komponen dipasang, lalu blok `{#each}` menampilkannya.
 
 ## Security and Privacy
 
-Ketika frontend berkomunikasi dengan backend Node.js, data dikirim melalui API. Karena itu, data yang dikirim perlu diperhatikan agar tidak mudah diakses oleh pihak yang tidak berhak. Penggunaan HTTPS, pengaturan CORS, dan validasi data dapat membantu menjaga keamanan komunikasi antara frontend dan backend.
+| Aspek | Risiko | Langkah Pencegahan |
+| --- | --- | --- |
+| CORS terbuka | `cors()` tanpa opsi mengizinkan semua origin | Batasi: `cors({ origin: process.env.FRONTEND_URL })` |
+| Data dalam perjalanan | Data dapat disadap | Gunakan HTTPS |
+| Masukan pengguna | Serangan injeksi atau XSS | Validasi masukan di server |
+| Rahasia aplikasi | Kunci di frontend dapat dibaca pengguna | Simpan di server melalui *environment variable* |
+| Permintaan berlebihan | Server kewalahan | Terapkan *rate limiting* dan `helmet` |
 
 ## Technical Summary
 
 Node.js dapat digunakan sebagai backend yang menyediakan API untuk frontend. Framework seperti React, Vue, Angular, dan Svelte dapat mengambil data dari backend tersebut untuk ditampilkan kepada pengguna.
 
+## Spesifications
+
+| Spesifikasi | Keterangan |
+| --- | --- |
+| Backend | Node.js dan Express, port 8080 |
+| Endpoint | `GET /api/buku` |
+| Format data | JSON |
+| Paket backend | `express`, `cors` |
+| Frontend | React, Vue (Options API), Angular, Svelte |
+
 ## Compability
 
-Node.js dapat digunakan sebagai backend yang menyediakan API untuk frontend. Framework seperti React, Vue, Angular, dan Svelte dapat mengambil data dari backend tersebut untuk ditampilkan kepada pengguna.
+| Teknologi | Dukungan | Keterangan |
+| --- | --- | --- |
+| React | Didukung | `useState`, `useEffect` |
+| Vue | Didukung | Options API |
+| Angular | Didukung | `HttpClient` |
+| Svelte 4 / 5 | Didukung | Sintaks gaya Svelte 4 (mode *legacy* pada Svelte 5) |
 
 ## Reference
 
