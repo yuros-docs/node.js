@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T09:00:00+07:00
-title: "RasPi WebSocket"
-group: "NodeJS"
+title: "raspi websocket"
+group: "nodenjs"
 sorts: 1
-terms: "programing"
+terms: "runtime"
 owner: Laras Kinanthi Annanto
-description: "Web server dengan WebSocket untuk mengontrol LED di RAspberyy Pi"
+description: "web server dengan WebSocket untuk mengontrol led di raspberyy pi"
 ---
 
 ## General
@@ -233,19 +233,28 @@ socket.broadcast.emit('light', 1):
 ```
 
 ## Security and Privacy
-Contain of information about security and privacy
+contoh ini memakai http tanpa enkripsi dan tanpa autentikasi, sehingga siapapun yang bisa mengakses port 8080 bisa mengontrol LED. hanya digunakan jaringan lokal terpercaya dan jangan buka port tersebut ke internet. untuk pemakaian nyatanya, tambahkan HTTPS, login, dan validasi data dari client.
 
 ## Technical Summary
-Contain of information about tecnical things
+server HTTP node.js mengirim `index.html` ke browser, lalu socket.IO menangani komunikasi dua arah. perubahan checkbox diteruskan ke GPIO 4 (LED). perubahan push button di GPIO 17 mengubah LED dan dikirim ke semua browser yang terhubung
 
 ## Spesifications
-Contain of information about technology spesification
+| Komponen | Spesifikasi |
+| --- | --- | 
+| Port server | 8080 |
+| Protokol | HTTP dan Socket.IO (Websocket, dengan cadangan HTTP long-polling) |
+| Output | GPIO 4 (LED) |
+| Input | GPPIO 17 (push button) |
+| Debounce | 30 ms|
 
 ## Compability
-Raspberry Pi 3, 4, 5, dan Zero 2 W dengan Node.js.
+| Komponen | Dukungan |
+| --- | --- |
+| Perangkat | Raspberry Pi 3, 4, 5, dan Zero 2 W |
+| Sistem operasi | Raspberry Pi OS (64-bit) |
+| Runtime | Node.js 20.11 atau lebih baru |
+| Library | `socket.io`, `rpi-io` |
 
 ## Reference
-
-list of reference for documentation compilation, Use APA Style of citation
 - ref 1 : ref 1: W3Schools. (n.d.). *Node.js and Raspberry Pi - Webserver with WebSocket*. https://www.w3schools.com/nodejs/nodejs_raspberrypi_webserver_websocket.asp
 
