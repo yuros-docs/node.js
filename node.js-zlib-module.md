@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: Node.js Zlib Module
 group: Node.js
 sorts: 4
-terms: programming
+terms: framework
 owner: Selly Chandra Kirana
 description: Dokumentasi dan 5 contoh penggunaan modul bawaan zlib di Node.js untuk kompresi dan dekompresi data.
 ---
