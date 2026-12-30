@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28
-Title: "Node.js Util Module"
-Group: "Node.js"
-Sorts: 31
-Terms: "Programing"
-Owner: Mohandes Faiz Ezzati
-Description: "Dokumentasi penggunaan modul bawaan util di Node.js untuk pemformatan string, inspeksi objek, dan konversi Promise."
+date: 2026-12-28
+title: "Node.js Util Module"
+group: "Node.js"
+sorts: 31
+terms: "Programing"
+owner: Mohandes Faiz Ezzati
+description: "Dokumentasi penggunaan modul bawaan util di Node.js untuk pemformatan string, inspeksi objek, dan konversi Promise."
 ---
 
 ## General
@@ -21,22 +21,53 @@ Beberapa metode utama dalam modul Node.js Util meliputi:<br>
 
 ## Example
 
-Contain of example of code
+### code snippet 1
+```javascript
+const util = require('util');
 
-### Contoh 1
-![Nodejs-Util 1](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-util-module1.png)
+const teksFormat = util.format('Nama: %s, Absen: %d', 'Faiz', 11);
+console.log('Util 1:', teksFormat);
+```
 
-### Contoh 2
-![Nodejs-Util 2](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-util-module2.png)
+### code snippet 2
+```javascript
+const util = require('util');
 
-### Contoh 3
-![Nodejs-Util 3](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-util-module3.png)
+const dataNested = { kelas: 'Ilmu Perpustakaan', detail: { semester: 3, aktif: true } };
+console.log('Util 2:', util.inspect(dataNested, { colors: false, depth: 2 }));
+```
 
-### Contoh 4
-![Nodejs-Util 4](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-util-module4.png)
+### code snippet 3
+```javascript
+const util = require('util');
 
-### Contoh 5
-![Nodejs-Util 5](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-util-module5.png)
+const hariIni = new Date();
+console.log('Util 3 (isDate):', util.types.isDate(hariIni));
+```
+
+### code snippet 4
+```javascript
+const util = require('util');
+
+function sapaCallback(nama, callback) {
+  setTimeout(() => callback(null, `Halo, ${nama}!`), 100);
+}
+const sapaPromise = util.promisify(sapaCallback);
+sapaPromise('Mohandes').then((hasil) => console.log('Util 4:', hasil));
+```
+
+### code snippet 5
+```javascript
+const util = require('util');
+
+const encoder = new util.TextEncoder();
+const hasilByte = encoder.encode('Node.js');
+console.log('Util 5 (Byte):', hasilByte);
+```
+
+## Security and Privacy
+• Pembatasan Kedalaman Inspeksi Log: Penggunaan `util.inspect()` pada objek besar atau data permintaan jaringan tanpa batas `depth` atau penyaringan properti berpotensi mencatat data sensitif (seperti token sesi atau kredensial) ke dalam berkas log server.<br>
+• Pencegahan Format String Injection: Jangan meneruskan string masukan pengguna secara langsung sebagai argumen pertama (`format`) pada `util.format()`, melainkan letakkan sebagai argumen nilai setelah penanda `%s`.
 
 ## Technical Summary
 • Efisiensi Asynchronous Modern: Fungsi `util.promisify()` memudahkan integrasi fungsi-fungsi lama Node.js agar dapat digunakan bersama sintaksis modern `async/await`.<br>
