@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29T09.00+07.00
+date: 2026-12-29T09:00:00+07:00
 title: Nodejs promises
 group: Nodejs
 sorts: 10
-terms: programming
+terms: framework
 owner: Fiona Ardelia Syafa
 description: Penjelasan mengenai promise buat nanganin operasi asinkron dalam Nodejs
 ---
