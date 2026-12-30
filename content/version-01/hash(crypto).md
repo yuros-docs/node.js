@@ -3,9 +3,9 @@ date: 2026-12-24T09:00:00+07:00
 title: "hash (crypto)"
 group: "nodejs"
 sorts: 37
-terms: "programing"
+terms: "runtime"
 owner: Aston Kelana Untara
-description: "content description"
+description: "dokumentasi hash (crypto)"
 ---
 
 ## General
@@ -124,26 +124,36 @@ Stream    : Hash dan Hmac turunan Transform; Sign dan Verify turunan
             Writable.
 ```
 ## Compability
-```
-createHash, createHmac, createSign, createVerify, update,
-digest, sign, verify                     : sejak Node 0.1.92
-timingSafeEqual                          : 6.6.0
-generateKeyPairSync                      : 10.12.0
-KeyObject, createSecretKey               : 11.6.0
-crypto.sign() / crypto.verify()          : 12.0.0
-hash.copy()                              : 13.1.0
-Encoding 'base64url'                     : 14.18.0 / 15.7.0
+| Fitur / API | Versi Node.js | Catatan |
+| --- | --- | --- |
+| `createHash`, `createHmac`, `createSign`, `createVerify`, `update`, `digest`, `sign`, `verify` | 0.1.92 | Sejak rilis awal |
+| `timingSafeEqual` | 6.6.0 | - |
+| `generateKeyPairSync` | 10.12.0 | - |
+| `KeyObject`, `createSecretKey` | 11.6.0 | - |
+| `crypto.sign()` / `crypto.verify()` | 12.0.0 | - |
+| `hash.copy()` | 13.1.0 | - |
+| Encoding `'base64url'` | 14.18.0 / 15.7.0 | - |
 
-Status rilis per Desember 2026:
-- Node 26 : LTS (sejak Oktober 2026), disarankan untuk proyek baru.
-- Node 24 : LTS maintenance, sampai April 2028.
-- Node 22 : LTS maintenance, sampai April 2027.
-- Node 20 ke bawah : sudah end-of-life.
+| Versi Node.js | Status (per Desember 2026) | Keterangan |
+| --- | --- | --- |
+| Node 26 | LTS | Sejak Oktober 2026; disarankan untuk proyek baru |
+| Node 24 | LTS maintenance | Sampai April 2028 |
+| Node 22 | LTS maintenance | Sampai April 2027 |
+| Node 20 ke bawah | End-of-life | Sudah tidak didukung |
 
-Sistem operasi: Windows, Linux, macOS.
-Browser: 'node:crypto' tidak tersedia; gunakan Web Crypto API.
-Daftar algoritma bergantung pada versi OpenSSL; cek dengan getHashes().
-```
+| Aspek | Detail |
+| --- | --- |
+| Sistem operasi | Windows, Linux, macOS |
+| Browser | `node:crypto` tidak tersedia; gunakan Web Crypto API |
+| Algoritma | Bergantung pada versi OpenSSL; cek dengan `getHashes()` |
 ## Reference
 
-w3schools.com
+W3Schools. (n.d.). Hash (Crypto). https://www.w3schools.com/nodejs/ref_hash.asp
+
+W3Schools. (n.d.). Hmac (Crypto). https://www.w3schools.com/nodejs/ref_hmac.asp
+
+W3Schools. (n.d.). Sign (Crypto). https://www.w3schools.com/nodejs/ref_sign.asp
+
+W3Schools. (n.d.). Verify (Crypto). https://www.w3schools.com/nodejs/ref_verify.asp
+
+Node.js Releasers. (2026). Evolving the Node.js Release Schedule . https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule
