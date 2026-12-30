@@ -1,9 +1,9 @@
 ---
-date: 2026-12-26
+date: 2026-12-24T09:00:00+07:00
 title: "Node.js Advanced Debugging"
 group: "Node.js"
 sorts: 1
-terms: "programming"
+terms: "runtime"
 owner: Salsabila Lutfiyah Azizah (1251170094-3C)
 description: "Transliterasi dan 5 contoh teknik debugging lanjutan pada Node.js."
 ---
@@ -70,4 +70,4 @@ Node.js menyediakan protokol inspector terbina dalam dan API konsol diagnostik u
 | `console.trace()` & `console.time()` | Disokong | Disokong | Output terus ke konsol |
 
 ## Reference
-Node.js Advanced Debugging. W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/nodejs/nodejs_debugging_advanced.asp
+Node.js Advanced Debugging. (t.t.). W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/nodejs/nodejs_debugging_advanced.asp
