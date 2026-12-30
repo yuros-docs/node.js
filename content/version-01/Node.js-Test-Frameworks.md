@@ -1,9 +1,9 @@
 ---
-date: 2026-12-26
+date: 2026-12-24T09:00:00+07:00
 title: "Node.js Test Frameworks"
 group: "Node.js"
 sorts: 3
-terms: "programming"
+terms: "runtime"
 owner: Salsabila Lutfiyah Azizah (1251170094-3C)
 description: "Transliterasi dan 5 contoh rangka kerja pengujian Node.js seperti Jest"
 ---
@@ -70,4 +70,4 @@ Rangka kerja seperti Jest menyatukan runner, matcher, hook kitaran hayat, dan mo
 | Jasmine | Disokong | `spyOn()` | Bergantung pada *runner*/plugin |
 
 ## Reference
-Node.js Testing Frameworks. W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/nodejs/nodejs_testing_frameworks.asp
+Node.js Testing Frameworks. (t.t.). W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/nodejs/nodejs_testing_frameworks.asp
