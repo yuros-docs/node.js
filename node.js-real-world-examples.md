@@ -4,7 +4,7 @@
 | **title** | Node.js Real-World Examples |
 | **group** | Node.js |
 | **sorts** | 4 |
-| **terms** | programing |
+| **terms** | framework |
 | **owner** | Selly Chandra Kirana |
 | **description** | Transliterasi dan contoh penerapan nyata Node.js dalam pengembangan aplikasi web, REST API, server real-time, dan pengelolaan file. |
 
