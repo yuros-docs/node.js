@@ -1,4 +1,3 @@
-
 ---
 date: 2026-12-29T09.00+07.00
 title: Nodejs promises
@@ -9,34 +8,31 @@ owner: Fiona Ardelia Syafa
 description: Penjelasan mengenai promise buat nanganin operasi asinkron dalam Nodejs
 ---
 
-
-# General
-
-## 1. Pengertian Nodejs promise
+## General
 promise merupakan objek yang didalam javascript yang digunain buat nangangin hasil dari suatu operasi asinkron. Promise ngasih informasi mengenai suatu proses itu berhasil diselesaiin atau malag gagal
 Promise punya 3 status utama:
 1. pending: proses nya masih belum ada status berhasil atau gagal
 2. fulfilled: proses nya berhasil selsai
 3. rejected: proses nya gagal
 
-## 2. Membuat promise
+### Membuat promise
 promise dibuat menggunakan `new Promise()` dengan dua parameter, yaitu:
 
 - resolve: buat menandakan bahwa proses berhasil
 - reject: buat menandakan bahwa proses mengalami kegagalan
 
-## 3. Metode dalam promise
+### Metode dalam promise
 1. then(): buat menangani hasil promise yang berhasil selsai
 2. catch(): buat menangani promise yang gagal
 3. finally(): buat menjalankan kode pas promise selsai, yang berhasil maupun gagal
 
-## 4. Promise.all()
+### Promise.all()
 buat menjalankan beberapa promise secara barengan dan nunggu semua selsai. Kalo salah satu promise nya menolak, promise.all bakal langsung ngasilin status rejected
 
-## 5. Promise.race()
+### Promise.race()
 buat mendapatkan hasil promise pertama yang selesai. yang berhasil atau yang gagal
 
-# Attribute
+## Attribute
 - promise: objek buat ngelola proses asinkron
 - pending: status pas proses belum selesai
 - fulfilled: status pas proses berhasil
@@ -49,9 +45,9 @@ buat mendapatkan hasil promise pertama yang selesai. yang berhasil atau yang gag
 - promise.all(): nunggu semua promise selsai
 - promise.race(): ngambil hasil promise pertama yang selsai
 
-# Example
+## Example
 
-## Code Snippet 1 
+### Code Snipet 1 
 membuat promise 
 const janji = new Promise((resolve, reject) => {
     let berhasil = true;
@@ -65,7 +61,7 @@ const janji = new Promise((resolve, reject) => {
 
 console.log(janji);
 
-## Code Snippet 2 
+### Code Snipet 2 
 menggunakan then()
 const janji = new Promise((resolve) => {
     resolve("Selamat datang!");
@@ -75,7 +71,7 @@ janji.then((hasil) => {
     console.log(hasil);
 });
 
-## Code Snippet 3
+### Code Snipet 3
 menggunakan catch()
 const janji = new Promise((resolve, reject) => {
     reject(new Error("Data tidak ditemukan"));
@@ -85,7 +81,7 @@ janji.catch((error) => {
     console.log(error.message);
 });
 
-## Code Snippet 4
+### Code Snipet 4
 menggunakan finally()const janji = Promise.resolve("Proses berhasil");
 
 janji
@@ -99,7 +95,7 @@ janji
         console.log("Proses telah selesai");
     });
 
-## Code Snippet 5
+### Code Snipet 5
 menggunakan promise.all()
 const proses1 = Promise.resolve("Data mahasiswa");
 const proses2 = Promise.resolve("Data nilai");
@@ -114,19 +110,24 @@ Promise.all([proses1, proses2, proses3])
         console.log("Terjadi kesalahan:", error.message);
     });
 
-# Security and Privacy
+## Security and Privacy
 penggunaan Promise dapat berkaitan dengan keamanan dan privasi, terutama pas menangani data dari jaringan, file, atau database. Salah satunya hal yang harus diliat itu buat pastiin data yang diterima dari layanan lain diperiksa sebelum digunakan
 
 # Technical Summary
 Promise merupakan mekanisme javascript buat menangani operasi asinkron. Promise memiliki tiga status, yaitu pending, fulfilled, dan rejected
-# Compatibility
-promise bisa digunakan bareng berbagai fitur dalam javascript, seperti:
-1. Nodejs: buat menjalankan javascript diluar browser
-2. file system: buat baca dan nulis file secara asinkron
-3. database: buat ngelakuin operasi pengambilan dan penyimpanan data
-4. HTTP/API: buat ngelakuin komunikasi sama layanan jaringan
-5. promise dan async/await: buat ngelola proses asinkron
 
-# Reference
+## Spesification
+tidal ditemukan
+
+## Compatibility
+| No. | Promise bisa digunakan bareng berbagai fitur dalam JavaScript |
+|---|---|
+| 1. | Node.js: buat menjalankan JavaScript di luar browser |
+| 2. | File System: buat baca dan nulis file secara asinkron |
+| 3. | Database: buat ngelakuin operasi pengambilan dan penyimpanan data |
+| 4. | HTTP/API: buat ngelakuin komunikasi sama layanan jaringan |
+| 5. | Promise dan Async/Await: buat ngelola proses asinkron |
+
+## Reference
 W3Schools. (n.d.). *Node.js Promises*. Retrieved December 27, 2026, from https://www.w3schools.com/nodejs/nodejs_promises.asp
 
