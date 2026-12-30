@@ -12,9 +12,9 @@ description: "Memahami autentikasi dan keamanan API pada aplikasi Node.js."
 
 Autentikasi API adalah proses untuk memeriksa identitas pengguna atau aplikasi yang meminta akses ke API Node.js. Tujuannya supaya server dapat membedakan permintaan yang boleh masuk dan yang tidak boleh masuk. Dengan autentikasi, data dan fitur tertentu tidak langsung terbuka untuk semua orang.
 
-Beberapa metode autentikasi yang umum digunakan adalah Session-based, JWT atau token-based, API keys, OAuth 2.0, Basic Authentication, dan MFA. Session-based menyimpan informasi sesi di server dan biasanya mengirim ID sesi melalui cookie. JWT menggunakan token yang dikirim klien pada header Authorization. API key memakai kunci khusus untuk mengenali aplikasi pemanggil. OAuth 2.0 digunakan untuk memberikan akses melalui penyedia identitas atau layanan pihak ketiga. Basic Authentication mengirim username dan password yang di-encode dengan Base64, sedangkan MFA menambahkan langkah verifikasi lain selain password.
+Ada beberapa metode autentikasi yang umum digunakan, yaitu Session-Based Authentication, JWT (Token-Based Authentication), API Key Authentication, dan OAuth 2.0. Session-Based menggunakan session untuk menyimpan informasi pengguna di server. JWT menggunakan token yang dikirim oleh pengguna ketika meminta akses. API Key menggunakan kunci khusus untuk mengenali aplikasi yang mengakses API. Sementara itu, OAuth 2.0 memungkinkan aplikasi memperoleh akses melalui penyedia layanan lain, misalnya Google.
 
-Autentikasi perlu didukung praktik keamanan, misalnya memakai HTTPS, melakukan hashing password dengan bcrypt atau Argon2, membatasi percobaan login, memvalidasi input, dan menjaga token atau kunci rahasia agar tidak bocor. Base64 bukan enkripsi, sehingga Basic Authentication harus digunakan melalui HTTPS.
+Setiap metode memiliki cara kerja yang berbeda. Pemilihan metode dapat disesuaikan dengan kebutuhan aplikasi. Autentikasi juga perlu didukung dengan keamanan seperti penggunaan HTTPS serta penyimpanan token, password, dan API key secara aman.
 
 ## Attribute
 
@@ -502,17 +502,22 @@ Node.js dapat menggunakan beberapa metode autentikasi API, yaitu Session-Based A
 
 ## Spesifications
 
-- Paradigma: Pemrograman berorientasi objek (*Object-Oriented Programming* / OOP) berbasis *class* (mendukung *single inheritance* melalui `extends` serta *multiple inheritance* untuk tipe melalui `interface`).
-- Bahasa Pemrograman: Java (dikompilasi menjadi *bytecode* dan dijalankan di atas JVM / *Java Virtual Machine*).
-- Pengelolaan Memori: Alokasi objek dilakukan di *heap* menggunakan kata kunci `new` dengan pembersihan otomatis oleh *Garbage Collector*.
-- Pilar Utama yang Didukung: *Encapsulation*, *Inheritance*, *Polymorphism*, *Abstraction*, dan *Composition*.
-- Access Modifier: `private`, `default` (package-private), `protected`, dan `public` untuk mengatur visibilitas atribut maupun *method*.
-- Tipe Data Dasar OOP: *Class*, *Object*, *Abstract Class*, dan *Interface*.
-- Lingkungan Eksekusi: Memerlukan JDK (*Java Development Kit*) untuk kompilasi (`javac`) dan JRE/JVM untuk menjalankan program (`java`).
+| Spesifikasi | Keterangan |
+| --- | --- |
+| Runtime | Node.js dengan Express |
+| Metode | Session, JWT, OAuth 2.0, API key |
+| Paket | `express-session`, `body-parser`, `jsonwebtoken`, `passport`, `passport-google-oauth20` |
+| Header | `Authorization: Bearer <token>` dan `x-api-key` |
+| Kode status | 401 belum terautentikasi, 403 ditolak |
 
 ## Compability
 
-Metode autentikasi API pada Node.js bisa dipakai bersama framework Express.js. Beberapa library yang mendukung penerapannya antara lain `express-session` untuk session, `jsonwebtoken` untuk JWT, serta `passport` dan strategi tambahannya untuk OAuth 2.0. Sistem autentikasi ini juga bisa dihubungkan dengan frontend seperti React, Vue, atau Angular melalui permintaan ke endpoint API.
+| Teknologi | Dukungan | Keterangan |
+| --- | --- | --- |
+| Express | Didukung | Seluruh contoh |
+| Passport 0.6+ | Didukung | `req.logout()` wajib memakai *callback* |
+| Google OAuth 2.0 | Didukung | Memerlukan Client ID dan Secret |
+| React, Vue, Angular | Didukung | Mengakses endpoint melalui HTTP |
 
 ## Reference
 
