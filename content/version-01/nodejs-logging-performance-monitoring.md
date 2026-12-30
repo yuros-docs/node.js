@@ -6,9 +6,11 @@
 | title | Node logging, monitoring dan performance |
 | group | 3C |
 | sorts | 7 |
-| terms | "programing" |
+| terms | framework |
 | owner | Sabrina Aulia Hafazah |
 | description | Penjelasan node.js logging, monitoring, dan performance |
+
+---
 
 ## General
 
