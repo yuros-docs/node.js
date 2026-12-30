@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| **date** | 2026-12-29 T09:00:00+07:00|
-| **title** | Node.js MySQL Update |
-| **group** | Node.js |
-| **sorts** | 56 |
-| **terms** | programing |
-| **owner** | Muhamad Zulfi Alfa Rhizzi |
-| **description** |  Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Node.js MySQL Update |
+---
+date: 2026-12-24T09:00:00+07:00
+title: "Node.js MySQL Update"
+group: "Node.js"
+sorts: 56
+terms: "programing"
+owner: Muhamad Zulfi Alfa Rhizzi
+description: "Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Node.js MySQL Update"
+---
 
 ## General
 Di Node.js pakai library mysql, perintah UPDATE dipakainya buat ngubah data yang udah ada di tabel. Bagian WHERE penting sekali buat nentuin baris mana yang mau diubah, jadi kalau lupa nulis WHERE, semua baris di tabel bisa ikut berubah. Setelah kueri jalan, MySQL ngirim objek result yang isinya info kayak affectedRows atau baris yang kena/cocok dan changedRows yaitu baris yang isinya beneran ke ganti.
@@ -144,7 +144,13 @@ Contoh 5 ini update harga massal (naik 10%). Kita hitung nilai baru langsung dar
 ## Technical Summary
 SQL nyaring baris yang cocok dulu, baru ngubah nilainya, kalau di Node.js kueri jalan lewat callback jadi con.end() ditaruh setelah hasil kueri beres.
 
-## Compatibility
+## Spesifications
+- Sintaks: UPDATE nama_tabel SET kolom = nilai WHERE kondisi.
+- Nilai bisa dikirim lewat placeholder ?.
+- Kueri dijalankan lewat con.query() dengan callback (err, result).
+- Informasi hasil: affectedRows dan changedRows.
+
+## Compability
 | Sistem/Database | Status | Catatan singkat |
 |--- |--- |--- |
 | Node.js + MySQL | Tersedia | Mendukung UPDATE, result.affectedRows, dan changedRows |
@@ -152,4 +158,4 @@ SQL nyaring baris yang cocok dulu, baru ngubah nilainya, kalau di Node.js kueri 
 | Paket mysql yang lama | Terbatas | Aman buat latihan lokal dan proyek baru seringnya pakai mysql2 |
 
 ## Reference
-W3Schools. (n.d.). Node.js MySQL update. W3Schools Online Web Tutorials. https://www.w3schools.com/nodejs/nodejs_mysql_update.asp
+- ref 1: W3Schools. (n.d.). Node.js MySQL update. W3Schools Online Web Tutorials. https://www.w3schools.com/nodejs/nodejs_mysql_update.asp
