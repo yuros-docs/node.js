@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-29
 title: Node V8 Engine, Node Architecture, dan Node Event Loop
 group: 3
-sorts: 3
+sorts: 7,8,9
 terms: Node V8 Engine, Node Architecture, dan Node Event Loop
-owner: your name
+owner: SITI NUR HANIFAH
 description: dokumentasi Node V8 Engine, Node Architecture, dan Node Event Loop
 ---
 
@@ -21,7 +21,7 @@ Event Loop adalah siklus perulangan milik libuv yang mengatur kapan callback has
 
 ##Example
 Conain of example of code
-
+```
 const v8 = require('v8');
 
 function ambilUkuranRuangHeap() {
@@ -70,9 +70,10 @@ const durasiMs = (performance.now() - mulai).toFixed(2);
 console.log('\nHasil Rekap Transaksi Lunas:', ringkasan);
 console.log(`Waktu Eksekusi Pengolahan  : ${durasiMs} ms`);
 console.log('Heap Setelah Olah Data     :', ambilUkuranRuangHeap());
-
+```
 
 ###  code snipet 2
+```
 const fs = require('fs/promises');
 const crypto = require('crypto');
 const { promisify } = require('util');
@@ -84,7 +85,7 @@ const catatWaktu = (pesan) => console.log(`[+${Date.now() - mulai}ms] ${pesan}`)
 async function jalankanDemo() {
   catatWaktu('Main Thread memulai pembacaan file & hashing password...');
 
-  // fs.readFile dan crypto.pbkdf2 keduanya dikerjakan oleh Worker Thread Pool libuv
+   fs.readFile dan crypto.pbkdf2 keduanya dikerjakan oleh Worker Thread Pool libuv
   const tugasFile = fs.readFile(__filename, 'utf8').then((isi) => {
     catatWaktu(`Baca file selesai di libuv (${isi.length} karakter)`);
     return isi.length;
@@ -97,7 +98,7 @@ async function jalankanDemo() {
     })
   );
 
-  // Membuktikan Main Thread V8 tidak terblokir selama libuv bekerja di latar belakang
+ Membuktikan Main Thread V8 tidak terblokir selama libuv bekerja di latar belakang
   const timerDetak = setInterval(() => {
     catatWaktu('Main Thread tetap responsif melayani tugas lain');
   }, 15);
@@ -108,8 +109,10 @@ async function jalankanDemo() {
 }
 
 jalankanDemo();
+```
 
 ###  code snipet 3
+```
 const fs = require('fs');
 
 console.log('1. [Sync] Script utama mulai dijalankan di Call Stack');
@@ -239,11 +242,14 @@ server.listen(0, '127.0.0.1', async () => {
 
   server.close();
 });
+```
 
 ###  code snipet 5
+
+```
 const { DatabaseSync } = require('node:sqlite');
 
-// Membuka koneksi database SQLite (bisa diganti path file seperti './toko.db')
+Membuka koneksi database SQLite (bisa diganti path file seperti './toko.db')
 const db = new DatabaseSync(':memory:');
 
 db.exec(`
@@ -282,7 +288,7 @@ for (const baris of daftarPesananAwal) {
   tambahPesanan.run(...baris);
 }
 
-// Query agregasi untuk menghitung total belanja masing-masing pelanggan
+Query agregasi untuk menghitung total belanja masing-masing pelanggan
 const laporanPelanggan = db.prepare(`
   SELECT
     p.nama,
@@ -295,7 +301,7 @@ const laporanPelanggan = db.prepare(`
   ORDER BY total_belanja DESC
 `).all();
 
-// Mengolah hasil query database di JavaScript untuk penentuan status member
+Mengolah hasil query database di JavaScript untuk penentuan status member
 const laporanTerolah = laporanPelanggan.map((baris) => ({
   pelanggan: baris.nama,
   kota: baris.kota,
@@ -308,6 +314,7 @@ console.log('=== Rekap Belanja Pelanggan dari Database SQLite ===');
 console.table(laporanTerolah);
 
 db.close();
+```
 
 ## Security and Privacy
 
