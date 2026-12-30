@@ -17,7 +17,7 @@ ReadStreams merupakan aliran data yang digunakan untuk membaca isi dari suatu su
 - **net.Socket** Untuk membaca dari koneksi jaringan
 - **http.IncomingMessage** Untuk membaca isi permintaan HTTP
 
-## Atribute
+## Attribute
 ### Properti ReadStream
 1. **readStream.bytesRead** merupakan jumlah byte yang telah dibaca sejauh ini.
 2. **readStream.path** merupakan lokasi file yang sedang dibaca. hanya terdapat di `fs.ReadStream`.
