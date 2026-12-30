@@ -3,7 +3,7 @@ date: 2026-12-29T05:59:00+07:00
 title: Node.JS  Publish a Package
 group: Node.JS
 sorts: 21
-terms: "programing"
+terms: "runtime"
 owner: Raihan Ahmad Priyono
 description: panduan singkat dan sederhana cara mempublikasikan, memperbarui, dan mengelola paket Node.js di npm registry
 ---
@@ -39,33 +39,33 @@ LICENSE: Ketentuan izin penggunaan paket (contoh: MIT, ISC)
  
 ###  code snipet 1
 Inisialisasi proyek dan membuat file package.json secara otomatis
-
+```
 mkdir my-package
 cd my-package
 npm init -y
-
+```
 ###  code snipet 2
 Login ke akun npm melalui terminal dan mengecek status login
-
+```
 npm login
 npm whoami
-
+```
 ###  code snipet 3
 Mengecek apakah nama paket sudah dipakai orang lain atau belum
-
+```
 npm view nama-paket-saya
-
+```
 ###  code snipet 4
 Mempublikasikan paket ke npm registry
-
+```
 npm publish
-
+```
 ###  code snipet 5
 Memperbarui versi paket (patch) dan mempublikasikan ulang
-
+```
 npm version patch
 npm publish
-
+```
 ## Security and Privacy
 Autentikasi 2FA: Aktifkan Two-Factor Authentication (2FA) pada akun npm untuk mencegah akses ilegal saat menjalankan npm login atau npm publish
 
@@ -90,7 +90,13 @@ Encoding: UTF-8
 Opsi Tag & Akses: Mendukung publikasi dengan tag khusus (--tag beta) dan pengaturan akses publik (--access public)
 
 ## Compability
-Pernyataan ini memiliki kompabilitas dengan npm CLI, Git, Markdown, CI/CD Tools, 2FA
+| Teknologi | Status Kompabilitas | Keterangan |
+| --- | --- | --- |
+| Node.js & npm CLI | didukung penuh| Alat utama untuk membuat, menguji, dan mempublikasikan paket |
+| Git | didukung | Mendukung penggunaan .gitignore dan release tag (git tag) |
+| Markdown | didukung | Digunakan untuk menulis README.md dan CHANGELOG.md |
+| CI/CD Tools | didukung | Mendukung otomatisasi pengujian dan publikasi paket |
+| 2FA (OTP) | didukung | Didukung pada proses npm login untuk keamanan akun |
 
 ## Reference
-https://www.w3schools.com/nodejs/nodejs_publish_package.asp
+W3Schools. (n.d.). Node.js npm publish package. Diakses pada 29 Desember 2026, dari https://www.w3schools.com/nodejs/nodejs_publish_package.asp
