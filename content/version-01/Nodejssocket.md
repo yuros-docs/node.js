@@ -1,16 +1,14 @@
 ---
-date: 2026-12-27 20:32:00 +0700
-title: Socket (dgram, net, tls)
-group: Node.js
-sorts: 25
-terms: programming
+date: 2026-12-27T09:00:00+07:00
+title: "Socket (dgram, net, tls)"
+group: "Node.js"
+sorts: "119"
+terms: "Framework"
 owner: Naura Tsabita
-description: penjelasan mengenai node.js bagian socket 
+description: "penjelasan mengenai node.js bagian socket" 
 ---
-# Socket (dgram, net, tls)
 
-# General
-## Definisi
+## General
 socket merupakan penghubung yang membuat dua program bisa saling bertukar data lewat jaringan. sifat nya ini dua arah (_duplex stream_), jadi data bisa diterima dan dikirim melalui koneksi yang sama. di dalam modul node.js berasal dari `net` dan dapat digunakan di sisi client maupun server.
 
 socket juga berperan sebagai penghubung antara program atau server lainnya melalui koneksi TCP maupun IPC. di dalamnya terdapat beragam metode dan event yang bisa digunakan untuk mengatur jalannya koneksi, mulai dari membuat koneksi, bertukar data,  dan mengakhiri koneksi.
@@ -26,7 +24,7 @@ const socket = new net.Socket();
 
 Kode ini menggunakan `require` untuk memuat modul `net`, modul bawaan Node. js yang menangani koneksi jaringan. Berikutnya, `new net.Socket()` membentuk objek Socket lalu menaruhnya ke dalam variabel `socket`. Socket itu belum terhubung ke tujuan mana pun sebelum perintah `socket. connect()` dijalankan.
 
-# Attribute
+## Attribute
 ### Properti socket
 1. **socket.bufferSize** jumlah byte yang masih berada di buffer dan belum terkirim.
 2. **socket.bytesRead** jumlah byte yang diterima socket.
@@ -39,7 +37,7 @@ Kode ini menggunakan `require` untuk memuat modul `net`, modul bawaan Node. js y
 9. **socket.remoteFamily** jenis IP dari soket jarak jauh
 10. **socket.remotePort** nomor port di pihak sebrang.
 
-## Metode socket
+### Metode socket
 1. **socket.connect(options[, connectListener])** menyambungkan socket ke alamat dan port tujuan. pengaturannya ditulis dalam `options` dan mencakup `port`, `host`, `localAddress`, `localPort`, dan lainnya.
 2. **socket.connect(path[, connectListener])** menyambungkan socket lewat jalur IPC
 3. **socket.connect(port[, host][, connectListener])** menghubungkan socket dengan langsung menuliskan port dan host tujuan.
@@ -53,7 +51,7 @@ Kode ini menggunakan `require` untuk memuat modul `net`, modul bawaan Node. js y
 11. **socket.setTimeout(timeout[, callback])** memberikan batas waktu. jika tidak ada aktivitas selama itu, event `time out` akan muncul.
 12. **socket.write(data[, encoding][, callback])** mengirim data. Nilainya `true` apabila data segera dikirim, sedangkan `false` jika data masih disimpan sementara dalam buffer.
 
-## Peristiwa socket
+### Peristiwa socket
 1. **'close'** Terjadi ketika socket telah ditutup sepenuhnya, Argumen `hadError` menunjukkan apakah penutupannya disebabkan error.
 2. **'connect'** muncul saat koneksi soket berhasil dibuat.
 3. **'data'** muncul saat ada data yang diterima. data nya bisa berupa `buffer` atau `string`.
@@ -64,8 +62,9 @@ Kode ini menggunakan `require` untuk memuat modul `net`, modul bawaan Node. js y
 8. **'ready'** disebabkan saat soket siap untuk digunakan.
 9. **'timeout'** Terjadi ketika tidak ada kegiatan hingga waktu yang ditentukan berakhir. hal ini hanya pemberitahuan, jadi socket tidak akan ditutup dengan sendirinya.
 
-## contoh
-### Membuat klien TCP
+## Example
+
+### code snipet 1
 ```
 const net = require('net');
 
@@ -101,7 +100,7 @@ client.on('error', (err) => {
 
 pada kode tersebut, menunjukkan cara membuat klien TCP yang terhubung ke server. sesudah modul `net` dipanggil, socket dibuat lalu disambungkan ke port `8080` pada komputer dengan `client.connect()`. ketika sudah tersambung, pesan akan dikirim menggunakan `client.write()`. jawaban server ditampilkan melalui event data, lalu diakhiri dengan memakai `client. end()`.
 
-### Batas waktu socket
+### code snipet 2
 
 ```
 const net = require('net');
@@ -169,7 +168,7 @@ server.listen(PORT, () => {
 
 kode tersebut menunjukkan cara mengatur dan menangani batas waktu soket. di mana, Server tidak akan terus menanti klien yang tidak aktif dalam waktu lama. Waktu tunggunya ditetapkan selama 10 detik menggunakan `socket. setTimeout(10000). Klien mengirimkan pesan pada detik ke 5, sehingga penghitung waktu kembali dimulai dari awal. Berikutnya klien tidak mengirim apa pun, maka kira-kira 10 detik kemudian event *timeout* muncul, server mengirim pemberitahuan, lalu menutup koneksi.
 
-### Opsi socket
+### code snipet 3
 
 ```
 const net = require('net');
@@ -232,7 +231,7 @@ socket.on('error', (err) => {
 
 pada kode tersebut digunakan untuk menunjukkan cara mengkonfigurasi berbagai opsi soket. `socket.setKeepAlive()` digunakan untuk menjaga koneksi tetap aktif, sedangkan `socket.setNoDelay()`mengatur agar pengiriman data tidak menunggu proses penggabungan data terlebih dahulu. Berikutnya, `socket.connect()` menyambungkan socket ke server berdasarkan pengaturan port, host, dan alamat IP .Sesudah koneksi terbentuk, program menampilkan detail koneksi lalu mengirim permintaan HTTP lewat `socket.write()` .Balasan yang masuk kemudian diterima, disimpan, dan ditampilkan.
 
-### Bekerja dengan Socket buffer
+### code snipet 4
 
 ```
 const net = require('net');
@@ -329,7 +328,7 @@ server.listen(PORT, () => {
 
 kode ini digunakan untuk menunjukkan proses socket buffer saat server mengirim data berukuran besar ke klien.
 
-### Komunikasi Soket IPC
+### code  snipet 5
 
 ```
 const net = require('net');
@@ -422,16 +421,29 @@ process.on('SIGINT', () => {
 
 kode tersebut digunakan untuk melakukan komunikasi antarproses atau IPC menggunakan socket.
 
-# Keamanan dan privasi
+## Security and Privacy
+
 data yang dikirim melalui TCP tidak dienkripsi. jika mengirim kata sandi atau data pribadi, gunakan `tls`. socket hanya berfungsi menyambungkan perangkat dan tidak mengecek identitas orang yang terhubung, sehingga login harus dibuat di program. data yang diterima dari client juga harus diperiksa dan diberi batas ukuran. putuskan koneksi yang terlalu lama tidak aktif. jangan menyimmpan alamat IP maupun isi pesan jika memang tidak diperlukan.
 
-# Ringkasan teknis
+## Technical Summary
+
 socket merupakan bagian dari modul `net` di node js yang berfungsi untuk mengirim dan menerima informasi lewat TPC maupun IPC. ketika data belum tiba, program tetap bisa menjalankan hal lain.
 
-# Kompatibilitas
-TCP dapat dipakai pada sistem Windows, Linux, maupun macOS. Dalam IPC, Windows memanfaatkan pipe bernama, sementara Linux dan macOS memakai soket domain Unix.
+## Spesifications
 
-# Refrensi
+Tidak terdapat spesifikasi khhusus pada bagian socket
+
+## Compability
+
+| Teknologi | Kompatibilitas |
+|---|---|
+| TCP | Dapat digunakan pada Windows, Linux, dan macOS. |
+| IPC | Menggunakan named pipe pada Windows dan Unix Domain Socket pada Linux dan macOS. |
+| TLS | Digunakan untuk mengamankan komunikasi TCP dengan enkripsi. |
+| UDP (dgram) | Mendukung pengiriman data menggunakan protokol UDP. |
+
+## Reference
+
 - W3Schools. (n.d.). *Node.js Socket Reference*. https://www.w3schools.com/nodejs/ref_socket.asp
 
   
