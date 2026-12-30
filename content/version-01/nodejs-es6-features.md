@@ -3,7 +3,7 @@ date: 2026-12-28T20:38:00+07:00
 title: "ES6+ Features"
 group: "Node.js"
 sorts: 36
-terms: "programing"
+terms: "runtimes"
 owner: Alisa Andini Berliana Fitri
 description: "Modern JavaScript features (ES6 and later) supported by Node.js"
 ---
@@ -309,12 +309,15 @@ tampilkan();
 ---
 
 ## Compability
-- Fitur ES6+: Didukung dengan baik oleh versi modern Node.js (10+)
-- ES2020 ke atas: Didukung oleh versi Node.js yang lebih baru
-- `async` / `await`: Diperkenalkan pada ES2017
-- *Private field*: ES2022+
-- ES Modules: Gunakan ekstensi `.mjs` atau `"type": "module"`; versi lama memerlukan `--experimental-modules`
-- CommonJS: Dapat berdampingan dengan ES Modules dalam satu proyek
+
+| Fitur | Kompatibilitas | Keterangan |
+| --- | --- | --- |
+| Fitur ES6+ | Node.js 10+ | Didukung dengan baik oleh versi modern |
+| ES2020 ke atas | Versi Node.js yang lebih baru | Dukungan bergantung pada fitur dan versi |
+| `async` / `await` | Node.js 7.6+ | Diperkenalkan pada ES2017 |
+| *Private field* | Node.js 12+ | Bagian dari standar ES2022 |
+| ES Modules | Ekstensi `.mjs` atau `"type": "module"` | Versi lama memerlukan `--experimental-modules` |
+| CommonJS | Semua versi Node.js | Dapat berdampingan dengan ES Modules dalam satu proyek |
   
 ## Reference
 W3Schools.Com . (2020). W3schools.Com. https://www.w3schools.com/nodejs/nodejs_es6.asp
