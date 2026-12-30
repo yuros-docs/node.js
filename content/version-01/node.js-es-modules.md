@@ -1,3 +1,5 @@
+- - -
+### date   : 2026-12-26T09:00:00+07:00
 ### tittle : Node.js Es Modules
 ### group  : Node.js
 ### sorts  : 2
@@ -6,7 +8,7 @@
 ### description : Dokumentasi mengenai Node.js ES Modules, termasuk fungsi dan cara penggunannya
 
 # NODE.JS ES MODULES
-### Definisi
+## General
 ES Modules atau ESM adalah sistem module pada JavaScript yang digunakan untuk membagi kode ke dalam beberapa file agar bisa digunakan kembali di file lainnya.
 
 ES Modules mulai diperkenalkan pada ES6 (ES2015) dan sekarang sudah didukung oleh Node.js.
@@ -414,8 +416,8 @@ Dengan cara ini, package bisa mendukung pengguna CommonJS maupun ES Modules.
 
 Node.js Support: ES Modules sudah didukung di Node.js sejak versi 12 dan memiliki dukungan yang lebih baik pada versi 14 ke atas. Untuk versi yang lebih lama, terkadang diperlukan alat tambahan seperti Babel.
 
-### 5 contoh ES Modules
-### 1. Membuat Module Penjumlahan
+## Example ES Modules
+### Code Snippet 1 - Membuat Module Penjumlahan
 Contoh ini digunakan untuk membuat fungsi penjumlahan di satu file, kemudian menggunakannya di file lain.
 ### File: math.mjs
 JavaScript
@@ -435,7 +437,7 @@ Output :
 
 Pada file math.mjs, terdapat fungsi add() yang digunakan untuk menjumlahkan dua angka. Fungsi tersebut diekspor menggunakan export, kemudian dipanggil di file app.mjs menggunakan import. Jadi, kita bisa menggunakan fungsi penjumlahan tanpa perlu menulis ulang kodenya.
 
-### 2. Membuat Module Sapaan
+### Code Snipppet 2 - Membuat Module Sapaan
 Contoh ini digunakan untuk membuat fungsi yang menampilkan sapaan kepada seseorang.
 ### File: greeting.mjs
 export function sayHello(name) {
@@ -453,7 +455,7 @@ Halo, Naura! Selamat belajar Node.js.
 
 Pada file greeting.mjs, fungsi sayHello() digunakan untuk membuat sapaan berdasarkan nama yang diberikan. Fungsi tersebut kemudian diimpor ke file app.mjs. Saat dipanggil dengan nama Naura, program akan menampilkan sapaan sesuai nama tersebut.
 
-### 3. Menggunakan Default Export
+### Code Snippet 3 - Menggunakan Default Export
 Contoh ini menunjukkan cara mengekspor satu fungsi utama menggunakan export default.
 ### File: biodata.mjs
 JavaScript
@@ -475,7 +477,7 @@ Kelas: XII RPL
 
 Pada file biodata.mjs, fungsi showBiodata() digunakan untuk menampilkan informasi biodata. Fungsi tersebut diekspor menggunakan export default, lalu dipanggil melalui file app.mjs. Karena menggunakan default export, kita bisa memberikan nama sendiri saat mengimpor fungsi tersebut.
 
-### 4. Mengimpor Beberapa Fungsi Sekaligus
+### Code Snippet 4 - Mengimpor Beberapa Fungsi Sekaligus
 Contoh ini digunakan untuk mengambil beberapa fungsi dari satu file dan menjalankannya sesuai kebutuhan.
 ### File: calculator.mjs
 JavaScript
@@ -501,7 +503,7 @@ Pembagian: 4
 
 Pada file calculator.mjs, terdapat dua fungsi, yaitu multiply() untuk perkalian dan divide() untuk pembagian. Kedua fungsi tersebut diekspor menggunakan Named Exports. Kemudian, file app.mjs mengimpor keduanya sekaligus dan menjalankan masing-masing fungsi untuk mendapatkan hasil perhitungan.
 
-### 5. Menggunakan Dynamic Import
+### Code Snippet 5 - Menggunakan Dynamic Import
 Contoh ini menunjukkan cara memanggil module ketika dibutuhkan menggunakan import().
 ### File: message.mjs
 JavaScript
@@ -524,3 +526,102 @@ Output :
 Module berhasil dipanggil!
 
 Pada file message.mjs, terdapat fungsi showMessage() yang diekspor menggunakan export default. Kemudian, file app.mjs memanggil module tersebut menggunakan import() di dalam fungsi async. Kata await digunakan untuk menunggu sampai module selesai dimuat sebelum fungsi di dalamnya dijalankan.
+
+## ATTRIBUTES
+ES Modules memiliki beberapa karakteristik dan fitur yang membuat pengelolaan kode JavaScript menjadi lebih terstruktur.
+
+1. Modular Structure
+ES Modules memungkinkan kode program dibagi menjadi beberapa file agar lebih mudah dibaca, dikelola, dan digunakan kembali.
+
+2. Import and Export
+ES Modules menggunakan import untuk mengambil kode dari file lain dan export untuk membagikan fungsi, variabel, atau objek agar bisa digunakan oleh module lain.
+
+
+3. Named and Default Exports
+ES Modules menyediakan dua cara untuk mengekspor kode:
+- Named Exports: Digunakan untuk mengekspor beberapa fungsi, variabel, atau nilai dengan nama tertentu.
+- Default Export: Digunakan untuk mengekspor satu bagian utama dari sebuah file.
+
+4. Dynamic Imports
+ES Modules mendukung pemanggilan module menggunakan import() sehingga module bisa dimuat ketika benar-benar dibutuhkan.
+
+5. Top-level Await
+ES Modules memungkinkan penggunaan await secara langsung di bagian utama file tanpa harus berada di dalam fungsi async.
+
+6. Strict Mode
+Kode ES Modules secara otomatis berjalan dalam strict mode. Mode ini membantu mencegah beberapa kesalahan penulisan JavaScript dan membuat aturan penulisan kode lebih ketat.
+
+7. Module Reusability
+Fungsi, variabel, dan objek yang sudah diekspor dapat digunakan kembali oleh file lain tanpa perlu menulis ulang kode yang sama.
+
+## SECURITY AND PRIVACY
+ES Modules memiliki beberapa karakteristik yang membantu pengelolaan kode, tetapi keamanan program tetap bergantung pada cara developer menulis dan menjalankannya.
+1. Strict Mode
+ES Modules secara otomatis menggunakan strict mode yang membantu menghindari beberapa kesalahan dalam penulisan kode JavaScript.
+2. Menggunakan Module Terpercaya
+Pastikan module atau package yang digunakan berasal dari sumber terpercaya. Hal ini penting untuk mengurangi risiko penggunaan kode yang berbahaya.
+3. Mengelola Akses Module
+Gunakan import dan export hanya untuk bagian kode yang memang perlu digunakan oleh file lain. Dengan begitu, penggunaan kode dalam proyek bisa lebih teratur.
+4. Menjaga Informasi Sensitif
+Hindari menyimpan password, API key, token, atau informasi rahasia secara langsung di dalam file module yang dapat dibagikan kepada orang lain.
+5. Memeriksa Kode dari Module Eksternal
+Sebelum menggunakan module dari pihak ketiga, periksa sumber dan isi kodenya untuk memastikan tidak terdapat fungsi yang mencurigakan.
+
+## TECHNICAL SUMMARY
+ES Modules (ECMAScript Modules) merupakan sistem module standar JavaScript yang digunakan untuk membagi kode program menjadi beberapa file agar dapat digunakan kembali.
+
+ES Modules menggunakan import dan export untuk menghubungkan antar-file. Node.js mendukung ES Modules melalui ekstensi .mjs, pengaturan "type": "module" pada package.json, atau penggunaan flag --input-type=module.
+
+ES Modules juga mendukung fitur seperti Named Exports, Default Exports, Dynamic Imports, dan Top-level Await. Selain itu, ES Modules dapat digunakan bersama CommonJS melalui mekanisme interoperabilitas yang disediakan Node.js.
+
+## SPECIFICATIONS
+ES Modules memiliki beberapa spesifikasi teknis, yaitu:
+- Module System: Menggunakan sistem module standar ECMAScript untuk membagi kode JavaScript ke dalam beberapa file.
+- File Extension: Menggunakan ekstensi .mjs atau .js dengan pengaturan "type": "module" pada package.json.
+- Import Syntax: Menggunakan import untuk mengambil fungsi, variabel, atau nilai dari module lain.
+- Export Syntax: Menggunakan export dan export default untuk membagikan kode ke file lain.
+- Module Loading: Mendukung Static Import dan Dynamic Import untuk memuat module.
+- Asynchronous Support: Mendukung Top-level Await untuk menjalankan proses asynchronous tanpa harus berada di dalam fungsi async.
+- Strict Mode: Secara otomatis menjalankan kode dalam strict mode.
+- Module Configuration: Dapat diaktifkan melalui ekstensi .mjs, pengaturan "type": "module" pada package.json, atau flag --input-type=module.
+- Interoperability: Mendukung penggunaan bersama CommonJS melalui mekanisme tertentu yang disediakan Node.js.
+
+## COMPATIBILITY
+ES Modules dapat digunakan pada berbagai lingkungan JavaScript yang sudah mendukung sistem module ECMAScript.
+1. Node.js
+ES Modules didukung oleh Node.js. Untuk menggunakannya, developer dapat menggunakan ekstensi .mjs atau mengatur "type": "module" di dalam package.json.
+2. JavaScript
+ES Modules merupakan bagian dari standar JavaScript sejak ES6 (ES2015). Fitur ini digunakan untuk mengatur dan menghubungkan kode dari beberapa file.
+3. Browser
+Browser modern mendukung ES Modules melalui penggunaan <script type="module">. Dengan begitu, kode JavaScript dapat dibagi ke beberapa file dan dihubungkan menggunakan import dan export.
+4. CommonJS
+ES Modules dapat bekerja bersama CommonJS melalui mekanisme interoperabilitas Node.js.
+- ES Modules dapat mengimpor module CommonJS menggunakan import.
+- CommonJS dapat memanggil ES Modules menggunakan import() secara dinamis.
+- Penggunaan require() terhadap ES Modules memiliki batasan tertentu, terutama jika module menggunakan Top-level Await.
+5. File Extension
+Node.js mendukung beberapa cara untuk mengenali ES Modules:
+- .mjs digunakan untuk menandai file sebagai ES Modules.
+- .js dapat digunakan dengan pengaturan "type": "module" pada package.json.
+- .cjs digunakan untuk file CommonJS.
+6. Node.js Version
+ES Modules mulai mendapatkan dukungan pada Node.js versi 8.5.0 dan terus mengalami peningkatan kompatibilitas pada versi berikutnya. Top-level Await sudah tidak lagi berstatus eksperimental sejak Node.js 14.8.0.
+
+## REFERENCE
+1. W3Schools – Node.js ES Modules
+
+Dokumentasi mengenai pengertian ES Modules, perbedaan CommonJS dan ES Modules, penggunaan import dan export, Dynamic Imports, Top-level Await, serta cara terbaik menggunakan ES Modules.
+
+   W3Schools – Node.js ES Modules
+
+2. Node.js – ECMAScript Modules
+
+Dokumentasi resmi mengenai penggunaan ES Modules pada Node.js, cara mengaktifkan module, import dan export, serta kompatibilitas dengan CommonJS.
+
+   Node.js – ECMAScript Modules
+
+3. MDN – JavaScript Modules
+
+Dokumentasi mengenai sistem module JavaScript, termasuk cara mengimpor, mengekspor, dan menggunakan module dalam aplikasi JavaScript.
+
+   MDN – JavaScript Modules
