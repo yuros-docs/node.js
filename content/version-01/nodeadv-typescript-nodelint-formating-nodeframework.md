@@ -1,16 +1,11 @@
-**date: 2026-12-26**
-
-**title: "Node Adv. TypeScript, Node Lint & Formatting, Node Frameworks"**
-
-**group: "NODE.JS"**
-
-**sorts: 4**
-
-**terms: "programing"**
-
-**owner: Puja Rahma Andini**
-
-**description: "Dokumentasi fitur dan pola TypeScript tingkat lanjut untuk aplikasi Node.js, mencakup sistem tipe, generik, dekorator, utility types, dan EventEmitter yang aman tipe."**
+---
+date: 2026-12-26T11:00:00+07:00
+title: "Node Adv. TypeScript, Node Lint & Formatting, Node Frameworks"
+group: "NODE.JS"
+sorts: 39, 40, 41
+terms: "framework"
+owner: puja rahma andini
+description: "Dokumentasi fitur dan pola TypeScript tingkat lanjut untuk aplikasi Node.js, mencakup sistem tipe, generik, dekorator, utility types, dan EventEmitter yang aman tipe"
 ---
 
 ## General
@@ -29,33 +24,33 @@ Real-Time: dioptimalkan untuk WebSocket dan *event* langsung (contoh: Socket.io,
 ## Attribute
 Dokumentasi ini berada pada tingkat menengah hingga lanjut dengan fokus pada praktik pengembangan backend modern di ekosistem Node.js. Cakupan materinya menyatukan penerapan sistem tipe TypeScript, otomatisasi standar kualitas kode, serta pemetaan arsitektur *framework* populer melalui 5 contoh kode dan konfigurasi representatif.
 ## Example
-Conain of example of code
+
 ### contoh 1 TypeScript jenis Union and Intersection Types
-// Union type
+```// Union type
 function formatId(id: string | number) {
   return `ID: ${id}`;
 }
 // Intersection type
 type User = { name: string } & { id: number };
-
+```
 ###  contoh 2 Type Guards
-type Fish = { swim: () => void };
+```type Fish = { swim: () => void };
 type Bird = { fly: () => void };
 
 function isFish(pet: Fish | Bird): pet is Fish {
   return 'swim' in pet;
 }
-
+```
 ###  Contoh 3: Node Lint & Formatting ESLint
-# Lint all JavaScript/TypeScript files
+```Lint all JavaScript/TypeScript files
 npx eslint .
-# Fix auto-fixable issues
+Fix auto-fixable issues
 npx eslint --fix .
-# Lint specific file
+Lint specific file
 npx eslint src/index.js
-
+```
 ###  Contoh 4: Node Lint & Formatting prettierrc
-{
+```{
   "semi": true,
   "singleQuote": true,
   "tabWidth": 2,
@@ -64,9 +59,9 @@ npx eslint src/index.js
   "bracketSpacing": true,
   "arrowParens": "avoid"
 }
-
+```
 ###  Contoh 5: Node Frameworks Express.js
-const express = require('express');
+```const express = require('express');
 const app = express();
 const port = 8080;
 app.get('/', (req, res) => {
@@ -75,15 +70,20 @@ app.get('/', (req, res) => {
 app.listen(port, () => {
   console.log(`Express server running at http://localhost:${port}`);
 });
+```
 
 ## Security and Privacy
 Pada lingkungan produksi, tetap lakukan validasi data saat runtime (karena tipe TypeScript hilang setelah kompilasi), kunci versi dependensi plugin ESLint serta pre-commit hook untuk mencegah risiko supply-chain attack, dan tambahkan middleware keamanan pada framework minimalis seperti Express.js.
+
 ## Technical Summary
 Pada lingkungan produksi, tetap lakukan validasi data saat runtime (karena tipe TypeScript hilang setelah kompilasi), kunci versi dependensi plugin ESLint serta pre-commit hook untuk mencegah risiko supply-chain attack, dan tambahkan middleware keamanan pada framework minimalis seperti Express.js.
+
 ## Spesifications
 Dokumentasi ini mengacu pada ekosistem Node.js dengan dukungan TypeScript (`events, `fetch`), berkas konfigurasi standar proyek (`.eslintrc.json`, `.prettierrc`, `.editorconfig`, dan `package.json`), serta pola server HTTP menggunakan CommonJS (`require`) maupun ES Modules (`import`) pada \*port\* lokal `8080`.
+
 ## Compability
 Seluruh pola TypeScript, perkakas ESLint/Prettier/EditorConfig, dan framework Node.js yang dibahas kompatibel lintas sistem operasi (Windows, macOS, Linux) serta didukung luas di editor seperti VS Code maupun WebStorm/IntelliJ. Selain itu, perkakas kualitas kode dapat diterapkan pada monorepo, dan NestJS turut mendukung sebagian besar middleware Express.js.
+
 ## Reference
 W3Schools. (n.d.). Node.js Advanced TypeScript. W3Schools.
 
