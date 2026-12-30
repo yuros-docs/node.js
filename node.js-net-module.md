@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: Node.js Net Module
 group: nodejs
 sorts: 4
-terms: programing
+terms: framework
 owner: Selly Chandra Kirana
 description: Dokumentasi modul net di Node.js untuk membuat server dan client berbasis TCP maupun IPC.
 ---
