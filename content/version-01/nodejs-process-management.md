@@ -1,9 +1,10 @@
+
 ---
 date: 2026-12-28T20:38:00+07:00
 title: "Process Management"
 group: "Node.js"
 sorts: 37
-terms: "programing"
+terms: "runtimes"
 owner: Alisa Andini Berliana Fitri
 description: "about node.js process management"
 ---
@@ -255,11 +256,17 @@ exec('node --version', (error, stdout) => {
 
 ## Spesifications
 
+
+
 ## Compability
 
-- PM2: Mengelola proses aplikasi di produksi
-- dotenv: Memuat *environment variable* dari berkas `.env`
-- Platform hosting: Mengatur *environment variable* produksi
+| Komponen | Kompatibilitas | Kegunaan |
+| --- | --- | --- |
+| Node.js | Windows, Linux, macOS | Menjalankan aplikasi; dukungan sinyal di Windows terbatas |
+| PM2 | Windows, Linux, macOS | Mengelola proses aplikasi di produksi |
+| dotenv | Proyek Node.js | Memuat *environment variable* dari berkas `.env` |
+| Platform hosting | Tergantung penyedia | Mengatur *environment variable* produksi |
 
 ## Reference
-Node.Js Process Management. (nd). W3Schools. https://www.w3schools.com/nodejs/nodejs_process_management.asp
+
+W3Schools. (n.d.). *Node.js process management*. https://www.w3schools.com/nodejs/nodejs_process_management.asp
