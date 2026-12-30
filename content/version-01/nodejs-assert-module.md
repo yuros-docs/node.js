@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28
+date: 2026-12-24T09:00:00+07:00
 title: "Node.js Assert Module"
 group: "Node.js"
 sorts: 17
-terms: "Programing"
+terms: "runtime"
 owner: Mohandes Faiz Ezzati
 description: "Dokumentasi penggunaan modul bawaan assert di Node.js untuk pengujian dan verifikasi ekspresi program."
 ---
@@ -21,7 +21,7 @@ Beberapa metode utama dalam modul Node.js Assert meliputi:<br>
 
 ## Example
 
-### code snippet 1
+###  code snipet 1
 ```javascript
 const assert = require('assert');
 
@@ -29,7 +29,7 @@ assert.ok(5 > 2, '5 harus lebih besar dari 2');
 console.log('Assert 1 berhasil: 5 > 2');
 ```
 
-### code snippet 2
+###  code snipet 2
 ```javascript
 const assert = require('assert');
 
@@ -37,7 +37,7 @@ assert.strictEqual(10, 10, 'Nilai dan tipe data harus sama');
 console.log('Assert 2 berhasil: 10 === 10');
 ```
 
-### code snippet 3
+###  code snipet 3
 ```javascript
 const assert = require('assert');
 
@@ -45,7 +45,7 @@ assert.notStrictEqual(10, '10', 'Angka 10 tidak identik dengan string "10"');
 console.log('Assert 3 berhasil: 10 !== "10"');
 ```
 
-### code snippet 4
+###  code snipet 4
 ```javascript
 const assert = require('assert');
 
@@ -55,7 +55,7 @@ assert.deepStrictEqual(bukuA, bukuB, 'Isi kedua objek harus sama persis');
 console.log('Assert 4 berhasil: Objek bukuA dan bukuB identik');
 ```
 
-### code snippet 5
+###  code snipet 5
 ```javascript
 const assert = require('assert');
 
@@ -86,4 +86,4 @@ console.log('Assert 5 berhasil: Error tertangkap sesuai harapan');
 | Browser (Client-Side) | Tidak Didukung Langsung | Memerlukan *bundler* atau *polyfill* agar dapat berjalan di browser. |
 
 ## Reference
-• Refsnes Data. (2026). Node.js Assert Module. W3Schools. w3schools.com<br>
+- Refsnes Data. (2026). Node.js Assert Module. W3Schools. w3schools.com
