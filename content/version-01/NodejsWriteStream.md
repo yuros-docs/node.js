@@ -1,16 +1,14 @@
 ---
-date: 2026-12-28
-title: WriteStream (fs,stream)
-group: Node.js
-sorts: 24
-terms: programming
+date: 2026-12-28T09:00:00+07:00
+title: "WriteStream (fs,stream)"
+group: "Node.js"
+sorts: "121"
+terms: "framework"
 owner: Naura Tsabita
-description: Dokumentasi penjelasan mengenai Node.js bagian WriteStream (fs,stream)
+description: "Dokumentasi penjelasan mengenai Node.js bagian WriteStream (fs,stream)"
 ---
-# WriteStream (fs,stream)
-## General
 
-### Defini
+## General
 WriteStream merupakan aliran data yang digunakan untuk menulis data ke suatu tujuan. nodejs menyediakan beberapa jenis Writestream sesuai kebutuhan, seperti `fs.WriteStream` untuk menulis ke file dan `process.stdout` untuk menampilkan output di terminal.
 
 WriteStream mengikuti aturan dasar `stream.writable`. karena itu, tersedia berbagai method dan event untuk menulis data secara asinkron yang dimana program tetap bisa mengerjakan hal lain selagi penulisan berlangsung. Writestream juga mendukung penanganan backpressure, yaitu kondisi ketika data masuk lebih cepat daripada kemampuan tujuan untuk menuliskannya.
@@ -22,7 +20,6 @@ WriteStream mengikuti aturan dasar `stream.writable`. karena itu, tersedia berba
 4. `http.ServerResponse` Untuk menulis respons HTTP
 
 ## Atribute
-
 ### Properti WriteStream
 1. **writeStream.bytesWritten** Jumlah byte yang telah ditulis sejauh ini
 2. **writeStream.path** Jalur file tempat WriteStream ini menulis data khusus untuk fs.WriteStream.
@@ -52,8 +49,8 @@ WriteStream mengikuti aturan dasar `stream.writable`. karena itu, tersedia berba
 7. **'unpipe'** sambungan dari ReadStream dilepas lewat `unpipe()`
 8. **'ready'** muncul pada saat stream siap untuk digunakan.
 
-### Contoh
-#### Menulis ke File
+## Example
+### code snipet 1
 ```
 const fs = require('fs');
 const path = require('path');
@@ -138,7 +135,7 @@ writeStream.on('error', (err) => {
 
 kode tersebut menunjukkan cara membuat WriteStream file dan menulis data ke dalamnya
 
-#### Menangani Backpressure
+### code snipet 2
 
 ```
 const fs = require('fs');
@@ -230,7 +227,7 @@ writeStream.on('error', (err) => {
 
 pada kode tersebut  menunjukkan cara menangani backpressure saat menulis data dalam jumlah besar.
 
-### Menggunakan cork() dan uncork()
+### code snipet 3
 
 ```
 const fs = require('fs');
@@ -315,7 +312,7 @@ demonstrateCorkUncork();
 
 pada kode tersebut, menunjukkan cara menggunakan cork()dan uncork()untuk melakukan penulisan batch secara bersamaan.
 
-### Menulis ke Output Standar
+### code snipet 4
 
 ```
 // process.stdout is a WriteStream
@@ -395,7 +392,7 @@ const progressInterval = setInterval(() => {
 
 pada kode tersebut, menunjukkan cara menggunakan process.stdoutWriteStream
 
-### HTTP WriteStream
+### code  snipet 5
 
 ```
 const http = require('http');
@@ -508,14 +505,28 @@ server.listen(PORT, () => {
 ```
 pada kode tersebut, menunjukkan cara menggunakan WriteStream untuk menangani data respons HTTP.
 
-## keamanan dan privasi
+## Security and Privacy
+
 lokasi file yang digunakan harus dipastikan benar dan akses nya perlu dibatasi agar tidak disalah gunakan. jika terjadi kesalahan selama proses penulisan, evenet `error` dapat digunakan untuk mengetahui masalah tersebut.
 
-## Ringkasan teknisi
+## Technical Summary
+
 WriteStream pada node js digunakan untuk menulis data ke dalam file secara bertahap. proses ini memiliki beberapa method seperti `write()` memasukkan data dan `end()` untuk mengakhiri penulisan. selain itu, terdapat event `finish` yang menandakan proses penulisan selesai dan `error` untuk menangani kesalahan yang terjadi.
 
-## kompabilitas
-dapat digunakan pada Node.js melalui modul `fs`. fitur ini bisa dijalankan diberbagai sistem operasi, seperti windows, linux, dan macOS. Namun, WriteStream tidak dapat digunakan langsung di browser.
+## Spesifications
 
-## Refrensi
+tidak terdapat spesifikasi khusus pada Writestream.
+
+## Compability
+
+| Teknologi | Kompatibilitas |
+|---|---|
+| Node.js | Dapat digunakan melalui modul `net`, `dgram`, dan `tls`. |
+| Windows | Mendukung TCP, UDP, TLS, dan IPC. |
+| Linux | Mendukung TCP, UDP, TLS, dan IPC. |
+| macOS | Mendukung TCP, UDP, TLS, dan IPC. |
+| Browser | Tidak dapat digunakan secara langsung. |
+
+## Reference
+
 - W3Schools. (n.d.). *Node.js WriteStream reference*. https://www.w3schools.com/nodejs/ref_writestream.asp
