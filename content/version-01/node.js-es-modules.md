@@ -6,6 +6,7 @@
 ### terms  : programming
 ### owner  : Naura Poppy Kirana
 ### description : Dokumentasi mengenai Node.js ES Modules, termasuk fungsi dan cara penggunannya
+- - -
 
 # NODE.JS ES MODULES
 ## General
@@ -416,7 +417,7 @@ Dengan cara ini, package bisa mendukung pengguna CommonJS maupun ES Modules.
 
 Node.js Support: ES Modules sudah didukung di Node.js sejak versi 12 dan memiliki dukungan yang lebih baik pada versi 14 ke atas. Untuk versi yang lebih lama, terkadang diperlukan alat tambahan seperti Babel.
 
-## Example ES Modules
+## Example
 ### Code Snippet 1 - Membuat Module Penjumlahan
 Contoh ini digunakan untuk membuat fungsi penjumlahan di satu file, kemudian menggunakannya di file lain.
 ### File: math.mjs
@@ -527,7 +528,7 @@ Module berhasil dipanggil!
 
 Pada file message.mjs, terdapat fungsi showMessage() yang diekspor menggunakan export default. Kemudian, file app.mjs memanggil module tersebut menggunakan import() di dalam fungsi async. Kata await digunakan untuk menunggu sampai module selesai dimuat sebelum fungsi di dalamnya dijalankan.
 
-## ATTRIBUTES
+## Attribute
 ES Modules memiliki beberapa karakteristik dan fitur yang membuat pengelolaan kode JavaScript menjadi lebih terstruktur.
 
 1. Modular Structure
@@ -554,7 +555,7 @@ Kode ES Modules secara otomatis berjalan dalam strict mode. Mode ini membantu me
 7. Module Reusability
 Fungsi, variabel, dan objek yang sudah diekspor dapat digunakan kembali oleh file lain tanpa perlu menulis ulang kode yang sama.
 
-## SECURITY AND PRIVACY
+## Security and privacy
 ES Modules memiliki beberapa karakteristik yang membantu pengelolaan kode, tetapi keamanan program tetap bergantung pada cara developer menulis dan menjalankannya.
 1. Strict Mode
 ES Modules secara otomatis menggunakan strict mode yang membantu menghindari beberapa kesalahan dalam penulisan kode JavaScript.
@@ -567,14 +568,14 @@ Hindari menyimpan password, API key, token, atau informasi rahasia secara langsu
 5. Memeriksa Kode dari Module Eksternal
 Sebelum menggunakan module dari pihak ketiga, periksa sumber dan isi kodenya untuk memastikan tidak terdapat fungsi yang mencurigakan.
 
-## TECHNICAL SUMMARY
+## Technical Summary
 ES Modules (ECMAScript Modules) merupakan sistem module standar JavaScript yang digunakan untuk membagi kode program menjadi beberapa file agar dapat digunakan kembali.
 
 ES Modules menggunakan import dan export untuk menghubungkan antar-file. Node.js mendukung ES Modules melalui ekstensi .mjs, pengaturan "type": "module" pada package.json, atau penggunaan flag --input-type=module.
 
 ES Modules juga mendukung fitur seperti Named Exports, Default Exports, Dynamic Imports, dan Top-level Await. Selain itu, ES Modules dapat digunakan bersama CommonJS melalui mekanisme interoperabilitas yang disediakan Node.js.
 
-## SPECIFICATIONS
+## Specifications
 ES Modules memiliki beberapa spesifikasi teknis, yaitu:
 - Module System: Menggunakan sistem module standar ECMAScript untuk membagi kode JavaScript ke dalam beberapa file.
 - File Extension: Menggunakan ekstensi .mjs atau .js dengan pengaturan "type": "module" pada package.json.
@@ -586,7 +587,7 @@ ES Modules memiliki beberapa spesifikasi teknis, yaitu:
 - Module Configuration: Dapat diaktifkan melalui ekstensi .mjs, pengaturan "type": "module" pada package.json, atau flag --input-type=module.
 - Interoperability: Mendukung penggunaan bersama CommonJS melalui mekanisme tertentu yang disediakan Node.js.
 
-## COMPATIBILITY
+## Compatibility
 ES Modules dapat digunakan pada berbagai lingkungan JavaScript yang sudah mendukung sistem module ECMAScript.
 1. Node.js
 ES Modules didukung oleh Node.js. Untuk menggunakannya, developer dapat menggunakan ekstensi .mjs atau mengatur "type": "module" di dalam package.json.
@@ -607,7 +608,7 @@ Node.js mendukung beberapa cara untuk mengenali ES Modules:
 6. Node.js Version
 ES Modules mulai mendapatkan dukungan pada Node.js versi 8.5.0 dan terus mengalami peningkatan kompatibilitas pada versi berikutnya. Top-level Await sudah tidak lagi berstatus eksperimental sejak Node.js 14.8.0.
 
-## REFERENCE
+## Reference
 1. W3Schools – Node.js ES Modules
 
 Dokumentasi mengenai pengertian ES Modules, perbedaan CommonJS dan ES Modules, penggunaan import dan export, Dynamic Imports, Top-level Await, serta cara terbaik menggunakan ES Modules.
