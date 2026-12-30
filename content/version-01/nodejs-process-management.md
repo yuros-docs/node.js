@@ -255,7 +255,9 @@ exec('node --version', (error, stdout) => {
 ---
 
 ## Spesifications
-
+| spesifikasi | penjelasan |
+| --- | --- |
+| tidak ada | - |
 
 
 ## Compability
