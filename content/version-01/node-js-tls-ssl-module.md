@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T23:00:00+07:00
-title: "Node.js: TLS/SSL Module"
-group: "Node.js"
+title: "node.js: tls/ssl module"
+group: "node.js"
 sorts: 95
-terms: "programming"
-owner: "Shalwa Hilma"
-description: "Penggunaan module TLS/SSL pada Node.js untuk mengamankan komunikasi jaringan dan penerapan berbagai fitur dan praktik keamanan TLS."
+terms: "runtime"
+owner: "shalwa hilma"
+description: "penggunaan module TLS/SSL pada Node.js untuk mengamankan komunikasi jaringan dan penerapan berbagai fitur dan praktik keamanan TLS."
 ---
 
 ## General
