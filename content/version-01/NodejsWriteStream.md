@@ -19,7 +19,7 @@ WriteStream mengikuti aturan dasar `stream.writable`. karena itu, tersedia berba
 3. `net.Socket` Untuk menulis ke koneksi jaringan
 4. `http.ServerResponse` Untuk menulis respons HTTP
 
-## Atribute
+## Attribute
 ### Properti WriteStream
 1. **writeStream.bytesWritten** Jumlah byte yang telah ditulis sejauh ini
 2. **writeStream.path** Jalur file tempat WriteStream ini menulis data khusus untuk fs.WriteStream.
