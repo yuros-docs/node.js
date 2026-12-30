@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| **date** | 2026-12-29 T09:00:00+07:00 |
-| **title** | Node.js MySQL Limit |
-| **group** | Node.js |
-| **sorts** | 57 |
-| **terms** | programing |
-| **owner** | Muhamad Zulfi Alfa Rhizzi |
-| **description** |  Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Node.js MySQL Limit |
+---
+date: 2026-12-24T09:00:00+07:00
+title: "Node.js MySQL Limit"
+group: "Node.js"
+sorts: 57
+terms: "programing"
+owner: Muhamad Zulfi Alfa Rhizzi
+description: "Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Node.js MySQL Limit"
+---
 
 ## General
 Di Node.js pakai paket mysql, LIMIT dipakai buat membatasi jumlah baris yang dikembalikan kueri, misalnya cuma ambil 5 data pertama. Kalau mau mulai dari posisi tertentu, kita bisa pakai OFFSET dan kalau `OFFSET 2` berarti mulai dari urutan ketiga melewati 2 baris pertama. Ada juga cara tulis singkat pakai koma seperti LIMIT 2, 5, yang urutannya dibalik dari LIMIT 5 OFFSET 2.
@@ -42,7 +42,7 @@ con.connect(function (err) {
 });
 ```
 Contoh 1 ini ambil 5 baris pertama & tutup koneksi. Caranya jadi kita ngambil 5 data awal dari tabel customers terus pakai koneksi con.end() biar proses Node.js tidak error.
-## Code snippet 2
+### Code snippet 2
 ```
 const mysql = require('mysql');
 
@@ -142,7 +142,13 @@ Di contoh 5 ini LIMIT & OFFSET aman pakai parameterized query. Nilai batas dan o
 ## Technical Summary
 SQL nyaring dan ngurutin data dulu, baru dipotong pakai LIMIT dan OFFSET di Node.js, terus con.end() wajib ditaruh di dalam hasil kueri biar sambungannya tidak kepotong sebelum selesai.
 
-## Compatibility
+## Spesifications
+- Sintaks: LIMIT jumlah, LIMIT jumlah OFFSET mulai, atau LIMIT mulai, jumlah.
+- OFFSET dihitung dari 0.
+- Nilai batas bisa dikirim lewat placeholder ?.
+- result berbentuk array berisi objek per baris.
+
+## Compability
 | Sistem/Database | Status | Catatan singkat |
 |--- |--- |--- |
 | Node.js + MySQL | Tersedia | Mendukung LIMIT, OFFSET, dan sintaks koma LIMIT offset, count |
@@ -150,4 +156,4 @@ SQL nyaring dan ngurutin data dulu, baru dipotong pakai LIMIT dan OFFSET di Node
 | Paket mysql yang lama | Terbatas | Aman buat latihan lokal dan proyek baru sering pakainya mysql2 |
 
 ## Reference
-W3Schools. (n.d.). Node.js MySQL limit. W3Schools Online Web Tutorials. https://www.w3schools.com/nodejs/nodejs_mysql_limit.asp
+- ref 1: W3Schools. (n.d.). Node.js MySQL limit. W3Schools Online Web Tutorials. https://www.w3schools.com/nodejs/nodejs_mysql_limit.asp
