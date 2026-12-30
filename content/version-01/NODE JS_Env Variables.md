@@ -1,36 +1,36 @@
 ---
-tanggal: 26 Desember 2026
-judul: NODE JS Environment Variables
-kelompok: ""
-jenis: 4
-ketentuan: pemograman
-pemilik: Raisha Robiatus Sholihah
-keterangan: Penjelasan NODE JS Environment Variables beserta contoh kode
+date: 2026-12-26T15:00:00+07:00
+title: "Node JS Env Variables"
+group: "Node JS"
+sorts: 80
+terms: "Framework"
+owner: Raisha Robiatus Sholihah
+description: "Penjelasan Node JS Env Variables beserta contoh kode"
 ---
 
-#### General ####
+## General ##
 
 Environment variables (variabel lingkungan) adalah nilai berbentuk `nama=nilai` yang disimpan di luar kode program dan dibaca oleh aplikasi Node.js saat berjalan melalui objek `process.env`. Ibaratnya, kode program adalah mesin, sedangkan environment variables adalah tombol pengaturannya konfigurasi dapat diubah tanpa membongkar kode.
 
 Manfaat utamanya meliputi pemisahan konfigurasi dari kode sumber, menjaga data sensitif (seperti *password* dan *API key*) agar tidak ikut terunggah ke GitHub, serta memungkinkan satu basis kode berjalan dengan pengaturan berbeda di tahap *development*, *testing*, dan *production*.
 
-#### Attribute ####
+## Attribute ##
 - **Topik:** Node.js Environment Variables
 - **Format Dokumen:** Markdown (`.md`)
 - **Bahasa:** Bahasa Indonesia
 - **Runtime / Pustaka Terkait:** Node.js (`process.env`), `dotenv`
 
-#### Example ####
+## Example ##
 Contoh penerapan variabel lingkungan pada aplikasi Node.js.
 
-##### code snipet 1 #####
+### code snipet 1 ###
 ```
 // sapa.js
 const nama = process.env.NAMA || 'Mahasiswa';
 console.log(`Halo, ${nama}!`);
 ```
 
-##### code snipet 2 ##### 
+### code snipet 2 ###
 ```
 // mode.js
 if (process.env.NODE_ENV === 'production') {
@@ -40,7 +40,7 @@ if (process.env.NODE_ENV === 'production') {
 }
 ```
 
-##### code snipet 3 #####
+### code snipet 3 ###
 ```
 // server.js
 const http = require('http');
@@ -51,7 +51,7 @@ http.createServer((req, res) => {
 }).listen(PORT, () => console.log(`Port: ${PORT}`));
 ```
 
-##### code snipet 4 #####
+### code snipet 4 ###
 ```
 # .env
 APP_NAME=Aplikasi Kampus
@@ -60,7 +60,7 @@ require('dotenv').config();
 console.log(process.env.APP_NAME);
 ```
 
-##### code snipet 5 #####
+### code snipet 5 ###
 ```
 // cek.js
 if (!process.env.API_KEY) {
@@ -70,26 +70,25 @@ if (!process.env.API_KEY) {
 console.log('API_KEY tersedia');
 ```
 
-
-#### Security and Privacy ####
+## Security and Privacy ##
 * Jangan menyimpan kredensial, token, password, atau API key secara hardcode di dalam kode sumber yang dikomit ke repositori Git.
 * Tambahkan file .env ke dalam .gitignore agar rahasia lokal tidak terekspos, dan sediakan .env.example berisi daftar nama kunci tanpa nilai rahasia.
 * Validasi keberadaan variabel wajib saat aplikasi startup (seperti API_KEY) agar aplikasi gagal secara aman (fail-fast) alih-alih berjalan dengan konfigurasi tidak lengkap.
 * Pada lingkungan production, kelola variabel sensitif melalui secrets manager atau fitur konfigurasi penyedia hosting (bukan menyalin file .env mentah secara sembarangan).
 
-#### Technical Summary ####
+## Technical Summary ##
 * Node.js mengekspos variabel lingkungan melalui process.env bertipe objek string.
 * Nilai bawaan (fallback) dapat ditetapkan menggunakan operator || atau destructuring dengan nilai default (const { PORT = 3000, HOST = 'localhost' } = process.env).
 * Variabel sementara dapat diatur langsung di terminal sebelum menjalankan skrip (PORT=3000 node app.js pada Linux/macOS, set PORT=3000 && node app.js pada Windows CMD, atau $env:PORT=3000; node app.js pada PowerShell).
 * Paket dotenv memuat pasangan kunci-nilai dari file .env ke process.env saat require('dotenv').config() dipanggil di awal entry point.
 
-#### Spesifications ####
+## Spesifications ##
 * Akses Variabel: process.env.<NAMA_VARIABEL>
 * Pustaka Pengembangan Lokal: dotenv (npm install dotenv)
 * Variabel Umum: NODE_ENV, PORT, PATH, HOME
 * Konfigurasi Hosting Umum: Heroku (heroku config:set), Docker (docker run -e), Linux systemd (Environment="..." di blok [Service])
 
-#### Compability ####
+## Compability ##
 
 |Teknologi / Lingkungan|Tingkat Kompatibilitas|Catatan Integrasi|
 |----------------------|----------------------|-----------------|
@@ -99,5 +98,5 @@ console.log('API_KEY tersedia');
 |Windows CMD & PowerShell|Tinggi|Menggunakan set / && di CMD atau $env:KEY / ; di PowerShell|
 |Docker & systemd|Tinggi|Variabel diinjeksi lewat flag -e, env file, atau unit service|
 
-#### Reference ####
+## Reference ##
 W3Schools. (t.t.). Node.js environment variables. Diakses 26 Desember 2026, dari https://www.w3schools.com/nodejs/nodejs_environment.asp
