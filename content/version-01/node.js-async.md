@@ -10,15 +10,14 @@ description: Penjelasan mengenai pemrograman asinkron dalam Nodejs
 
 
 ## General
-
-### Pengertian Nodejs async
+Pengertian Nodejs async
 asynchronous merupakan metode pemrograman yang memungkinkan suatu proses berjalan tanpa menunggu proses lainnya selesai duluan
 
-### perbedaan synchronous dan asynchronous
+perbedaan synchronous dan asynchronous
 -synchronous: proses yang dijalankan secara berurutan. Program harus nyelesaiin satu pekerjaan dulu sebelum melanjutkan pekerjaan selanjutnya
 - asynchronous: proses yang memungkinkan program menjalankan pekerjaan lain sambil nunggu suatu proses selsai
 
-### Mengindari callback hell
+Mengindari callback hell
 callback hell merupakan kondisi ketika banyak fungsi callback ditulis secara menumpuk.Bisa membuat kode menjadi sulit dibaca dan dikelola
 
 Buat ngatasin nya programmer bisa menggunakan promise atau async
