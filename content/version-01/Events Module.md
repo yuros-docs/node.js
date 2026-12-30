@@ -9,11 +9,11 @@ description: Pengelolaan event pada Node.js menggunakan EventEmitter
 ---
 
 ## General
-Core Concepts of Events in Node.js: Setiap tindakan pada komputer merupakan sebuah event (peristiwa), seperti ketika koneksi dibuat atau file dibuka. Dalam Node.js, objek dapat menghasilkan event. Contohnya, objek `readStream` menghasilkan event ketika sebuah file dibuka atau ditutup.
+Setiap tindakan pada komputer merupakan sebuah event (peristiwa), seperti ketika koneksi dibuat atau file dibuka. Dalam Node.js, objek dapat menghasilkan event. Contohnya, objek `readStream` menghasilkan event ketika sebuah file dibuka atau ditutup.
 
-Getting Started with Events in Node.js: Node.js menggunakan arsitektur berbasis event, yaitu objek yang disebut emitters menghasilkan event dengan nama tertentu. Event tersebut akan memanggil fungsi yang disebut listeners untuk menjalankan perintah tertentu.
+Node.js menggunakan arsitektur berbasis event, yaitu objek yang disebut emitters menghasilkan event dengan nama tertentu. Event tersebut akan memanggil fungsi yang disebut listeners untuk menjalankan perintah tertentu.
 
-EventEmitter Class: Class `EventEmitter` merupakan bagian penting dari arsitektur berbasis event di Node.js. Class ini menyediakan kemampuan untuk membuat dan menangani event khusus (custom events).
+Class `EventEmitter` merupakan bagian penting dari arsitektur berbasis event di Node.js. Class ini menyediakan kemampuan untuk membuat dan menangani event khusus (custom events).
 
 ## Attribute
 
