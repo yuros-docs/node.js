@@ -26,7 +26,7 @@ Kubernetes mengatur replika, pemulihan container, pembagian trafik, pembaruan be
 ### CI/CD, Cloud, IaC, Observability
 CI/CD mengotomatiskan pengujian dan rilis; cloud-native dan serverless memanfaatkan layanan cloud; IaC menyimpan konfigurasi infrastruktur sebagai kode; observability memantau log, metrik, dan kesehatan aplikasi.
 
-## Attributes
+## Attribute
 - `Dockerfile`: instruksi pembuatan image.
 - `docker build`/`docker run`: membuat dan menjalankan image.
 - `compose.yaml`: konfigurasi beberapa layanan.
@@ -98,4 +98,4 @@ Tidak ada spesifikasi
 | GitHub Actions | Dapat mengotomatiskan pengujian dan deployment. |
 
 ## Reference
-W3Schools. (n.d.). *Node.js Modern Deployment*. Retrieved December 28,2026, from https://www.w3schools.com/nodejs/nodejs_deployment_modern.asp
+W3Schools. (n.d.). *Node.js Modern Deployment*. Retrieved December 28, 2026 from https://www.w3schools.com/nodejs/nodejs_deployment_modern.asp
