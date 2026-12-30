@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T09:00:00+07:00
-title: "RasPi RGB LED WebSocket"
-group: "NodeJS"
+title: "raspi rgb led websocket"
+group: "nodejs"
 sorts: 2
-terms: "programing"
+terms: "runtime"
 owner: Laras Kinanthi Annanto
-description: "Mengatur warna RGB LED dari halaman web lewat WebSocket"
+description: "mengatur warna rgb led dari halaman web lewat websocket"
 ---
 
 ## General
@@ -182,17 +182,21 @@ ledBlue.write(0);
 ```
 
 ## Security and Privacy
-
-Contain of information about security and privacy
+Gunakan hanya di jaringan lokal terpercaya dan jangan buka port tersebut ke internet. untuk pemakaian nyata, tambahkan HTTPS, logim, dan validasi data dari client.
 
 ## Technical Summary
-Contain of information about tecnical things
+Server HTTP Node.js mengirim `rgb.html` ke browser. saat checkbox berubah, browser mengirim event `rgbLed` lewat Socket.IO, lalu server nyala atau mati tiap warna lewat GPIO.
 
 ## Spesifications
-Contain of information about technology spesification
+Web server berjalan pada port 8080. GPIO 4, GPIO 17, dan GPIO 27 digunakan sebagai output untuk warna merah, hijau, dan biru. setiap warna hanya memiliki kondisi menyala atau mati, sehingga dapat menghasilkan 7 warna selain kondisi mati.
 
 ## Compability
-Dapat digunakan dengan RGB LED common cathode maupun common anode.
+| Komponen | dukungan |
+| --- | --- | 
+| RGB LED | common cathode dan common anode |
+| Sistem operasi | Raspberry Pi OS (64-) |
+| Runtime | Node.js 20.11 atau lebih baru |
+| Library | `socket.io`, `rpi-io` |
 
 ## Reference
 - ref 1: W3Schools. (n.d.). *Node.js Raspberry Pi RGB LED with WebSocket. https://www.w3schools.com/nodejs/nodejs_raspberrypi_rgb_led_websocket.asp
