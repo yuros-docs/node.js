@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29T09.00+07.00
+date: 2026-12-29T09:00:00+07:00
 title: Nodejs async
 group: Nodejs
 sorts: 9
-terms: asynchronous, synchronous, callback, non-blocking, event loop
+terms: framework
 owner: Fiona Ardelia Syafa
 description: Penjelasan mengenai pemrograman asinkron dalam Nodejs
 ---
