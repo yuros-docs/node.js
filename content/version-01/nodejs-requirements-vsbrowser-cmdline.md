@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-27T19:00:00+0700
-Title: "Nodejs Reuirement, Vs Browser, Node Command Line"
-Group: "Nodejs"
-Sorts: 4
-Terms: "Framework" 
-Owner: Aulia Hersyafira Harahap
-Description: "Penjelasan singkat mengenai Node.JS Requirements, Node.js vs Browser, Node Command Line"
+date: 2026-12-27T19:00:00+0700
+title: "Nodejs Reuirement, Vs Browser, Node Command Line"
+group: "Nodejs"
+sorts: 4
+terms: "Framework" 
+owner: Aulia Hersyafira Harahap
+description: "Penjelasan singkat mengenai Node.JS Requirements, Node.js vs Browser, Node Command Line"
 ---
 
 ## General
@@ -27,7 +27,8 @@ Bahasa	JavaScript |
 | Cek versi | node -v |
 | Debugging | node –inspect app.js |
 
-## Example:
+## Example
+
 1. Variabel dan fungsi : 
 ```
 let name = 'Node.js';
@@ -92,7 +93,7 @@ Browser berjalan di dalam sandbox dengan akses terbatas, sedangkan Node.js memil
 ## Technical Summary
 Node.js menyediakan API untuk sistem file, jaringan, dan sistem operasi, sedangkan browser menyediakan DOM dan API antarmuka. Objek global di Node.js adalah global, sementara di browser adalah window atau self. Keduanya menggunakan event loop, tetapi Node.js memiliki API tambahan, misalnya untuk timer dan proses. Di Node.js, argumen program dibaca melalui process.argv dan environment variable melalui process.env. 
 
-## Specifications
+## Spesifications
 Node.js mendukung dua sistem module, yaitu CommonJS dan ES Modules, serta menggunakan npm atau yarn sebagai package manager. Debugger bawaannya menggunakan port 9229 dan dapat dihubungkan ke Chrome DevTools melalui chrome://inspect. Perintah Node.js dijalankan lewat terminal, yaitu Command Prompt, PowerShell, atau Windows Terminal di Windows, dan Terminal di macOS atau Linux. 
 
 ## Compability
