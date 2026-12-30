@@ -29,11 +29,13 @@ Buat ngatasin nya programmer bisa menggunakan promise atau async
 - non-blocking:  proses yang memungkinkan pekerjaan lain tetap berjalan
 - callback: fungsi yang dijalanin setelah proses terntentu selesai
 - event loop: mekanisme yang ngebantu Nodejs ngatur operasi asinkron
-
 ## Example
 
-### Code Snipet 1 
-menggunakan setTimeout()
+### Code Snipet 1
+
+**Menggunakan setTimeout()**
+
+```javascript
 console.log("Program dimulai");
 
 setTimeout(() => {
@@ -41,9 +43,13 @@ setTimeout(() => {
 }, 2000);
 
 console.log("Program tetap berjalan");
+```
 
-### Code Snipet 2 
-membaca file secara asynchronous
+### Code Snipet 2
+
+**Membaca file secara asynchronous**
+
+```javascript
 const fs = require('fs');
 
 fs.readFile('data.txt', 'utf8', (err, data) => {
@@ -56,9 +62,13 @@ fs.readFile('data.txt', 'utf8', (err, data) => {
 });
 
 console.log("Proses membaca file dimulai");
+```
 
 ### Code Snipet 3
-membuat callback sederhana
+
+**Membuat callback sederhana**
+
+```javascript
 function tampilkanData(callback) {
     setTimeout(() => {
         callback("Data berhasil diterima");
@@ -68,9 +78,13 @@ function tampilkanData(callback) {
 tampilkanData((hasil) => {
     console.log(hasil);
 });
+```
 
 ### Code Snipet 4
-menjalankan dua proses asynchronous
+
+**Menjalankan dua proses asynchronous**
+
+```javascript
 console.log("Mulai");
 
 setTimeout(() => {
@@ -82,9 +96,13 @@ setTimeout(() => {
 }, 2000);
 
 console.log("Menunggu proses");
+```
 
 ### Code Snipet 5
-menggunakan Promise.all()
+
+**Menggunakan Promise.all()**
+
+```javascript
 const proses1 = Promise.resolve("Data pertama");
 const proses2 = Promise.resolve("Data kedua");
 
@@ -95,6 +113,7 @@ Promise.all([proses1, proses2])
     .catch((error) => {
         console.log(error);
     });
+```
 
 ## Security and Privacy
 asynchronous bisa berhubungan sama keamanan dan privasi pas digunain buat akses file, database, atau jaringan. Salah satunya itu kesalahan dalam proses pembacaan file perlu ditangani biar informasi kesalahan ga ditampilin secara berlebihan
