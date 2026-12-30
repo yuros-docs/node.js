@@ -2,7 +2,7 @@
 date: 2026-12-28T20:43:00+07:00
 title: "Raspberry Pi LED & Pushbutton"
 group: "Raspberry Pi"
-sorts: 33
+sorts: 102
 terms: "programing"
 owner: Muhamad Rayhan Athallah
 description: "Dokumentasi dasar pengendalian komponen output LED dan input Pushbutton pada Raspberry Pi menggunakan antarmuka GPIO dan bahasa pemrograman Python."
@@ -137,6 +137,28 @@ button.when_released = led.off
 pause()
 ```
 
+## Security and Privacy
+
+- **Perlindungan Perangkat Keras (*Electrical Safety*)**: Hindari menghubungkan pin GPIO langsung ke sumber daya 5V atau beban arus tinggi tanpa resistor pembatas/driver, karena dapat merusak *System-on-Chip* (SoC) secara permanen.
+- **Hak Akses & Isolasi Pengguna**: Akses langsung ke `/dev/gpiomem` atau antarmuka GPIO sebaiknya dibatasi hanya untuk pengguna atau layanan yang tepercaya (hindari menjalankan skrip tidak terverifikasi sebagai `root`).
+- **Risiko *Physical Tampering* & Privasi**: Pada instalasi fisik (seperti panel tombol atau indikator status di ruang publik), Pushbutton dapat memicu *event* tak terduga atau membocorkan pola aktivitas pengguna bila log input disimpan tanpa anonimisasi atau enkripsi.
+- **Keamanan Dependensi**: Pastikan pustaka Python (`RPi.GPIO`, `gpiozero`, `lgpio`) diinstal dari repositori resmi atau sumber terverifikasi untuk mencegah eksekusi kode berbahaya.
+
+## Technical Summary
+
+- **Model Sinyal**: LED dikendalikan melalui logika *output* digital (atau PWM untuk peredupan), sedangkan Pushbutton dibaca sebagai *input* digital dengan *pull-up* internal (`PUD_UP`) agar status *idle* stabil pada *HIGH* dan turun ke *LOW* saat ditekan.
+- **Penanganan *Bounce***: Kontak mekanis Pushbutton menimbulkan osilasi tegangan singkat; mitigasi dilakukan lewat `bouncetime` pada *interrupt* (`add_event_detect`), *polling* berjeda, atau *debounce* bawaan pustaka.
+- **Siklus Hidup Pin**: Pemanggilan `GPIO.cleanup()` (atau manajemen konteks `gpiozero`) penting untuk mengembalikan pin ke kondisi aman dan mencegah konflik alokasi antarproses.
+- **Backend Driver**: Pada generasi baru Raspberry Pi OS, abstraksi modern seperti `gpiozero` di atas `lgpio` lebih disarankan dibanding akses *register* lama yang tidak lagi didukung penuh pada Raspberry Pi 5.
+
+## Spesifications
+
+- **Tegangan Logika GPIO**: 3.3V nominal (bukan *5V-tolerant*).
+- **Arus Pin GPIO**: Batas aman per pin umumnya rendah (sekitar beberapa mA hingga belasan mA total per grup; gunakan transistor/MOSFET untuk beban besar).
+- **Resistor Seri LED**: Disarankan 220Ω – 330Ω (bergantung pada *forward voltage* dan arus target LED).
+- **Header Fisik**: 40-pin GPIO (contoh pemetaan BCM pada dokumentasi ini: GPIO 18 untuk LED, GPIO 17 untuk Pushbutton).
+- **Bahasa & Pustaka**: Python 3.x dengan `RPi.GPIO` (legacy/generasi sebelumnya) atau `gpiozero` (direkomendasikan).
+
 ## Compability
 
 | Teknologi / Komponen | Status Kompatibilitas | Keterangan |
@@ -148,4 +170,6 @@ pause()
 | Tegangan Logika 5V (seperti Arduino) | Tidak Langsung Kompatibel | Pin GPIO Raspberry Pi hanya mentoleransi 3.3V; membutuhkan *logic level shifter* atau pembagi tegangan jika dihubungkan ke perangkat 5V. |
 
 ## Reference
+
+- Raspberry Pi Foundation. (n.d.). *gpiozero documentation: LED and Button*. Diakses dari https://gpiozero.readthedocs.io/
 - W3Schools. (n.d.). *Raspberry Pi - Blinking LED & GPIO Tutorial*. Diakses dari https://www.w3schools.com/nodejs/nodejs_raspberrypi_blinking_led.asp
