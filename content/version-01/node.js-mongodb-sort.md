@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "Node.js MongoDB Sort"
 group: Node. js
 sorts: 65
-terms: "programing"
+terms: "runtime"
 owner: Alifia Bunga Humaira
 description: "Mengurutkan hasil data"
 ---
@@ -85,6 +85,5 @@ Memakai MongoDB Node.js Driver resmi (paket mongodb, dipasang dengan npm install
 
 ## Reference
 
-list of reference for documentation compilation, Use APA Style of citation
 - ref 1: W3Schools. (n.d.). Node.js MongoDB sort. https://www.w3schools.com/nodejs/nodejs_mongodb_sort.asp
 - ref 2: MongoDB. (n.d.). Upgrade driver versions. MongoDB Node.js Driver. https://www.mongodb.com/docs/drivers/node/current/upgrade/
