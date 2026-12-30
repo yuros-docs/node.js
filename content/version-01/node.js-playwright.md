@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00.
 title: "Node.js Playwright"
 group: "Node.js"
 sorts: 77
-terms: "programing"
+terms: "Runtime"
 owner: Mutia Irzaini Rahma
 description: "Mengenal Playwright untuk mengetes web menggunakan Node.js"
 ---
