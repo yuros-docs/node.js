@@ -1,9 +1,9 @@
 ---
-date: 2026-12-26
+date: 2026-12-24T09:00:00+07:00
 title: "Node.js Testing Apps"
 group: "Node.js"
 sorts: 2
-terms: "programming"
+terms: "runtime"
 owner: Salsabila Lutfiyah Azizah (1251170094-3C)
 description: "Transliterasi dan 5 contoh pengujian aplikasi Node.js menggunakan assert dan node:test"
 ---
@@ -72,4 +72,4 @@ Modul `node:test` bertindak sebagai test runner terbina dalam yang boleh digabun
 | `node:test` | Tidak tersedia | Disokong terbina dalam | Tidak perlu pemasangan pakej luaran |
 
 ## Reference
-Node.js Testing. W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/nodejs/nodejs_testing.asp
+Node.js Testing. (t.t.). W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/nodejs/nodejs_testing.asp
