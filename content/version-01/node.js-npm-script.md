@@ -3,7 +3,7 @@ date: 2026-12-28T10:22:00+07:00
 title: Node.JS  NPM Script
 group: Node.JS
 sorts: 18
-terms: "programing"
+terms: "runtime"
 owner: Raihan Ahmad Priyono
 description: panduan sederhana mengenai cara membuat dan menjalankan perintah pintasan otomatis menggunakan npm scripts di dalam file package.json
 ---
@@ -28,7 +28,7 @@ pre dan post Hooks : Skrip yang otomatis berjalan sebelum (pre) atau sesudah (po
  
 ###  code snipet 1
 Mendefinisikan skrip dasar untuk menjalankan server (start), mode pengembangan (dev), testing (test), dan build di dalam package.json
-
+```
 {
   "name": "my-app",
   "version": "1.0.0",
@@ -39,21 +39,23 @@ Mendefinisikan skrip dasar untuk menjalankan server (start), mode pengembangan (
     "build": "webpack"
   }
 }
-
+```
 ###  code snipet 2
 Cara menjalankan skrip bawaan dan skrip kustom melalui terminal
 
-# Menjalankan skrip bawaan (tanpa kata 'run')
+### Menjalankan skrip bawaan (tanpa kata 'run')
+```
 npm start
 npm test
-
-# Menjalankan skrip kustom (wajib pakai 'run')
+```
+### Menjalankan skrip kustom (wajib pakai 'run')
+```
 npm run dev
 npm run build
-
+```
 ###  code snipet 3
 Menggunakan lifecycle hooks (pre dan post) agar perintah tertentu otomatis berjalan sebelum dan sesudah skrip utama (build)
-
+```
 {
   "scripts": {
     "prebuild": "npm run clean",
@@ -62,10 +64,10 @@ Menggunakan lifecycle hooks (pre dan post) agar perintah tertentu otomatis berja
     "clean": "rm -rf dist"
   }
 }
-
+```
 ###  code snipet 4
 Menggabungkan beberapa perintah sekaligus dalam satu skrip menggunakan operator && (berjalan berurutan)
-
+```
 {
   "scripts": {
     "lint": "eslint .",
@@ -73,16 +75,16 @@ Menggabungkan beberapa perintah sekaligus dalam satu skrip menggunakan operator 
     "check": "npm run lint && npm test"
   }
 }
-
+```
 ###  code snipet 5
 Meneruskan argumen tambahan ke dalam skrip menggunakan tanda -- (double dash) dari terminal
-
+```
 {
   "scripts": {
     "test": "jest"
   }
 }
-
+```
 Menjalankan jest dengan tambahan flag --watch
 npm test -- --watch
 
@@ -106,7 +108,12 @@ Format File: JSON valid (RFC 8259) dengan encoding UTF-8
 Eksekutor: npm
 
 ## Compability
-Pernyataan ini memiliki kompabilitas dengan npm,Yarn, pnpm, Windows/macOS/Linux
+| Teknologi | Status Kompabilitas | Keterangan |
+| --- | --- | --- |
+| npm | didukung penuh| Alat bawaan Node.js yang mendukung penuh seluruh fitur scripts dan hooks |
+| Yarn | didukung penuh | Dapat menjalankan skrip di package.json dengan perintah yarn <nama-script> |
+| pnpm | didukung penuh | Mendukung eksekusi skrip di package.json dengan pnpm run <nama-script> |
+| Windows / macOS / Linux |didukung penuh| Perlu hati-hati pada sintaks perintah khusus OS (seperti rm -rf di Linux/macOS vs del di Windows) |
 
 ## Reference
-https://www.w3schools.com/nodejs/nodejs_scripts.asp
+W3Schools. (n.d.). Node.js npm scripts. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/nodejs/nodejs_scripts.asp
