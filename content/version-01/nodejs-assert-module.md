@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28
-Title: "Node.js Assert Module"
-Group: "Node.js"
-Sorts: 17
-Terms: "Programing"
-Owner: Mohandes Faiz Ezzati
-Description: "Dokumentasi penggunaan modul bawaan assert di Node.js untuk pengujian dan verifikasi ekspresi program."
+date: 2026-12-28
+title: "Node.js Assert Module"
+group: "Node.js"
+sorts: 17
+terms: "Programing"
+owner: Mohandes Faiz Ezzati
+description: "Dokumentasi penggunaan modul bawaan assert di Node.js untuk pengujian dan verifikasi ekspresi program."
 ---
 
 ## General
@@ -21,22 +21,53 @@ Beberapa metode utama dalam modul Node.js Assert meliputi:<br>
 
 ## Example
 
-Contain of example of code
+### code snippet 1
+```javascript
+const assert = require('assert');
 
-### Contoh 1
-![Nodejs-Assert 1](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-assert-module1.png)
+assert.ok(5 > 2, '5 harus lebih besar dari 2');
+console.log('Assert 1 berhasil: 5 > 2');
+```
 
-### Contoh 2
-![Nodejs-Assert 2](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-assert-module2.png)
+### code snippet 2
+```javascript
+const assert = require('assert');
 
-### Contoh 3
-![Nodejs-Assert 3](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-assert-module3.png)
+assert.strictEqual(10, 10, 'Nilai dan tipe data harus sama');
+console.log('Assert 2 berhasil: 10 === 10');
+```
 
-### Contoh 4
-![Nodejs-Assert 4](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-assert-module4.png)
+### code snippet 3
+```javascript
+const assert = require('assert');
 
-### Contoh 5
-![Nodejs-Assert 5](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-assert-module5.png)
+assert.notStrictEqual(10, '10', 'Angka 10 tidak identik dengan string "10"');
+console.log('Assert 3 berhasil: 10 !== "10"');
+```
+
+### code snippet 4
+```javascript
+const assert = require('assert');
+
+const bukuA = { judul: 'Algoritma', halaman: 120 };
+const bukuB = { judul: 'Algoritma', halaman: 120 };
+assert.deepStrictEqual(bukuA, bukuB, 'Isi kedua objek harus sama persis');
+console.log('Assert 4 berhasil: Objek bukuA dan bukuB identik');
+```
+
+### code snippet 5
+```javascript
+const assert = require('assert');
+
+assert.throws(() => {
+  throw new Error('Terjadi kesalahan input');
+}, /kesalahan input/);
+console.log('Assert 5 berhasil: Error tertangkap sesuai harapan');
+```
+
+## Security and Privacy
+• Tidak untuk Validasi Input Produksi: Modul `assert` dirancang khusus untuk pengujian internal dan *debugging*, sehingga tidak disarankan digunakan sebagai mekanisme validasi input pengguna pada server produksi karena `AssertionError` yang tidak tertangkap akan menghentikan seluruh proses aplikasi.<br>
+• Pencegahan Kebocoran Pesan Galat: Pesan kesalahan pada `assert` dapat menampilkan nilai variabel internal secara rinci, sehingga tidak boleh dikirimkan langsung ke klien pada lingkungan publik.
 
 ## Technical Summary
 • Modul Bawaan Tanpa Instalasi: Modul `assert` sudah terpasang secara bawaan di dalam Node.js dan dapat langsung dipanggil menggunakan `require('assert')`.<br>
