@@ -3,7 +3,7 @@ date: 2026-12-28 T09:00:00+07:00
 title: "Node.js Child Process"
 group: "Node.js"
 sorts: 68
-terms: "programming"
+terms: "framework"
 owner: Mutiara Firsty Medinna
 description: "Penjelasan dan contoh Cluster Module pada Node.js"
 ---
