@@ -19,7 +19,7 @@ devDependencies : Daftar paket yang hanya dipakai saat tahap pengembangan atau *
 
 package-lock.json : File otomatis yang mencatat versi persis dari setiap paket beserta sub-paketnya agar hasil instalasi di komputer lain sama persis
 
-anda Versi (`^`, `~`, tanpa simbol) : Penanda batas pembaruan versi otomatis, misalnya `^` membolehkan pembaruan fitur minor, `~` hanya pembaruan perbaikan *bug* (*patch*), dan tanpa simbol mengunci versi tertentu
+tanda Versi (`^`, `~`, tanpa simbol) : Penanda batas pembaruan versi otomatis, misalnya `^` membolehkan pembaruan fitur minor, `~` hanya pembaruan perbaikan *bug* (*patch*), dan tanpa simbol mengunci versi tertentu
 
 ## Example
  
