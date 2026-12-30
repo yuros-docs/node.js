@@ -82,7 +82,12 @@ Pada lingkungan produksi, tetap lakukan validasi data saat runtime (karena tipe 
 Dokumentasi ini mengacu pada ekosistem Node.js dengan dukungan TypeScript (`events, `fetch`), berkas konfigurasi standar proyek (`.eslintrc.json`, `.prettierrc`, `.editorconfig`, dan `package.json`), serta pola server HTTP menggunakan CommonJS (`require`) maupun ES Modules (`import`) pada \*port\* lokal `8080`.
 
 ## Compability
-Seluruh pola TypeScript, perkakas ESLint/Prettier/EditorConfig, dan framework Node.js yang dibahas kompatibel lintas sistem operasi (Windows, macOS, Linux) serta didukung luas di editor seperti VS Code maupun WebStorm/IntelliJ. Selain itu, perkakas kualitas kode dapat diterapkan pada monorepo, dan NestJS turut mendukung sebagian besar middleware Express.js.
+
+| Lingkungan / Versi | Status Kompatibilitas | Catatan |
+| :--- | :--- | :--- |
+| Node.js 18 / 20 / 22 (LTS) | Didukung penuh | API dasar berjalan konsisten di rilis LTS |
+| CommonJS (`require`) | Didukung penuh | Cocok untuk skrip bawaan tanpa *bundler* |
+| ES Modules (`import`) | Perlu penyesuaian | Gunakan ekstensi `.mjs` atau `"type": "module"` di `package.json` |
 
 ## Reference
 W3Schools. (n.d.). Node.js Advanced TypeScript. W3Schools.
