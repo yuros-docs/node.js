@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28
+date: 2026-12-24T09:00:00+07:00
 title: "Node.js Readline Module"
 group: "Node.js"
 sorts: 27
-terms: "Programing"
+terms: "runtime"
 owner: Mohandes Faiz Ezzati
 description: "Dokumentasi penggunaan modul bawaan readline di Node.js untuk membaca aliran data input baris demi baris."
 ---
@@ -21,7 +21,7 @@ Beberapa metode dan *event* utama dalam modul Node.js Readline meliputi:<br>
 
 ## Example
 
-### code snippet 1
+###  code snipet 1
 ```javascript
 const readline = require('readline');
 
@@ -33,7 +33,7 @@ console.log('Readline 1: Interface berhasil dibuat');
 rlDasar.close();
 ```
 
-### code snippet 2
+###  code snipet 2
 ```javascript
 const readline = require('readline');
 const { Readable } = require('stream');
@@ -46,7 +46,7 @@ rlTanya.question('Masukkan mata kuliah: ', (jawaban) => {
 });
 ```
 
-### code snippet 3
+###  code snipet 3
 ```javascript
 const readline = require('readline');
 const { Readable } = require('stream');
@@ -58,7 +58,7 @@ rlBaris.on('line', (line) => {
 });
 ```
 
-### code snippet 4
+###  code snipet 4
 ```javascript
 const readline = require('readline');
 const { Readable } = require('stream');
@@ -71,7 +71,7 @@ rlTutup.on('close', () => {
 });
 ```
 
-### code snippet 5
+###  code snipet 5
 ```javascript
 const readline = require('readline');
 
@@ -100,4 +100,4 @@ console.log('Readline 5: Posisi kursor diatur ulang ke kolom 0');
 | Browser (Client-Side) | Tidak Didukung | Bergantung pada *stream* sistem operasi dan terminal CLI. |
 
 ## Reference
-• Refsnes Data. (2026). Node.js Readline Module. W3Schools. w3schools.com<br>
+- Refsnes Data. (2026). Node.js Readline Module. W3Schools. w3schools.com
