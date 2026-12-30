@@ -2,7 +2,7 @@
 date: 2026-12-26T11:00:00+07:00
 title: "Node Adv. TypeScript, Node Lint & Formatting, Node Frameworks"
 group: "NODE.JS"
-sorts: 39, 40, 41
+sorts: 39
 terms: "framework"
 owner: puja rahma andini
 description: "Dokumentasi fitur dan pola TypeScript tingkat lanjut untuk aplikasi Node.js, mencakup sistem tipe, generik, dekorator, utility types, dan EventEmitter yang aman tipe"
