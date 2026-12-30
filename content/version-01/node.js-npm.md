@@ -1,3 +1,5 @@
+- - -
+### date  : 2026-12-26T09:00:00+07:00
 ### title : Node.js NPM
 ### group : Node.js
 ### sorts : 3
@@ -6,7 +8,7 @@
 ### description : Dokumentasi mengenai node.js NPM, termasuk fungsi dan cara penggunaannya
 
 # NODE.JS NPM
-### Definisi
+## General
 NPM (Node Package Manager) adalah pengelola paket yang digunakan untuk Node.js. NPM berfungsi untuk mengunduh, menginstal, mengelola, dan menggunakan berbagai paket atau modul dalam proyek Node.js.
 
 Website www.npmjs.com menyediakan ribuan paket gratis yang bisa diunduh dan digunakan oleh para developer.
@@ -162,7 +164,7 @@ Perintah ini digunakan untuk menghapus package sekaligus memperbarui file packag
 
 Pada NPM versi lama, kita mungkin perlu menggunakan --save-dev untuk menghapus package yang terdaftar sebagai development dependency.
 
-### 5 Contoh Program Node.js NPM
+## Example Program Node.js NPM
 ### 1. Menggunakan Package Upper-Case
 Contoh ini menggunakan package upper-case untuk mengubah tulisan menjadi huruf kapital.
 ### Kode program:
@@ -279,3 +281,96 @@ Email valid
 - else digunakan jika kondisi tidak terpenuhi.
 - console.log() digunakan untuk menampilkan hasil pemeriksaan.
 Sebelum menjalankan contoh, Pastikan package yang digunakan sudah diinstal terlebih dahulu menggunakan npm install nama-package. Contoh Chalk di atas menggunakan ES Module (import), sedangkan contoh lainnya menggunakan CommonJS (require). Jangan mencampurkan keduanya tanpa konfigurasi yang sesuai.
+
+## ATTRIBUTES
+NPM memiliki beberapa atribut atau karakteristik yang mendukung pengelolaan package dalam proyek Node.js.
+
+1. Package Management
+NPM digunakan untuk mengunduh, menginstal, memperbarui, dan menghapus package yang dibutuhkan dalam proyek Node.js.
+2. Package Registry
+NPM menyediakan tempat penyimpanan package melalui website npmjs.com. Developer dapat mencari dan menggunakan berbagai package yang tersedia.
+3. Dependency Management
+NPM membantu mengelola package atau modul yang dibutuhkan oleh suatu proyek agar dapat berjalan dengan baik.
+4. Local and Global Installation
+NPM mendukung dua jenis instalasi package, yaitu:
+- Local: Package diinstal khusus untuk proyek tertentu dan disimpan dalam folder node_modules.
+- Global: Package diinstal agar dapat digunakan dari berbagai direktori melalui terminal.
+5. Package Version Management
+NPM memungkinkan developer mengatur dan memperbarui versi package agar sesuai dengan kebutuhan proyek.
+6. Reusable Packages
+Package yang tersedia di NPM dapat digunakan kembali dalam berbagai proyek sehingga developer tidak perlu membuat semua fungsi dari awal.
+
+## SECURITY AND PRIVACY
+NPM memiliki beberapa fitur yang membantu menjaga keamanan package dan proyek Node.js. Namun, developer tetap perlu berhati-hati saat menggunakan package dari pihak lain.
+1. Memeriksa Keamanan Package
+Sebelum menggunakan package, pastikan package berasal dari sumber yang terpercaya dan memiliki informasi yang jelas.
+2. NPM Audit
+NPM menyediakan perintah npm audit untuk memeriksa apakah terdapat kerentanan keamanan pada package yang digunakan dalam proyek.
+Contoh:
+Bash
+npm audit
+Perintah ini digunakan untuk memeriksa masalah keamanan pada dependency proyek.
+3. Memperbaiki Kerentanan
+Jika ditemukan kerentanan keamanan, NPM menyediakan perintah:
+Bash
+npm audit fix
+Perintah ini digunakan untuk memperbaiki kerentanan yang dapat ditangani melalui pembaruan dependency yang sesuai.
+4. Menggunakan Package Terpercaya
+Developer sebaiknya menghindari package yang tidak jelas asal-usulnya karena package dari pihak ketiga dapat memiliki risiko keamanan.
+5. Menjaga Informasi Pribadi
+Jangan menyimpan password, API key, token, atau informasi rahasia lainnya secara langsung di dalam file proyek yang dibagikan secara publik.
+
+## TECHNICAL SUMMARY
+NPM merupakan package manager bawaan Node.js yang digunakan untuk mengelola package atau modul JavaScript. NPM menyediakan berbagai perintah untuk menginstal, menggunakan, memperbarui, dan menghapus package.
+
+NPM juga membantu mengatur dependency proyek melalui file package.json serta menyimpan package yang diinstal dalam folder node_modules.
+
+## SPECIFICATIONS
+Spesifikasi	Keterangan
+Nama	Node Package Manager (NPM)
+Jenis	Package Manager
+Bahasa pemrograman	JavaScript
+Platform	Node.js
+Package Registry	npm Registry
+Format package	Package JavaScript
+Pengelolaan package	Install, Update, Uninstall
+Instalasi	Local dan Global
+Konfigurasi proyek	package.json
+Penyimpanan package	node_modules
+Keamanan	NPM Audit
+
+## COMPATIBILITY
+NPM memiliki kompatibilitas dengan berbagai sistem operasi dan teknologi yang mendukung Node.js.
+1. Sistem Operasi
+NPM dapat digunakan pada sistem operasi yang mendukung Node.js, seperti:
+- Windows
+- Linux
+- macOS
+2. Node.js
+NPM sudah disertakan secara otomatis ketika Node.js diinstal. Versi NPM yang tersedia bergantung pada versi Node.js yang digunakan.
+3. JavaScript
+NPM digunakan untuk mengelola package JavaScript yang dapat dimanfaatkan dalam pengembangan aplikasi berbasis Node.js.
+4. Module System
+Package NPM dapat digunakan dengan sistem modul JavaScript, seperti:
+- CommonJS: Menggunakan require() untuk memanggil package.
+- ES Module: Menggunakan import untuk memanggil package.
+Penggunaannya perlu disesuaikan dengan format module yang didukung oleh package dan konfigurasi proyek.
+5. Package Manager Lain
+Selain NPM, proyek Node.js juga dapat menggunakan package manager lain, seperti:
+- Yarn: Package manager alternatif untuk mengelola dependency.
+- pnpm: Package manager yang mengelola package dengan penggunaan penyimpanan yang lebih efisien.
+
+## REFERENCE
+1. Node.js NPM – W3Schools
+
+Dokumentasi mengenai pengertian NPM, package, cara mengunduh dan menggunakan package, global packages, updating packages, serta uninstalling packages.
+Node.js NPM – W3Schools2. Node.js Managing Dependencies – W3Schools
+
+Dokumentasi mengenai pengelolaan dependency, versi package, instalasi package, package-lock.json, pembaruan dependency, dan keamanan package.
+
+   Node.js Managing Dependencies – W3Schools
+3. NPM Official Website
+
+Website resmi untuk mencari, melihat informasi, dan mengunduh berbagai package Node.js.
+
+   NPM Official Website
