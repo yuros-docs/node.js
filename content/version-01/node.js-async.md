@@ -103,7 +103,7 @@ asynchronous bisa berhubungan sama keamanan dan privasi pas digunain buat akses 
 ## Technical Summary
 asynchronous merupakan konsep penting di Nodejs, dia bisa menjalankan operasi tanpa harus nunggu seluruh proses selsai
 
-## Spesification
+## Spesifications
 tidak ditemukan 
 
 ## Compatibility
