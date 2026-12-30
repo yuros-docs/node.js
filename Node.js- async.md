@@ -9,21 +9,21 @@ description: Penjelasan mengenai pemrograman asinkron dalam Nodejs
 ---
 
 
-# General
+## General
 
-## 1. Pengertian Nodejs async
+### Pengertian Nodejs async
 asynchronous merupakan metode pemrograman yang memungkinkan suatu proses berjalan tanpa menunggu proses lainnya selesai duluan
 
-## 2. perbedaan synchronous dan asynchronous
+### perbedaan synchronous dan asynchronous
 -synchronous: proses yang dijalankan secara berurutan. Program harus nyelesaiin satu pekerjaan dulu sebelum melanjutkan pekerjaan selanjutnya
 - asynchronous: proses yang memungkinkan program menjalankan pekerjaan lain sambil nunggu suatu proses selsai
 
-## 3. Mengindari callback hell
+### Mengindari callback hell
 callback hell merupakan kondisi ketika banyak fungsi callback ditulis secara menumpuk.Bisa membuat kode menjadi sulit dibaca dan dikelola
 
 Buat ngatasin nya programmer bisa menggunakan promise atau async
 
-# Attribute
+## Attribute
 - synchronous: proses yang berjalan secara berurutan
 - asynchronous: proses yang tidak harus menunggu pekerjaan lain selesai 
 - blocking: kondisi pas proses menghambat eksekusi berikutnya
@@ -31,9 +31,9 @@ Buat ngatasin nya programmer bisa menggunakan promise atau async
 - callback: fungsi yang dijalanin setelah proses terntentu selesai
 - event loop: mekanisme yang ngebantu Nodejs ngatur operasi asinkron
 
-# Example
+## Example
 
-## Code Snippet 1 
+### Code Snipet 1 
 menggunakan setTimeout()
 console.log("Program dimulai");
 
@@ -43,7 +43,7 @@ setTimeout(() => {
 
 console.log("Program tetap berjalan");
 
-## Code Snippet 2 
+### Code Snipet 2 
 membaca file secara asynchronous
 const fs = require('fs');
 
@@ -58,7 +58,7 @@ fs.readFile('data.txt', 'utf8', (err, data) => {
 
 console.log("Proses membaca file dimulai");
 
-## Code Snippet 3
+### Code Snipet 3
 membuat callback sederhana
 function tampilkanData(callback) {
     setTimeout(() => {
@@ -70,7 +70,7 @@ tampilkanData((hasil) => {
     console.log(hasil);
 });
 
-## Code Snippet 4
+### Code Snipet 4
 menjalankan dua proses asynchronous
 console.log("Mulai");
 
@@ -84,7 +84,7 @@ setTimeout(() => {
 
 console.log("Menunggu proses");
 
-## Code Snippet 5
+### Code Snipet 5
 menggunakan Promise.all()
 const proses1 = Promise.resolve("Data pertama");
 const proses2 = Promise.resolve("Data kedua");
@@ -97,20 +97,24 @@ Promise.all([proses1, proses2])
         console.log(error);
     });
 
-# Security and Privacy
+## Security and Privacy
 asynchronous bisa berhubungan sama keamanan dan privasi pas digunain buat akses file, database, atau jaringan. Salah satunya itu kesalahan dalam proses pembacaan file perlu ditangani biar informasi kesalahan ga ditampilin secara berlebihan
 
-# Technical Summary
+## Technical Summary
 asynchronous merupakan konsep penting di Nodejs, dia bisa menjalankan operasi tanpa harus nunggu seluruh proses selsai
 
-# Compatibility
-asynchronous bisa digunakan bareng berbagai fitur dalam javascript, seperti:
-1. Nodejs: buat menjalankan javascript diluar browser
-2. file system: buat baca dan nulis file secara asinkron
-3. database: buat ngelakuin operasi pengambilan dan penyimpanan data
-4. HTTP/API: buat ngelakuin komunikasi sama layanan jaringan
-5. promise dan async/await: buat ngelola proses asinkron
+## Spesification
+tidak ditemukan 
 
-# Reference
+## Compatibility
+| No. | Asynchronous bisa digunakan bareng berbagai fitur dalam JavaScript |
+|---|---|
+| 1. | Node.js: buat menjalankan JavaScript di luar browser |
+| 2. | File System: buat baca dan nulis file secara asinkron |
+| 3. | Database: buat ngelakuin operasi pengambilan dan penyimpanan data |
+| 4. | HTTP/API: buat ngelakuin komunikasi sama layanan jaringan |
+| 5. | Promise dan Async/Await: buat ngelola proses asinkron |
+
+## Reference
 W3Schools. (n.d.). *Node.js Asynchronous Programming*. Retrieved December 27, 2026, from https://www.w3schools.com/nodejs/nodejs_async.asp
 
