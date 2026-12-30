@@ -9,15 +9,12 @@ description: Mengenal Streams di Node.js, konsep pengelolaan aliran data secara 
 ---
 
 ## General
-### What are Streams?
 Dalam Node.js, Streams merupakan kumpulan data yang dapat diproses secara bertahap tanpa harus menunggu seluruh data tersedia. Streams memungkinkan data dipindahkan dari satu tempat ke tempat lain seperti aliran, sehingga setiap bagian data dapat diproses ketika tersedia.
 
 Streams banyak digunakan dalam beberapa kegiatan, seperti membaca dan menulis file, HTTP requests dan responses, kompresi data, operasi database, serta pemrosesan data secara langsung (real-time data processing).
 
-### Getting Started with Streams
 Streams merupakan salah satu konsep dasar dalam Node.js yang digunakan untuk mengelola data secara efisien. Streams memungkinkan data diproses dalam bagian-bagian kecil (chunks) ketika tersedia, tanpa harus memuat seluruh data ke dalam memori sekaligus.
 
-### Why Use Streams?
 Streams memiliki beberapa keuntungan dalam pengelolaan data, yaitu:
 
 - Memory Efficiency: Memproses file berukuran besar tanpa harus memuat seluruh data ke dalam memori.
