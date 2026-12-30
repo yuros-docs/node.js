@@ -1,26 +1,24 @@
 ---
-date: 2026-12-28
-title: ReadStream (fs, stream)
-group: Node.js
-sorts: 24
-terms: programming
+date: 2026-12-28T09:00:00+07:00
+title: "ReadStream (fs, stream)"
+group: "Node.js"
+sorts: "120"
+terms: "framework"
 owner: Naura Tsabita
-description: Dokumentasi penjelasan mengenai Node.js bagian ReadStream (fs, stream)
+description: "Dokumentasi penjelasan mengenai Node.js bagian ReadStream (fs, stream)"
 ---
-# ReadStream (fs, stream)
 
-# General
-## Definisi
+## General
 ReadStreams merupakan aliran data yang digunakan untuk membaca isi dari suatu sumber. Isinya dapat dibaca secara bertahap, tanpa perlu memuat semuanya sekaligus.node.js menyediakan beragam ReadStream untuk keperluan berbeda, seperti `fs.ReadStream` guna membaca berkas dan `process.stdin` untuk membaca input dari keyboard atau terminal. ReadStreams menggunakan interface `stream.Readable`, yang memungkinkan data dibaca sedikit demi sedikit tanpa perlu menunggu semuanya terkumpul. ReadStream juga bisa mengatur proses pembacaan data agar tidak terlalu cepat, dan menyediakan dua mode, yaitu _flowing_ (data dibaca secara langsung) dan _paused_ (pembacaan data dijeda).
 
-## Tipe ReadStream umum
+### Tipe ReadStream umum
 - **fs.ReadStream** Untuk membaca dari file
 - **process.stdin** Untuk membaca dari input standar
 - **net.Socket** Untuk membaca dari koneksi jaringan
 - **http.IncomingMessage** Untuk membaca isi permintaan HTTP
 
-# Atribute
-## Properti ReadStream
+## Atribute
+### Properti ReadStream
 1. **readStream.bytesRead** merupakan jumlah byte yang telah dibaca sejauh ini.
 2. **readStream.path** merupakan lokasi file yang sedang dibaca. hanya terdapat di `fs.ReadStream`.
 3. **readStream.pending** Jika bernilai `true`, berarti file yang mendasarinya belum dibuka.
@@ -30,7 +28,7 @@ ReadStreams merupakan aliran data yang digunakan untuk membaca isi dari suatu su
 7. **readStream.readableFlowing** menunjukkan status ReadStream (null, false, atau true).
 8. **readStream.destroyed** menunjukkan apakah stream telah dihancurkan.
 
-## Metode ReadStream
+### Metode ReadStream
 1. **readStream.read([size])** mengambil data dari buffer internal. jika size sudah terisi, banyaknya byte yang diambil mengikuti angka tersebut. kalau datanya belum tersedia, hasil yang diberikan adalah null.
 2. **readStream.pause()** menghentikan aliran data untuk sementara, sehingga aliran tidak keluar dari mode mengalir.
 3. **readStream.resume()** meneruskan kembali aliran data yang sempat dihentikan sementara, agar aliran masuk kembali ke mode mengalir.
@@ -41,7 +39,7 @@ ReadStreams merupakan aliran data yang digunakan untuk membaca isi dari suatu su
 8. **readStream.destroy([error])** menghancurkan stream dan sekaligus dapat memunculkan event error. setelah itu stream tidak bisa dipakai lagi.
 9. **readStream.setEncoding(encoding)** mengatur format teks data yang dibaca, sehingga hasilnya berupa string, bukan buffer.
 
-## Acara ReadStream
+### Acara ReadStream
 1. **'close'** muncul saat stream beserta sumber yang dipakai nya sudah tutup.
 2. **'data'** muncul saat ada data yang bisa dibaca. bentuknya berupa `buffer`, atau string jika sudah diatur dengan `setEnconding()`.
 3. **'end'** disebabkan karena tidak ada lagi data yang bisa dibaca.
@@ -52,8 +50,9 @@ ReadStreams merupakan aliran data yang digunakan untuk membaca isi dari suatu su
 8. **'pause'** muncul saat stream diberhentikan sementara.
 9. **'resume'** muncul saat stream dilanjutkan kembali.
 
-# Contoh
-## Membaca data dari file
+## Example
+
+### code snipet 1
 
 ```
 const fs = require('fs');
@@ -122,7 +121,7 @@ pembacaFile.on('error', (kesalahan) => {
 
 pada kode tersebut berfungsi untuk membaca isi file `materi-bacaan.txt` dengan memanfaatkan `fs.createReadStream()`. data akan dibaca secara bertahap sesuai ukuran buffer yang ditentukan.
 
-## Mengatur aliran pembacaan data
+### code snipet 2
 ```
 const fs = require('fs');
 const path = require('path');
@@ -192,7 +191,7 @@ aliranDokumen.on('error', (kesalahan) => {
 ```
 Kode ini memperlihatkan langkah untuk mengendalikan pembacaan data dengan pause() dan resume(). Berkas yang memuat banyak baris diproses sedikit demi sedikit. Setelah lima bagian data dibaca, prosesnya dijeda selama satu detik sebelum diteruskan kembali.
 
-## Membaca data meneggunakan metode `read()`
+### code snipet 3
 ```
 const fs = require('fs');
 const path = require('path');
@@ -245,7 +244,7 @@ pembacaData.on('error', (kesalahan) => {
 
 pada kode tersebut, menggunakan metode read() untuk mengambil data dari file sebanyak 16 byte dalam setiap proses pembacaan. event 'readable' menandakan bahwa data telah siap diakses. Ketika tidak ada lagi data yang dapat diambil, fungsi read() mengembalikan nilai null. Sesudah proses berakhir, file percobaan  akan dihapus.
 
-## Menghubungkan ReadStream dengaan WriteStream
+### code snipet 4
 ```
 const fs = require('fs');
 const path = require('path');
@@ -326,7 +325,7 @@ penyimpanArsip.on('error', (err) => {
 ```
 kode ini menunjukkan cara memakai `pipe()` untuk memindahkan data dari sebuah file ke file lain. Begitu penyalinan tuntas, file dibaca lagi lalu dipadatkan dengan `zlib. createGzip()`. Program ini turut membandingkan ukuran file sebelum dan setelah pemadatan.
 
-## Membaca input terminal
+### code snipet 5
 ```
 // Menampilkan pesan sebelum menerima input
 console.log('Silakan masukkan teks melalui terminal.');
@@ -369,16 +368,29 @@ process.on('SIGINT', () => {
 
 kode tersebut menggunakan `process.stdin` untuk membaca teks yang dimasukkan melalui terminal. setiap  teks yang diterima akan disimpan ke dalam variabel `kumpulan teks`. setelah pengguna selesai memasukkan teks, program akan menampilkan seluruh input beserta jumlah karakter nya.
 
-# Keamanan dan privasi
+## Security and Privacy
+
 ReadStream bisa membaca file apa pun yang boleh diakses program. jadi, nama file dari pengguna harus dicek dulu agar tidak bisa membuka file di luar folder yang ditentukan, seperti dengan menggunakan `../`. file yang dibaca juga bisa berisi data pribadi atau kata sandi, sehingga isi nya tidak boleh tampil sembarangan di log atau respons.
 
-# Ringkasan teknis
+## Technical Summary
+
 kalau file yang mau dibaca ukurannya besar, ReadStream bisa dipakai supaya isinya tidak dimuat sekaligus. data dibaca per bagian, jadi memori lebih hemat. di dalam node js, stream ini dibuat dengan `fs.createReadStream()`.
 
-# Kompatibilitas
-- dapat digunakan di windows, linux, dan macOs.
-- file bisa dikompres dengan `zlib` sambil dibaca.
+## Spesifications
 
-# Refrensi
+pada node js bagian readstream tidak memiliki spesifikasi khusu.
+
+## Compability
+
+| Teknologi | Compatibility |
+|---|---|
+| `net` | Mendukung TCP pada Windows, Linux, dan macOS. |
+| `dgram` | Mendukung UDP pada Windows, Linux, dan macOS. |
+| `tls` | Mendukung komunikasi terenkripsi pada Windows, Linux, dan macOS. |
+| IPC | Menggunakan named pipe pada Windows dan Unix Domain Socket pada Linux serta macOS. |
+
+
+## Reference
+
 -W3Schools. (n.d.). *Node.js ReadStream reference*. https://www.w3schools.com/nodejs/ref_readstream.asp
 -OpenJS Foundation. (n.d.). *Stream | Node.js v26.15.1 documentation*. https://nodejs.org/api/stream.html
