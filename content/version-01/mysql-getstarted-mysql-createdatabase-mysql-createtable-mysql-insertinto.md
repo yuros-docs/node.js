@@ -2,7 +2,7 @@
 date: 2026-12-27T12:00:00+07:00
 title: "MySQL Get Started, MySQL Create Database, MySQL Create Table, MySQL Insert Into"
 group: "Node.js"
-sorts: 47, 48, 49, 50
+sorts: 47
 terms: "framework"
 owner: Refa Medina
 description: "Dokumentasi 5 contoh MySQL Get Started, MySQL Create Database, MySQL Create Table, MySQL Insert Into"
