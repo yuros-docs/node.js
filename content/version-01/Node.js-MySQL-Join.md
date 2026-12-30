@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| **date** | 2026-12-29 T09:00:00+07:00|
-| **title** | Node.js MySQL Join |
-| **group** | Node.js |
-| **sorts** | 58 |
-| **terms** | programing |
-| **owner** | Muhamad Zulfi Alfa Rhizzi |
-| **description** |  Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Node.js MySQL Join |
+---
+date: 2026-12-24T09:00:00+07:00
+title: "Node.js MySQL Join"
+group: "Node.js"
+sorts: 58
+terms: "programing"
+owner: Muhamad Zulfi Alfa Rhizzi
+description: "Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Node.js MySQL Join"
+---
 
 ## General
 Di Node.js pakai paket mysql, perintah JOIN dipakai buat nyambungin baris dari dua tabel atau lebih lewat kolom yang saling cocok, misalnya `users.favorite_product = products.id`. Kalau cuma pakai JOIN atau INNER JOIN, baris yang tidak punya pasangan bakal kelewat, jadi kalau mau tetap nampilin data dari tabel kiri pakai LEFT JOIN, dan kalau dari tabel kanan pakai RIGHT JOIN.
@@ -21,7 +21,7 @@ Di Node.js pakai paket mysql, perintah JOIN dipakai buat nyambungin baris dari d
 | AS | `users.name AS user` | Ngasih alias kolom atau tabel | Bikin kueri dan hasil JSON lebih rapi |
 
 ## Example
-### Code Snippet 1
+### Code snippet 1
 ```
 const mysql = require('mysql');
 
@@ -45,7 +45,7 @@ con.connect(function (err) {
 });
 ```
 Di contoh 1, JOIN (inner join) menggabungkan users dan products cuma buat baris yang cocok di keduanya, terus menutup koneksi dengan con.end().
-### Code Snippet 2
+### Code snippet 2
 ```
 const mysql = require('mysql');
 
@@ -69,7 +69,7 @@ con.connect(function (err) {
 });
 ```
 Di contoh 2, LEFT JOIN mempertahankan semua data dari tabel users termasuk yang favorite_productnya kosong, jadi kolom favorite bernilai null.
-### Code Snippet 3
+### Code snippet 3
 ```
 const mysql = require('mysql');
 
@@ -93,7 +93,7 @@ con.connect(function (err) {
 });
 ```
 Di contoh 3, RIGHT JOIN mertahanin semua data dari tabel products, biar produk yang belum ada peminatnya tetap muncul dengan user: null.
-### Code Snippet 4
+### Code snippet 4
 ```
 const mysql = require('mysql');
 
@@ -118,7 +118,7 @@ con.connect(function (err) {
 });
 ```
 Di contoh 4, hasil LEFT JOIN digabung WHERE dan IS NULL buat menyaring khusus user yang belum memilih produk favorit.
-### Code Snippet 5
+### Code snippet 5
 ```
 const mysql = require('mysql');
 
@@ -153,7 +153,13 @@ JOIN memakai alias tabel u dan p biar query lebih ringkas dibaca, lalu hasilnya 
 ## Technical Summary
 Operasi JOIN nyocokkin tuple antartabel berdasarkan predikat pada ON, dengan outer join (LEFT/RIGHT)  terus ngisi kolom sisi yang tidak berpasangan dengan NULL. Di driver mysql Node.js, kueri dirunning secara asinkronus lewat callback, jadi con.end() dipanggil di dalam callback hasil.
 
-## Compatibility
+## Spesifications
+- Jenis join yang dibahas: INNER JOIN, LEFT JOIN, dan RIGHT JOIN.
+- Kondisi penghubung antartabel ditulis di klausa ON.
+- Kueri dijalankan lewat con.query() dengan callback (err, result).
+- result berbentuk array berisi objek per baris.
+
+## Compability
 | Sistem/Database | Status | Catatan singkat |
 |--- |--- |--- |
 | Node.js + MySQL | Tersedia | Mendukung penuh JOIN, LEFT JOIN, dan RIGHT JOIN |
@@ -161,4 +167,4 @@ Operasi JOIN nyocokkin tuple antartabel berdasarkan predikat pada ON, dengan out
 | Paket mysql yang lama | Terbatas | Aman buat latihan lokal dan proyek baru seringnya pakai mysql2 |
 
 ## Reference
-W3Schools. (n.d.). Node.js MySQL join. W3Schools Online Web Tutorials. https://www.w3schools.com/nodejs/nodejs_mysql_join.asp
+- ref 1: W3Schools. (n.d.). Node.js MySQL join. W3Schools Online Web Tutorials. https://www.w3schools.com/nodejs/nodejs_mysql_join.asp
