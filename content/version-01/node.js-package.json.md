@@ -3,7 +3,7 @@ date: 2026-12-28T06:00:00+07:00
 title: Node.JS  Package.json
 group: Node.JS
 sorts: 17
-terms: "programing"
+terms: "runtime"
 owner: Raihan Ahmad Priyono
 description: panduan sederhana mengenai fungsi, struktur, dan penggunaan file package.json
 ---
@@ -36,7 +36,7 @@ author dan license : Informasi pembuat proyek dan jenis lisensi penggunaannya (m
  
 ###  code snipet 1
 Membuat file package.json dasar yang berisi identitas aplikasi, file utama index.js, dan skrip start
-
+```
 {
   "name": "my-node-app",
   "version": "1.0.0",
@@ -48,22 +48,25 @@ Membuat file package.json dasar yang berisi identitas aplikasi, file utama index
   "author": "Nama Anda",
   "license": "ISC"
 }
-
+```
 ###  code snipet 2
 Perintah terminal untuk membuat package.json secara otomatis dan memasang paket (dependencies)
 
 Membuat package.json secara cepat dengan nilai default
+```
 npm init -y
-
+```
 Memasang paket dan otomatis mencatatnya ke "dependencies"
+```
 npm install express
-
+```
 Memasang paket khusus pengembangan ke "devDependencies"
+```
 npm install --save-dev nodemon
-
+```
 ###  code snipet 3
 Contoh bagian dependencies dan devDependencies beserta arti tanda versi (^ dan ~)
-
+```
 {
   "dependencies": {
     "express": "^4.18.2",
@@ -75,10 +78,10 @@ Contoh bagian dependencies dan devDependencies beserta arti tanda versi (^ dan ~
     "jest": "^29.5.0"
   }
 }
-
+```
 ###  code snipet 4
 Menentukan syarat versi Node.js dan npm di bagian engines serta informasi repositori proyek
-
+```
 {
   "engines": {
     "node": ">=18.0.0",
@@ -92,10 +95,10 @@ Menentukan syarat versi Node.js dan npm di bagian engines serta informasi reposi
     "url": "https://github.com/username/repo/issues"
   }
 }
-
+```
 ###  code snipet 5
 Mendefinisikan perintah pintasan di bagian scripts agar tidak perlu mengetik perintah panjang di terminal
-
+```
 {
   "scripts": {
     "start": "node index.js",
@@ -104,7 +107,7 @@ Mendefinisikan perintah pintasan di bagian scripts agar tidak perlu mengetik per
     "lint": "eslint ."
   }
 }
-
+```
 ## Security and Privacy
 Pengelolaan package.json sangat berpengaruh terhadap keamanan (security) proyek, oleh karena itu ada beberapa hal yang harus diperhatikan
 
@@ -129,7 +132,12 @@ Encoding: UTF-8
 Manajer Paket Terkait: npm
 
 ## Compability
-Pernyataan ini memiliki kompabilitas dengan npm,Yarn, pnpm, Bun/Deno
+| Teknologi | Status Kompabilitas | Keterangan |
+| --- | --- | --- |
+| npm | didukung penuh| Manajer paket bawaan Node.js yang menggunakan package.json sebagai konfigurasi utama |
+| Yarn | didukung penuh | Alternatif manajer paket yang sepenuhnya kompatibel membaca dan mengelola package.jsonr |
+| pnpm | didukung penuh | Manajer paket hemat ruang penyimpanan yang tetap menggunakan struktur standar package.json |
+| Bun / Deno |didukung penuh| Runtime JavaScript modern yang mendukung resolusi dependensi dari package.json |
 
 ## Reference
-https://www.w3schools.com/nodejs/nodejs_package_json.asp
+W3Schools. (n.d.). Node.js package.json. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/nodejs/nodejs_package_json.asp
