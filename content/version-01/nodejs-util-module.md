@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28
+date: 2026-12-24T09:00:00+07:00
 title: "Node.js Util Module"
 group: "Node.js"
 sorts: 31
-terms: "Programing"
+terms: "runtime"
 owner: Mohandes Faiz Ezzati
 description: "Dokumentasi penggunaan modul bawaan util di Node.js untuk pemformatan string, inspeksi objek, dan konversi Promise."
 ---
@@ -21,7 +21,7 @@ Beberapa metode utama dalam modul Node.js Util meliputi:<br>
 
 ## Example
 
-### code snippet 1
+###  code snipet 1
 ```javascript
 const util = require('util');
 
@@ -29,7 +29,7 @@ const teksFormat = util.format('Nama: %s, Absen: %d', 'Faiz', 11);
 console.log('Util 1:', teksFormat);
 ```
 
-### code snippet 2
+###  code snipet 2
 ```javascript
 const util = require('util');
 
@@ -37,7 +37,7 @@ const dataNested = { kelas: 'Ilmu Perpustakaan', detail: { semester: 3, aktif: t
 console.log('Util 2:', util.inspect(dataNested, { colors: false, depth: 2 }));
 ```
 
-### code snippet 3
+###  code snipet 3
 ```javascript
 const util = require('util');
 
@@ -45,7 +45,7 @@ const hariIni = new Date();
 console.log('Util 3 (isDate):', util.types.isDate(hariIni));
 ```
 
-### code snippet 4
+###  code snipet 4
 ```javascript
 const util = require('util');
 
@@ -56,7 +56,7 @@ const sapaPromise = util.promisify(sapaCallback);
 sapaPromise('Mohandes').then((hasil) => console.log('Util 4:', hasil));
 ```
 
-### code snippet 5
+###  code snipet 5
 ```javascript
 const util = require('util');
 
@@ -86,4 +86,4 @@ console.log('Util 5 (Byte):', hasilByte);
 | Browser (Client-Side) | Tidak Didukung Langsung | Bagian dari runtime server-side Node.js. |
 
 ## Reference
-• Refsnes Data. (2026). Node.js Util Module. W3Schools. w3schools.com<br>
+- Refsnes Data. (2026). Node.js Util Module. W3Schools. w3schools.com
