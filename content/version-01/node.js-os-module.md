@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 16:11:00 +0700
+date: 2026-12-24T09:00:00+07:00
 title: node.js-os-module
 group: node.js
 sorts: 25
