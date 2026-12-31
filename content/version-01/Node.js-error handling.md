@@ -134,14 +134,14 @@ tidak ditemukan
 
 ## Compatibility
 
-async/await bisa digunakan bareng berbagai fitur dalam javascript, seperti:
-
-1. **Nodejs:** nanganin kesalahan dari modul bawaan.
-2. **file system:** nanganin kesalahan pas baca atau nulis file.
-3. **database:** nanganin kesalahan pas melakukan operasi penyimpanan dan pengambilan data.
-4. **HTTP/API:** nanganin kesalahan komunikasi dengan layanan eksternal.
-5. **async/await:** nanganin kesalahan menggunakan try...catch.
-6. **promise:** nanganin Promise yang mengalami rejection.
+| No. | Async/Await bisa digunakan bareng berbagai fitur dalam JavaScript |
+|---|---|
+| 1. | **Node.js:** nanganin kesalahan dari modul bawaan. |
+| 2. | **File System:** nanganin kesalahan pas baca atau nulis file. |
+| 3. | **Database:** nanganin kesalahan pas melakukan operasi penyimpanan dan pengambilan data. |
+| 4. | **HTTP/API:** nanganin kesalahan komunikasi dengan layanan eksternal. |
+| 5. | **Async/Await:** nanganin kesalahan menggunakan `try...catch`. |
+| 6. | **Promise:** nanganin Promise yang mengalami rejection. |
 
 ## Reference
 
