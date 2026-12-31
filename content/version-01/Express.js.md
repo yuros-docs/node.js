@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28
-Title: "Express.js"
-Group: "Node.js"
-Sorts: 35
-Terms: "Programing"
-Owner: Alif Aswangga Sasikirana Firas
-Description: "Dokumentasi penggunaan kerangka kerja Express.js di atas Node.js untuk membangun server web, routing, dan API."
+date: 2026-12-28
+title: "Express.js"
+group: "Node.js"
+sorts: 35
+terms: "Programing"
+owner: Alif Aswangga Sasikirana Firas
+description: "Dokumentasi penggunaan kerangka kerja Express.js di atas Node.js untuk membangun server web, routing, dan API."
 ---
 
 ## General
@@ -20,8 +20,6 @@ Beberapa metode dan komponen utama dalam modul Express.js meliputi:<br>
 • express.Router(): Kelas untuk membuat penangan rute modular yang dapat dipisahkan ke dalam beberapa berkas.<br>
 
 ## Example
-
-Contain of example of code
 
 ### Code Snippet 1
 ```javascript
@@ -91,6 +89,12 @@ router.get('/:id', (req, res) => {
 
 module.exports = router;
 ```
+
+## Security and Privacy
+
+- **Matikan header identitas server**: Nonaktifkan header `X-Powered-By` (misalnya `app.disable('x-powered-by')`) dan gunakan `helmet` untuk mengurangi eksposur informasi versi framework serta *header attack* umum.
+- **Batasi ukuran payload & rate limiting**: Terapkan batas ukuran *body parser* dan *rate limiter* agar endpoint Express tidak mudah tumbang akibat *request flooding* atau *Denial of Service* (DoS).
+- **Pisahkan konfigurasi rahasia**: Simpan *API key*, *secret*, dan kredensial database di *environment variables* (`.env` di luar Git), jangan pernah di-*hardcode* di file kode maupun log.
 
 ## Technical Summary
 • Arsitektur Unopinionated: Express.js tidak memaksakan struktur folder atau ORM tertentu, sehingga pengembang bebas menyusun pola arsitektur seperti MVC (*Model-View-Controller*) atau layanan mikro sesuai kebutuhan proyek.<br>
