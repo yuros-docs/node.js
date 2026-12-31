@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T09:00:00+07:00
-title: "RasPi Components"
-group: "Node.js"
+title: "raspi components"
+group: "node.js"
 sorts: 106
-terms: "programming"
+terms: "runtime"
 owner: Laras Kinanthi Annanto
-description: "Komponen elektronik untuk RaspBerry Pi"
+description: "komponen elektronik untuk raspberry pi"
 ---
 
 ## General
@@ -95,15 +95,18 @@ console.log(pushButton.read());
 matikan Raspberry Pi sebelum merakit rangkaian, dan pakai resistor pada LED supaya komponen tidak rusak.
 
 ## Technical Summary
-Contain of information about tecnical things
+pin GPIO menghubungkan raspberry pi dengan komponen elektronik. LED dipakai sebagai output, sedangkan push button dipakai sebagai input. resistor membatasi arus, dan breadboard memudahkan perakitan tanpa solder.
 
 ## Spesifications
-
-Contain of information about technology spesification
+Header GPIO pada model yang dibahas memiliki 40 pin yang tersusun dalam dua baris. sebanyak 26 pin dipakai sebagai gpio umum, sisanya untuk power, ground, dan fungsi khusus. Pin GPIO bekerja pada tegangan 3,3V dan tidak tahan terhadap input 5V.
 
 ## Compability
-
-Contain of compability of subject to another technology, using table for this kind of informtion.
+| Komponen | Dukungan |
+| --- | --- |
+Perangkat dengan header 40 pin | raspberry pi b+ 2, 3, 4, 5, dan zero |
+| Tegangan logika GPIO | 3,3V |
+| Runtime | Node.js |
+| Library | `rpi-io` |
 
 ## Reference
 - ref 1: W3Schools. (n.d.). *Node.js Raspberry Pi components*. https://www.w3schools.com/nodejs/nodejs_raspberrypi_components.asp
