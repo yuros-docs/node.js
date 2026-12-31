@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T9:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: Nodejs Delete
 group: Nodejs
 sorts: 55
@@ -17,7 +17,7 @@ Saat menjalankan kueri, objek hasil akan dikembalikan.
 Objek hasil berisi informasi tentang bagaimana kueri tersebut memengaruhi tabel.
 
 ## Attribute
-- Delete From : 
+- Delete From : untuk menentukan tabel mana yang dihapus, baris mana yang menjadi target, dan batasannya.
 ## Example
 
 ###  Code Snipet 1
@@ -94,8 +94,10 @@ con.connect(function (err) {
 DELETE FROM Employee 
 WHERE age>50;
 ```
+## Security and Privacy 
+- Prinsip Least Privilege: Akun database MySQL yang digunakan oleh aplikasi Node.js sebaiknya hanya diberikan hak akses standar (SELECT, INSERT, UPDATE, DELETE) dan tidak memiliki hak akses administratif seperti DROP TABLE atau TRUNCATE.
 ## Technical Summary
--
+- Delete From : untuk menentukan tabel mana yang dihapus, baris mana yang menjadi target, dan batasannya.
 
 ## Spesifications
 -Nodesqlite 
@@ -109,3 +111,4 @@ WHERE age>50;
 ## Reference
 - W3Schools. (2026) Node.js MySQL Delete. https://www.w3schools.com/nodejs/nodejs_mysql_delete.asp
 - TutorialsPoint. (2026) Node.js MySQL Delete. https://www.tutorialspoint.com/nodejs/nodejs-mysql-delete.htm
+- Owasp Cheat Sheet. (2026). SQL Injection Prevention Cheat Sheet. https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
