@@ -18,7 +18,6 @@ Gunakan kata kunci DESC untuk mengurutkan hasil dalam urutan menurun.
 Desc : untuk mengurutkan hasil dalam urutan menurun.
 ORDER BY : Mengurutkan hasil secara menaik
 ## Example
-
 ###  code snipet 1
 ```
 let mysql = require('mysql');
@@ -40,7 +39,6 @@ con.connect(function(err) {
 ###  code snipet 2
 ```
 let mysql = require('mysql');
-
 let con = mysql.createConnection({
   host: "localhost",
   user: "yourusername",
@@ -56,11 +54,14 @@ con.connect(function(err) {
   });
 });
 ```
+
 ###  code snipet 3
+```
 SELECT select_list FROM table_name 
 ORDER BY column1 [ASC|DESC], column2 [ASC|DESC], ...;
 ```
 ###  code snipet 4
+``` 
 var mysql = require('mysql');
 var con = mysql.createConnection({
    host: "localhost",
@@ -103,7 +104,9 @@ con.connect(function (err) {
 
    con.end();
 });
-``` 
+
+```
+
 ## Security and Privacy 
 - Sanitasi Input : Sanitasi input terhadap serangan injeksi basis data melibatkan penghapusan atau escaping kata kunci dan karakter yang dapat diinterpretasikan sebagai bagian dari kueri SQL/NoSQL. Tujuannya untuk meminimalisir masuknya input berbahaya dan meminimalisir celah yang bisa dipakai.
 
