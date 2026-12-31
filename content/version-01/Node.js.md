@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28
-Title: "Middleware Concept"
-Group: "Node.js"
-Sorts: 36
-Terms: "Programing"
-Owner: Alif Aswangga Sasikirana Firas
-Description: "Dokumentasi konsep dan penerapan Middleware pada Express.js dalam siklus permintaan dan respons HTTP."
+date: 2026-12-28
+title: "Middleware Concept"
+group: "Node.js"
+sorts: 36
+terms: "Programing"
+owner: Alif Aswangga Sasikirana Firas
+description: "Dokumentasi konsep dan penerapan Middleware pada Express.js dalam siklus permintaan dan respons HTTP."
 ---
 
 ## General
@@ -20,8 +20,6 @@ Beberapa jenis dan komponen utama dalam modul Middleware Concept meliputi:<br>
 • Third-Party Middleware: Pustaka eksternal seperti `cors`, `helmet`, atau `morgan` untuk keamanan, pencatatan log, dan kontrol akses lintas asal.<br>
 
 ## Example
-
-Contain of example of code
 
 ### Code Snippet 1
 ```javascript
@@ -73,6 +71,12 @@ app.use((err, req, res, next) => {
 });
 ```
 
+## Security and Privacy
+
+- **Urutan eksekusi middleware**: Tempatkan *middleware* keamanan (autentikasi, otorisasi, validasi, CORS) sebelum *route handler* utama agar akses tidak sah terblokir lebih awal.
+- **Hindari kebocoran error internal**: Pada *error-handling middleware* (`(err, req, res, next)`), jangan kirim *stack trace* atau detail SQL ke klien pada lingkungan produksi.
+- **Sanitasi & validasi input**: Pastikan *middleware* validasi memeriksa tipe, panjang, dan skema *request* sebelum data diteruskan ke *controller* atau *service*.
+
 ## Technical Summary
 • Eksekusi Berurutan: Express menjalankan tumpukan middleware secara berurutan dari atas ke bawah sesuai urutan deklarasinya di dalam kode; jika `next()` tidak dipanggil dan respons tidak dikirim, permintaan akan menggantung (*timeout*).<br>
 • Penempatan Error Handler: Middleware penanganan galat harus selalu ditempatkan di bagian paling akhir setelah seluruh definisi rute agar dapat menangkap galat dari rute mana pun di atasnya.
@@ -82,9 +86,14 @@ app.use((err, req, res, next) => {
 • Connect Middleware Pattern — Pola arsitektur *pipeline* fungsi perantara standar pada ekosistem server web Node.js.
 
 ## Compability
-* **Node.js (v14.0.0 – v22.x LTS):** Didukung penuh untuk middleware sinkron maupun asinkron (`async/await`).
-* **Express 4.x & 5.x:** Express 5 secara otomatis meneruskan galat dari fungsi `async` ke *error-handling middleware*.
-* **Lintas Sistem Operasi:** Berjalan konsisten di Windows, macOS, dan Linux.
+
+| Lingkungan / Teknologi | Dukungan Middleware | Catatan |
+| :--- | :--- | :--- |
+| Express.js | Didukung penuh | Menggunakan pola fungsi `(req, res, next)` dan `(err, req, res, next)` |
+| Connect | Didukung penuh | Fondasi awal pola middleware di ekosistem Node.js |
+| Koa / Fastify | Konsep serupa | Sintaks berbeda (`async (ctx, next)` di Koa, *hooks/plugins* di Fastify) |
+| TypeScript | Didukung penuh | Tipe `Request`, `Response`, `NextFunction` tersedia di `@types/express` |
+| Cloud / Serverless | Didukung penuh | Dapat berjalan di balik *adapter* seperti `serverless-http` |
 
 ## Reference
 • Refsnes Data. (2026). Node.js Middleware Concept. W3Schools. w3schools.com<br>
