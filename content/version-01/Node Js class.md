@@ -19,8 +19,9 @@ Event Loop adalah siklus perulangan milik libuv yang mengatur kapan callback has
 3. Profiling, Hidden Classes, dan Inline Caching: mengumpulkan catatan feedback (misalnya sebuah fungsi sudah dipanggil ribuan kali dan argumen yang masuk selalu bertipe angka atau punya bentuk properti objek yang sama). Di belakang layar, V8 juga membuat struktur internal bernama Hidden Classes (atau Shapes/Maps) dan Inline Caching supaya pencarian properti objek seperti produk
 4. TurboFan (Optimizing Compiler) dan Deoptimization:TurboFan (Optimizing Compiler) dan Deoptimization
 
-##Example
-Conain of example of code
+## Example
+
+## Contoh 1: Memantau Memori Generasional V8 dan Optimasi JIT pada Pengolahan Data
 ```
 const v8 = require('v8');
 
@@ -72,7 +73,8 @@ console.log(`Waktu Eksekusi Pengolahan  : ${durasiMs} ms`);
 console.log('Heap Setelah Olah Data     :', ambilUkuranRuangHeap());
 ```
 
-###  code snipet 2
+## Contoh 2: Kerja Paralel `libuv` Worker Thread Pool Tanpa Memblokir Main Thread V8
+
 ```
 const fs = require('fs/promises');
 const crypto = require('crypto');
@@ -85,7 +87,7 @@ const catatWaktu = (pesan) => console.log(`[+${Date.now() - mulai}ms] ${pesan}`)
 async function jalankanDemo() {
   catatWaktu('Main Thread memulai pembacaan file & hashing password...');
 
-   fs.readFile dan crypto.pbkdf2 keduanya dikerjakan oleh Worker Thread Pool libuv
+  // fs.readFile dan crypto.pbkdf2 keduanya dikerjakan oleh Worker Thread Pool libuv
   const tugasFile = fs.readFile(__filename, 'utf8').then((isi) => {
     catatWaktu(`Baca file selesai di libuv (${isi.length} karakter)`);
     return isi.length;
@@ -98,7 +100,7 @@ async function jalankanDemo() {
     })
   );
 
- Membuktikan Main Thread V8 tidak terblokir selama libuv bekerja di latar belakang
+  // Membuktikan Main Thread V8 tidak terblokir selama libuv bekerja di latar belakang
   const timerDetak = setInterval(() => {
     catatWaktu('Main Thread tetap responsif melayani tugas lain');
   }, 15);
@@ -108,10 +110,10 @@ async function jalankanDemo() {
   catatWaktu('Seluruh tugas asinkron di libuv selesai.');
 }
 
-jalankanDemo();
 ```
 
-###  code snipet 3
+## Contoh 3: Interaksi Tahapan Event Loop (`Poll`, `Check`, `Timers`) dengan `process.nextTick()` dan `Promise`
+
 ```
 const fs = require('fs');
 
@@ -147,8 +149,11 @@ Promise.resolve().then(() => {
 });
 
 console.log('2. [Sync] Script utama selesai, Call Stack kosong');
+```
 
-###  code snipet 4
+## Contoh 4: Arsitektur Event-Driven dan Non-Blocking I/O pada Pembuatan REST API (`http`)
+
+```
 const http = require('http');
 
 const dataProduk = [
@@ -244,12 +249,12 @@ server.listen(0, '127.0.0.1', async () => {
 });
 ```
 
-###  code snipet 5
+## Contoh 5: Kerja Sama V8 dan C++ Bindings pada Koneksi Database SQLite (`node:sqlite`) dan Pengolahan Data
 
-```
+```javascript
 const { DatabaseSync } = require('node:sqlite');
 
-Membuka koneksi database SQLite (bisa diganti path file seperti './toko.db')
+// Membuka koneksi database SQLite (bisa diganti path file seperti './toko.db')
 const db = new DatabaseSync(':memory:');
 
 db.exec(`
@@ -288,7 +293,7 @@ for (const baris of daftarPesananAwal) {
   tambahPesanan.run(...baris);
 }
 
-Query agregasi untuk menghitung total belanja masing-masing pelanggan
+// Query agregasi untuk menghitung total belanja masing-masing pelanggan
 const laporanPelanggan = db.prepare(`
   SELECT
     p.nama,
@@ -301,7 +306,7 @@ const laporanPelanggan = db.prepare(`
   ORDER BY total_belanja DESC
 `).all();
 
-Mengolah hasil query database di JavaScript untuk penentuan status member
+// Mengolah hasil query database di JavaScript untuk penentuan status member
 const laporanTerolah = laporanPelanggan.map((baris) => ({
   pelanggan: baris.nama,
   kota: baris.kota,
@@ -332,16 +337,7 @@ tidak ada spesifikasi khusus
 kemampuan aplikasi beserta pustaka yang Anda gunakan untuk berjalan dengan benar pada versi Node.js, sistem operasi, dan format modul tertentu, sehingga Anda perlu memperhatikan ketiga hal tersebut sejak awal pengembangan agar pengguna tidak menemui galat saat memasang atau menjalankan aplikasi. Aplikasi ini mendukung Node.js versi 22 atau yang lebih baru, dan pengguna dapat memeriksa versi yang terpasang di komputernya dengan perintah node -v sebelum memasang dependensi melalui npm install. Pengguna juga dapat menjalankan aplikasi ini pada Windows, macOS, maupun Linux, asalkan pengembang menyusun path file dengan modul path supaya perbedaan penulisan path antarsistem operasi tidak menimbulkan masalah. Dari sisi format modul, Node.js mendukung CommonJS yang memakai require serta ES Modules yang memakai import, dan pengembang dapat menentukan format proyek melalui kolom "type" pada file package.json. Selain itu, pengembang perlu memeriksa persyaratan versi dari setiap pustaka npm, terutama pustaka dengan modul native seperti bcrypt, karena pengguna kadang harus memasang ulang pustaka tersebut setelah mengganti versi Node.js.
 
 ## Reference
-
-list of reference for documentation compilation, Use APA Style of citation
-- Sumber referensi:
-
-
-
-The V8 JavaScript Engine (Node.js Docs)
-
-The Node.js Event Loop, Timers, and process.nextTick() (Node.js Docs)
-
-Don't Block the Event Loop (Node.js Docs)
-
-Node.js Tutorial (W3Schools)
+1.  [The V8 JavaScript Engine (Node.js Docs)](https://nodejs.org/en/learn/getting-started/the-v8-javascript-engine)
+2. [The Node.js Event Loop, Timers, and process.nextTick() (Node.js Docs)](https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick)
+3. [Don't Block the Event Loop (Node.js Docs)](https://nodejs.org/en/learn/asynchronous-work/dont-block-the-event-loop)
+4. [Node.js Tutorial (W3Schools)](https://www.w3schools.com/nodejs/)
