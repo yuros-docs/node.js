@@ -1,13 +1,12 @@
-| | |
-| --- | --- |
-| **date** | 2026-12-24T09:00:00+07:00 |
-| **title** | Node.js Real-World Examples |
-| **group** | Node.js |
-| **sorts** | 4 |
-| **terms** | framework |
-| **owner** | Selly Chandra Kirana |
-| **description** | Transliterasi dan contoh penerapan nyata Node.js dalam pengembangan aplikasi web, REST API, server real-time, dan pengelolaan file. |
-
+---
+date: 2026-12-24T09:00:00+07:00 
+title: Node.js Real-World Examples
+group: Node.js
+sorts: 4 
+terms: framework 
+owner: Selly Chandra Kirana
+description: Transliterasi dan contoh penerapan nyata Node.js dalam pengembangan aplikasi web, REST API, server real-time, dan pengelolaan file. 
+---
 ## General
 
 Node.js adalah runtime JavaScript lintas platform yang berjalan di atas V8 engine milik Google Chrome. Di dunia nyata, Node.js banyak dipakai untuk membangun aplikasi yang membutuhkan banyak operasi I/O (input/output), REST API berbasis JSON, *streaming* data, *microservices*, hingga aplikasi *real-time* seperti *live chat* dan kolaborasi dokumen. Karena sifatnya yang *non-blocking* dan *asynchronous*, satu server Node.js bisa menangani banyak permintaan secara bersamaan dengan efisien.
