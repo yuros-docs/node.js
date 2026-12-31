@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T9:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: Nodejs MySQL Select From
 group: Nodejs
 sorts: 52
@@ -119,17 +119,20 @@ con.connect(function (err) {
    con.end();
 });
 ```
+
+## Security and Privacy 
+- Parameterized Queries : Definisikan struktur SQL secara terpisah dari nilai datanya dan ikat nilai-nilai tersebut melalui API basis data. Menggabungkan nilai-nilai yang tidak tepercaya ke dalam kueri sebelum mempersiapkannya akan menggagalkan perlindungan ini.
 ## Technical Summary
-``name: 'John', address: 'Highway 71'},
+name: 'John', address: 'Highway 71'},
   { name: 'Peter', address: 'Lowstreet 4'},
   { name: 'Amy', address: 'Apple st 652'},``
   
 - Objek Hasil
-Seperti yang Anda lihat dari hasil contoh di atas, objek hasilnya adalah sebuah array yang berisi setiap baris sebagai sebuah objek. Untuk mengembalikan misalnya alamat dari record ketiga, cukup merujuk pada properti alamat dari objek array ketiga. ```Console.log(result[2].address);
-```
+Seperti yang Anda lihat dari hasil contoh di atas, objek hasilnya adalah sebuah array yang berisi setiap baris sebagai sebuah objek. Untuk mengembalikan misalnya alamat dari record ketiga, cukup merujuk pada properti alamat dari objek array ketiga. Console.log(result[2].address);
+
 Yang akan menghasilkan hasil ini:
 Apple st 652
-```
+
 ## Spesifications
 - node:sqlite
 
@@ -141,3 +144,4 @@ Apple st 652
 ## Reference
 - W3Schools. (2026) Node.js MySQL Select. https://www.w3schools.com/nodejs/nodejs_mysql_select.asp
 - TutorialsPoint. (2026). Node.js MySQL SELECT FROM. https://www.tutorialspoint.com/nodejs/nodejs-mysql-select-from.htm
+- Owasp Cheat Sheet. (2026). SQL Injection Prevention Cheat Sheet. https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
