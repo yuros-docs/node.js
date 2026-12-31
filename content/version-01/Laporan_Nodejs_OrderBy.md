@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T9:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: NodeJS OrderBy 
 group: NodeJS
 sorts: 54
@@ -104,6 +104,9 @@ con.connect(function (err) {
    con.end();
 });
 ``` 
+## Security and Privacy 
+- Sanitasi Input : Sanitasi input terhadap serangan injeksi basis data melibatkan penghapusan atau escaping kata kunci dan karakter yang dapat diinterpretasikan sebagai bagian dari kueri SQL/NoSQL. Tujuannya untuk meminimalisir masuknya input berbahaya dan meminimalisir celah yang bisa dipakai.
+
 ## Technical Summary
 • Arah urutan: ASC (kecil ke besar / A–Z, default) atau DESC (besar ke kecil / Z–A).
 • Multi-kolom (tie-breaker): Pisahkan dengan koma, misal ORDER BY kategori ASC, nama_produk ASC.
@@ -118,5 +121,6 @@ con.connect(function (err) {
 | Sqlite V3.3| Didukung  | Terdapat bahasa kueri di mesin database sejak versi tersebut |
 
 ## Reference 
-- W3Schools Node.js MySQL Order By : https://www.w3schools.com/nodejs/nodejs_mysql_orderby.asp
-- Tutorialspoint Node.js MySQL Order By : https://www.tutorialspoint.com/nodejs/nodejs-mysql-order-by.htm
+- W3Schools (2026). Node.js MySQL Order By. https://www.w3schools.com/nodejs/nodejs_mysql_orderby.asp
+- Tutorialspoint (2026). Node.js MySQL Order By. https://www.tutorialspoint.com/nodejs/nodejs-mysql-order-by.htm
+- Appsignal. (2024). Security best practices for your nodejs application. https://blog.appsignal.com/2024/07/03/security-best-practices-for-your-nodejs-application.html
