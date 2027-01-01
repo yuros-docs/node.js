@@ -1,17 +1,17 @@
 ---
-date: 2026-12-28 T09:00:00+07:00
+date: 2026-12-28T09:00:00+07:00
 title: "Node.js Child Process"
 group: "Node.js"
-sorts: 87
-terms: "programming"
+sorts: 67
+terms: "framework"
 owner: Mutiara Firsty Medinna
-description: "Penjelasan dan contoh Child Process pada Node.js"
+description: "Penjelasan dan contoh Child Process""
 ---
 
 ## General
 ### Child Process Module
 - Modul untuk menjalankan proses lain dari program Node.js, misalnya perintah sistem atau file JavaScript lain
-  
+
 ## Attribute
 - `exec()` / `execFile()`: Menjalankan perintah dan menampung hasilnya
 - `spawn()`:	Menjalankan proses dengan output bertahap
@@ -74,7 +74,7 @@ if (process.argv[2] === 'anak') {
 - Child Process dan Cluster memakai proses terpisah dengan memori masing-masing.
 
 ## Spesifications
-- Bahasa: Node.js atau lebih baru
+- Bahasa: Node.js 
 
 
 ## Compability
@@ -86,6 +86,7 @@ Teknologi | Keterangan |
 
 ## Reference
 - W3Schools. (n.d.). Node.js child process module. https://www.w3schools.com/nodejs/nodejs_child_process.asp
+
 
 
 
