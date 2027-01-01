@@ -3,7 +3,7 @@ date: 2026-12-29
 title: "Node.js HTTP/2 Module"
 group: "Node.js"
 sorts: 95
-terms: "programing"
+terms: "runtime"
 owner: Dimas Adikara Syamsuddin
 description: "Penjelasan dan contoh dari Node.js HTTP/2 Module."
 ---
