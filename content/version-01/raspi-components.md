@@ -66,7 +66,7 @@ Breadboard dipakai untuk membuat rangkaian elektronik percobaan tanpa menyolder.
 - Resistor
 
 ## Example
-##  code snipet 1
+### code snipet 1
 LED sebagai output
 ```js
 let LED = new RIO(4, 'output', { unsupportedPin: true });
